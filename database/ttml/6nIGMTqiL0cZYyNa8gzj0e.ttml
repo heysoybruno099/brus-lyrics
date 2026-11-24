@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml"
+    xmlns:ttm="http://www.w3.org/ns/ttml#metadata"
+    xmlns:itunes="http://music.apple.com/lyric-ttml-extensions"
+    xml:lang="en">
+  <head>
+    <metadata>
+      <ttm:title>Hadal Ahbek</ttm:title>
+      <ttm:agent>Issam Alnajjar</ttm:agent>
+      <itunes:spotifyId>6nIGMTqiL0cZYyNa8gzj0e</itunes:spotifyId>
+      <itunes:duration>00:03:29.684</itunes:duration>
+      <itunes:contributor>Bru</itunes:contributor>
+    </metadata>
+  </head>
+  <body dur="00:03:29.684">
+    <div>
+      <p begin="00:00:13.651" end="00:00:15.365" ttm:agent="v1">
+        <span begin="00:00:13.651" end="00:00:14.227">عم </span>
+        <span begin="00:00:14.227" end="00:00:15.365">تحكيلي </span>
+      </p>
+      <p begin="00:00:16.258" end="00:00:17.988" ttm:agent="v1">
+        <span begin="00:00:16.258" end="00:00:16.722">كل </span>
+        <span begin="00:00:16.722" end="00:00:17.047">شي </span>
+        <span begin="00:00:17.047" end="00:00:17.988">فيكي </span>
+      </p>
+      <p begin="00:00:18.597" end="00:00:22.996" ttm:agent="v1">
+        <span begin="00:00:18.597" end="00:00:19.000">وأنا </span>
+        <span begin="00:00:19.000" end="00:00:19.434">هسه </span>
+        <span begin="00:00:19.434" end="00:00:19.762">هون </span>
+        <span begin="00:00:19.762" end="00:00:20.528">صافن </span>
+        <span begin="00:00:20.528" end="00:00:21.018">بكيف </span>
+        <span begin="00:00:21.018" end="00:00:21.778">جنبي </span>
+        <span begin="00:00:21.778" end="00:00:22.996">خلّيكي </span>
+      </p>
+      <p begin="00:00:23.501" end="00:00:25.310" ttm:agent="v1">
+        <span begin="00:00:23.501" end="00:00:24.293">دنيا </span>
+        <span begin="00:00:24.293" end="00:00:25.310">بتعطيكي </span>
+      </p>
+      <p begin="00:00:26.030" end="00:00:27.978" ttm:agent="v1">
+        <span begin="00:00:26.030" end="00:00:26.745">وقت </span>
+        <span begin="00:00:26.745" end="00:00:27.978">ينسيكي </span>
+      </p>
+      <p begin="00:00:28.532" end="00:00:32.095" ttm:agent="v1">
+        <span begin="00:00:28.532" end="00:00:29.060">دموع </span>
+        <span begin="00:00:29.060" end="00:00:29.847">هاليومين </span>
+        <span begin="00:00:29.847" end="00:00:30.492">خلو </span>
+        <span begin="00:00:30.492" end="00:00:31.199">عنيكي </span>
+        <span begin="00:00:31.199" end="00:00:32.095">تعبانة </span>
+      </p>
+      <p begin="00:00:32.066" end="00:00:34.406" ttm:agent="v1">
+        <span begin="00:00:32.066" end="00:00:32.768">حطّي </span>
+        <span begin="00:00:32.768" end="00:00:33.355">راسك </span>
+        <span begin="00:00:33.355" end="00:00:34.406">عالمخدّة </span>
+      </p>
+      <p begin="00:00:34.705" end="00:00:37.178" ttm:agent="v1">
+        <span begin="00:00:34.705" end="00:00:35.246">جوّا </span>
+        <span begin="00:00:35.246" end="00:00:35.713">قلبي </span>
+        <span begin="00:00:35.713" end="00:00:36.068">ما </span>
+        <span begin="00:00:36.068" end="00:00:36.414">في </span>
+        <span begin="00:00:36.414" end="00:00:37.178">قدّك </span>
+      </p>
+      <p begin="00:00:37.182" end="00:00:39.571" ttm:agent="v1">
+        <span begin="00:00:37.182" end="00:00:37.722">لونه </span>
+        <span begin="00:00:37.722" end="00:00:38.356">أبيض </span>
+        <span begin="00:00:38.356" end="00:00:38.852">هو </span>
+        <span begin="00:00:38.852" end="00:00:39.571">قلبك </span>
+      </p>
+      <p begin="00:00:39.565" end="00:00:41.821" ttm:agent="v1">
+        <span begin="00:00:39.565" end="00:00:40.172">محدا </span>
+        <span begin="00:00:40.172" end="00:00:41.821">زيّك </span>
+      </p>
+      <p begin="00:00:42.127" end="00:00:44.726" ttm:agent="v1">
+        <span begin="00:00:42.127" end="00:00:42.786">يمّا </span>
+        <span begin="00:00:42.786" end="00:00:43.212">شو </span>
+        <span begin="00:00:43.212" end="00:00:43.850">عجبني </span>
+        <span begin="00:00:43.850" end="00:00:44.726">ردّك </span>
+      </p>
+      <p begin="00:00:44.815" end="00:00:47.194" ttm:agent="v1">
+        <span begin="00:00:44.815" end="00:00:45.276">أنا </span>
+        <span begin="00:00:45.276" end="00:00:45.716">دايمًا </span>
+        <span begin="00:00:45.716" end="00:00:46.354">حضلني </span>
+        <span begin="00:00:46.354" end="00:00:47.194">جنبك </span>
+      </p>
+      <p begin="00:00:47.232" end="00:00:49.625" ttm:agent="v1">
+        <span begin="00:00:47.232" end="00:00:47.664">لو </span>
+        <span begin="00:00:47.664" end="00:00:48.400">كانوا </span>
+        <span begin="00:00:48.400" end="00:00:48.896">كلهم </span>
+        <span begin="00:00:48.896" end="00:00:49.625">ضدك </span>
+      </p>
+      <p begin="00:00:49.657" end="00:00:51.863" ttm:agent="v1">
+        <span begin="00:00:49.657" end="00:00:50.233">حضل </span>
+        <span begin="00:00:50.233" end="00:00:51.863">أحبّك </span>
+      </p>
+      <p begin="00:00:52.147" end="00:00:53.420" ttm:agent="v1">
+        <span begin="00:00:52.147" end="00:00:52.686">حضل </span>
+        <span begin="00:00:52.686" end="00:00:53.420">أحبّك </span>
+      </p>
+      <p begin="00:01:02.293" end="00:01:03.508" ttm:agent="v1">
+        <span begin="00:01:02.293" end="00:01:02.786">حضل </span>
+        <span begin="00:01:02.786" end="00:01:03.508">أحبّك </span>
+      </p>
+      <p begin="00:01:14.390" end="00:01:16.076" ttm:agent="v1">
+        <span begin="00:01:14.390" end="00:01:14.969">هي </span>
+        <span begin="00:01:14.969" end="00:01:15.465">قصة </span>
+        <span begin="00:01:15.465" end="00:01:16.076">حب </span>
+      </p>
+      <p begin="00:01:16.714" end="00:01:18.466" ttm:agent="v1">
+        <span begin="00:01:16.714" end="00:01:17.415">القلب </span>
+        <span begin="00:01:17.415" end="00:01:17.850">عم </span>
+        <span begin="00:01:17.850" end="00:01:18.466">يدق </span>
+      </p>
+      <p begin="00:01:19.112" end="00:01:23.391" ttm:agent="v1">
+        <span begin="00:01:19.112" end="00:01:19.653">هي </span>
+        <span begin="00:01:19.653" end="00:01:19.952">فيلم </span>
+        <span begin="00:01:19.952" end="00:01:20.667">رومانسي </span>
+        <span begin="00:01:20.667" end="00:01:21.323">شايف </span>
+        <span begin="00:01:21.323" end="00:01:21.933">فيه </span>
+        <span begin="00:01:21.933" end="00:01:23.391">أحلامنا </span>
+      </p>
+      <p begin="00:01:23.981" end="00:01:26.767" ttm:agent="v1">
+        <span begin="00:01:23.981" end="00:01:24.544">ولو </span>
+        <span begin="00:01:24.544" end="00:01:24.909">شو </span>
+        <span begin="00:01:24.909" end="00:01:25.200">ما </span>
+        <span begin="00:01:25.200" end="00:01:25.538">يصير </span>
+        <span begin="00:01:25.538" end="00:01:26.767">بيناتنا </span>
+      </p>
+      <p begin="00:01:26.785" end="00:01:29.102" ttm:agent="v1">
+        <span begin="00:01:26.785" end="00:01:27.284">إيدي </span>
+        <span begin="00:01:27.284" end="00:01:27.684">بايدك </span>
+        <span begin="00:01:27.684" end="00:01:28.028">هاي </span>
+        <span begin="00:01:28.028" end="00:01:29.102">حياتنا </span>
+      </p>
+      <p begin="00:01:29.255" end="00:01:32.856" ttm:agent="v1">
+        <span begin="00:01:29.255" end="00:01:29.719">دموع </span>
+        <span begin="00:01:29.719" end="00:01:30.511">هاليومين </span>
+        <span begin="00:01:30.511" end="00:01:31.284">خلّو </span>
+        <span begin="00:01:31.284" end="00:01:31.927">عنيكي </span>
+        <span begin="00:01:31.927" end="00:01:32.856">تعبانة </span>
+      </p>
+      <p begin="00:01:32.867" end="00:01:35.007" ttm:agent="v1">
+        <span begin="00:01:32.867" end="00:01:33.421">حطّي </span>
+        <span begin="00:01:33.421" end="00:01:33.938">راسك </span>
+        <span begin="00:01:33.938" end="00:01:35.007">عالمخدة </span>
+      </p>
+      <p begin="00:01:35.189" end="00:01:37.660" ttm:agent="v1">
+        <span begin="00:01:35.189" end="00:01:35.829">جوّا </span>
+        <span begin="00:01:35.829" end="00:01:36.330">قلبي </span>
+        <span begin="00:01:36.330" end="00:01:36.610">ما </span>
+        <span begin="00:01:36.610" end="00:01:36.954">في </span>
+        <span begin="00:01:36.954" end="00:01:37.660">قدّك </span>
+      </p>
+      <p begin="00:01:37.768" end="00:01:40.228" ttm:agent="v1">
+        <span begin="00:01:37.768" end="00:01:38.320">لونه </span>
+        <span begin="00:01:38.320" end="00:01:38.904">أبيض </span>
+        <span begin="00:01:38.904" end="00:01:39.397">هو </span>
+        <span begin="00:01:39.397" end="00:01:40.228">قلبك </span>
+      </p>
+      <p begin="00:01:40.220" end="00:01:42.103" ttm:agent="v1">
+        <span begin="00:01:40.220" end="00:01:40.774">محدا </span>
+        <span begin="00:01:40.774" end="00:01:42.103">زيّك </span>
+      </p>
+      <p begin="00:01:42.834" end="00:01:45.220" ttm:agent="v1">
+        <span begin="00:01:42.834" end="00:01:43.471">يمّا </span>
+        <span begin="00:01:43.471" end="00:01:43.807">شو </span>
+        <span begin="00:01:43.807" end="00:01:44.418">عجبني </span>
+        <span begin="00:01:44.418" end="00:01:45.220">ردّك </span>
+      </p>
+      <p begin="00:01:45.347" end="00:01:47.825" ttm:agent="v1">
+        <span begin="00:01:45.347" end="00:01:45.886">أنا </span>
+        <span begin="00:01:45.886" end="00:01:46.363">دايمًا </span>
+        <span begin="00:01:46.363" end="00:01:46.934">حضلني </span>
+        <span begin="00:01:46.934" end="00:01:47.825">جنبك </span>
+      </p>
+      <p begin="00:01:47.865" end="00:01:50.255" ttm:agent="v1">
+        <span begin="00:01:47.865" end="00:01:48.345">لو </span>
+        <span begin="00:01:48.345" end="00:01:49.067">كانوا </span>
+        <span begin="00:01:49.067" end="00:01:49.553">كلهم </span>
+        <span begin="00:01:49.553" end="00:01:50.255">ضدّك </span>
+      </p>
+      <p begin="00:01:50.258" end="00:01:52.194" ttm:agent="v1">
+        <span begin="00:01:50.258" end="00:01:50.849">حضل </span>
+        <span begin="00:01:50.849" end="00:01:52.194">أحبّك </span>
+      </p>
+      <p begin="00:01:52.700" end="00:01:54.463" ttm:agent="v1">
+        <span begin="00:01:52.700" end="00:01:53.308">حضل </span>
+        <span begin="00:01:53.308" end="00:01:54.463">أحبّك </span>
+      </p>
+      <p begin="00:02:02.914" end="00:02:04.400" ttm:agent="v1">
+        <span begin="00:02:02.914" end="00:02:03.442">حضل </span>
+        <span begin="00:02:03.442" end="00:02:04.400">أحبّك </span>
+      </p>
+      <p begin="00:02:15.107" end="00:02:17.233" ttm:agent="v1">
+        <span begin="00:02:15.107" end="00:02:15.595">شو </span>
+        <span begin="00:02:15.595" end="00:02:15.795">ما </span>
+        <span begin="00:02:15.795" end="00:02:16.203">يقولوا </span>
+        <span begin="00:02:16.203" end="00:02:17.233">الناس </span>
+      </p>
+      <p begin="00:02:17.310" end="00:02:19.584" ttm:agent="v1">
+        <span begin="00:02:17.310" end="00:02:17.790">انتي </span>
+        <span begin="00:02:17.790" end="00:02:18.225">دايماً </span>
+        <span begin="00:02:18.225" end="00:02:19.584">الأساس </span>
+      </p>
+      <p begin="00:02:19.614" end="00:02:21.734" ttm:agent="v1">
+        <span begin="00:02:19.614" end="00:02:20.086">لبيت </span>
+        <span begin="00:02:20.086" end="00:02:20.545">كبير </span>
+        <span begin="00:02:20.545" end="00:02:20.915">من </span>
+        <span begin="00:02:20.915" end="00:02:21.734">ألماس </span>
+      </p>
+      <p begin="00:02:21.737" end="00:02:23.458" ttm:agent="v1">
+        <span begin="00:02:21.737" end="00:02:22.156">والله </span>
+        <span begin="00:02:22.156" end="00:02:22.506">حبّك </span>
+        <span begin="00:02:22.506" end="00:02:22.642">ما </span>
+        <span begin="00:02:22.642" end="00:02:23.458">بينقاس </span>
+      </p>
+      <p begin="00:02:24.799" end="00:02:27.400" ttm:agent="v1">
+        <span begin="00:02:24.799" end="00:02:25.359">شو </span>
+        <span begin="00:02:25.359" end="00:02:25.788">ما </span>
+        <span begin="00:02:25.788" end="00:02:26.108">يقولوا </span>
+        <span begin="00:02:26.108" end="00:02:27.400">الناس </span>
+      </p>
+      <p begin="00:02:27.303" end="00:02:29.756" ttm:agent="v1">
+        <span begin="00:02:27.303" end="00:02:27.783">انتي </span>
+        <span begin="00:02:27.783" end="00:02:28.324">دايماً </span>
+        <span begin="00:02:28.324" end="00:02:29.756">الأساس </span>
+      </p>
+      <p begin="00:02:29.710" end="00:02:31.770" ttm:agent="v1">
+        <span begin="00:02:29.710" end="00:02:30.191">لبيت </span>
+        <span begin="00:02:30.191" end="00:02:30.692">كبير </span>
+        <span begin="00:02:30.692" end="00:02:31.074">من </span>
+        <span begin="00:02:31.074" end="00:02:31.770">ألماس </span>
+      </p>
+      <p begin="00:02:31.864" end="00:02:33.113" ttm:agent="v1">
+        <span begin="00:02:31.864" end="00:02:32.312">والله </span>
+        <span begin="00:02:32.312" end="00:02:32.501">حبّك </span>
+        <span begin="00:02:32.501" end="00:02:32.845">ما </span>
+        <span begin="00:02:32.845" end="00:02:33.113">بنقاس </span>
+      </p>
+      <p begin="00:02:33.423" end="00:02:34.306" ttm:agent="v1">
+        <span begin="00:02:33.423" end="00:02:33.818">شو </span>
+        <span begin="00:02:33.818" end="00:02:34.306">بحبّك </span>
+      </p>
+      <p begin="00:02:34.446" end="00:02:35.658" ttm:agent="v1">
+        <span begin="00:02:34.446" end="00:02:34.830">آه </span>
+        <span begin="00:02:34.830" end="00:02:35.658">بحبّك </span>
+      </p>
+      <p begin="00:02:35.904" end="00:02:43.208" ttm:agent="v1">
+        <span begin="00:02:35.904" end="00:02:36.376">آه </span>
+        <span begin="00:02:36.376" end="00:02:43.208">بحبّك </span>
+      </p>
+      <p begin="00:02:43.358" end="00:02:47.136" ttm:agent="v1">
+        <span begin="00:02:43.358" end="00:02:45.381">حطّي </span>
+        <span begin="00:02:45.381" end="00:02:45.989">راسك </span>
+        <span begin="00:02:45.989" end="00:02:47.136">عالمخدة </span>
+      </p>
+      <p begin="00:02:47.155" end="00:02:49.562" ttm:agent="v1">
+        <span begin="00:02:47.155" end="00:02:47.872">جوا </span>
+        <span begin="00:02:47.872" end="00:02:48.339">قلبي </span>
+        <span begin="00:02:48.339" end="00:02:48.637">ما </span>
+        <span begin="00:02:48.637" end="00:02:48.949">في </span>
+        <span begin="00:02:48.949" end="00:02:49.562">قدّك </span>
+      </p>
+      <p begin="00:02:49.744" end="00:02:52.195" ttm:agent="v1">
+        <span begin="00:02:49.744" end="00:02:50.347">لونه </span>
+        <span begin="00:02:50.347" end="00:02:50.965">أبيض </span>
+        <span begin="00:02:50.965" end="00:02:51.379">هو </span>
+        <span begin="00:02:51.379" end="00:02:52.195">قلبك </span>
+      </p>
+      <p begin="00:02:52.215" end="00:02:54.496" ttm:agent="v1">
+        <span begin="00:02:52.215" end="00:02:52.731">محدا </span>
+        <span begin="00:02:52.731" end="00:02:54.496">زيّك </span>
+      </p>
+      <p begin="00:02:54.839" end="00:02:57.271" ttm:agent="v1">
+        <span begin="00:02:54.839" end="00:02:55.412">يمّا </span>
+        <span begin="00:02:55.412" end="00:02:55.812">شو </span>
+        <span begin="00:02:55.812" end="00:02:56.484">عجبني </span>
+        <span begin="00:02:56.484" end="00:02:57.271">ردّك </span>
+      </p>
+      <p begin="00:02:57.373" end="00:02:59.823" ttm:agent="v1">
+        <span begin="00:02:57.373" end="00:02:57.853">أنا </span>
+        <span begin="00:02:57.853" end="00:02:58.384">دايمًا </span>
+        <span begin="00:02:58.384" end="00:02:58.930">حضلني </span>
+        <span begin="00:02:58.930" end="00:02:59.823">جنبك </span>
+      </p>
+      <p begin="00:02:59.895" end="00:03:02.363" ttm:agent="v1">
+        <span begin="00:02:59.895" end="00:03:00.375">لو </span>
+        <span begin="00:03:00.375" end="00:03:01.052">كانوا </span>
+        <span begin="00:03:01.052" end="00:03:01.631">كلهم </span>
+        <span begin="00:03:01.631" end="00:03:02.363">ضدّك </span>
+      </p>
+      <p begin="00:03:02.369" end="00:03:03.603" ttm:agent="v1">
+        <span begin="00:03:02.369" end="00:03:02.864">حضل </span>
+        <span begin="00:03:02.864" end="00:03:03.603">أحبّك </span>
+      </p>
+      <p begin="00:03:04.825" end="00:03:06.393" ttm:agent="v1">
+        <span begin="00:03:04.825" end="00:03:05.372">حضل </span>
+        <span begin="00:03:05.372" end="00:03:06.393">أحبّك </span>
+      </p>
+      <p begin="00:03:14.637" end="00:03:16.326" ttm:agent="v1">
+        <span begin="00:03:14.637" end="00:03:15.434">حضل </span>
+        <span begin="00:03:15.434" end="00:03:16.326">أحبّك </span>
+      </p>
+      <p begin="00:03:24.950" end="00:03:26.417" ttm:agent="v1">
+        <span begin="00:03:24.950" end="00:03:25.566">حضل </span>
+        <span begin="00:03:25.566" end="00:03:26.417">أحبّك </span>
+      </p>
+    </div>
+  </body>
+</tt>

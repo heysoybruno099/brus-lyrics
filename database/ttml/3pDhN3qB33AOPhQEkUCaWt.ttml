@@ -1,0 +1,760 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml"
+    xmlns:ttm="http://www.w3.org/ns/ttml#metadata"
+    xmlns:itunes="http://music.apple.com/lyric-ttml-extensions"
+    xml:lang="en">
+  <head>
+    <metadata>
+      <ttm:title>Limbo</ttm:title>
+      <ttm:agent>Daddy Yankee</ttm:agent>
+      <itunes:spotifyId>3pDhN3qB33AOPhQEkUCaWt</itunes:spotifyId>
+      <itunes:duration>00:03:44.693</itunes:duration>
+      <itunes:contributor>Bru</itunes:contributor>
+    </metadata>
+  </head>
+  <body dur="00:03:44.693">
+    <div>
+      <p begin="00:00:00.000" end="00:01:24.499" ttm:agent="v1">
+        <span begin="00:01:22.427" end="00:01:22.673">Seguimo&apos; </span>
+        <span begin="00:01:22.673" end="00:01:22.919">hasta </span>
+        <span begin="00:01:22.919" end="00:01:23.173">el </span>
+        <span begin="00:01:23.173" end="00:01:24.499">amanecer </span>
+        <span begin="00:01:22.428" end="00:01:24.499" ttm:role="x-bg">
+          <span begin="00:01:22.428" end="00:01:23.400">Go, </span>
+          <span begin="00:01:23.400" end="00:01:23.749">go, </span>
+          <span begin="00:01:23.749" end="00:01:24.007">go, </span>
+          <span begin="00:01:24.007" end="00:01:24.281">go, </span>
+          <span begin="00:01:24.281" end="00:01:24.499">go </span>
+        </span>
+      </p>
+      <p begin="00:00:06.045" end="00:00:06.355" ttm:agent="v1">
+        <span begin="00:00:06.045" end="00:00:06.095">You </span>
+        <span begin="00:00:06.045" end="00:00:06.355">know </span>
+      </p>
+      <p begin="00:00:10.859" end="00:00:11.619" ttm:agent="v1">
+        <span begin="00:00:10.859" end="00:00:11.619">¡Masivo! </span>
+      </p>
+      <p begin="00:00:13.689" end="00:00:14.434" ttm:agent="v1">
+        <span begin="00:00:13.689" end="00:00:13.860">We </span>
+        <span begin="00:00:13.860" end="00:00:14.071">run </span>
+        <span begin="00:00:14.071" end="00:00:14.195">the </span>
+        <span begin="00:00:14.195" end="00:00:14.434">world </span>
+      </p>
+      <p begin="00:00:14.462" end="00:00:15.273" ttm:agent="v1">
+        <span begin="00:00:14.462" end="00:00:14.917">¡Da </span>
+        <span begin="00:00:14.917" end="00:00:15.273">ddy! </span>
+      </p>
+      <p begin="00:00:15.273" end="00:00:19.253" ttm:agent="v1">
+        <span begin="00:00:15.273" end="00:00:15.807">Vamos </span>
+        <span begin="00:00:15.807" end="00:00:16.699">cógele </span>
+        <span begin="00:00:16.699" end="00:00:16.875">el </span>
+        <span begin="00:00:16.875" end="00:00:17.463">ritmo, </span>
+        <span begin="00:00:17.463" end="00:00:18.021">cintura, </span>
+        <span begin="00:00:18.021" end="00:00:18.654">rodilla </span>
+        <span begin="00:00:18.654" end="00:00:18.758">al </span>
+        <span begin="00:00:18.758" end="00:00:19.253">piso </span>
+      </p>
+      <p begin="00:00:19.252" end="00:00:23.082" ttm:agent="v1">
+        <span begin="00:00:19.252" end="00:00:19.964">Baja </span>
+        <span begin="00:00:19.964" end="00:00:20.166">y </span>
+        <span begin="00:00:20.166" end="00:00:20.746">pasa </span>
+        <span begin="00:00:20.746" end="00:00:20.910">el </span>
+        <span begin="00:00:20.910" end="00:00:21.455">lim </span>
+        <span begin="00:00:21.455" end="00:00:23.082">bo </span>
+        <span begin="00:00:21.919" end="00:00:23.082" ttm:role="x-bg">
+          <span begin="00:00:21.919" end="00:00:22.188">Nos </span>
+          <span begin="00:00:22.188" end="00:00:22.488">fuimo&apos; </span>
+          <span begin="00:00:22.488" end="00:00:22.662">a </span>
+          <span begin="00:00:22.662" end="00:00:23.082">fuego </span>
+        </span>
+      </p>
+      <p begin="00:00:22.999" end="00:00:26.879" ttm:agent="v1">
+        <span begin="00:00:22.999" end="00:00:23.454">Vamos </span>
+        <span begin="00:00:23.454" end="00:00:24.367">cógele </span>
+        <span begin="00:00:24.367" end="00:00:24.755">el </span>
+        <span begin="00:00:24.755" end="00:00:25.034">ritmo, </span>
+        <span begin="00:00:25.034" end="00:00:25.694">cintura, </span>
+        <span begin="00:00:25.694" end="00:00:26.314">rodilla </span>
+        <span begin="00:00:26.314" end="00:00:26.462">al </span>
+        <span begin="00:00:26.462" end="00:00:26.879">piso </span>
+      </p>
+      <p begin="00:00:26.941" end="00:00:30.717" ttm:agent="v1">
+        <span begin="00:00:26.941" end="00:00:27.718">Baja </span>
+        <span begin="00:00:27.718" end="00:00:27.878">y </span>
+        <span begin="00:00:27.878" end="00:00:28.565">pasa </span>
+        <span begin="00:00:28.565" end="00:00:28.682">el </span>
+        <span begin="00:00:28.682" end="00:00:29.118">lim </span>
+        <span begin="00:00:29.118" end="00:00:30.717">bo </span>
+        <span begin="00:00:30.119" end="00:00:30.717" ttm:role="x-bg">
+          <span begin="00:00:30.119" end="00:00:30.243">Lim </span>
+          <span begin="00:00:30.243" end="00:00:30.717">bo </span>
+        </span>
+      </p>
+      <p begin="00:00:30.717" end="00:00:34.459" ttm:agent="v1">
+        <span begin="00:00:30.717" end="00:00:30.877">Y </span>
+        <span begin="00:00:30.877" end="00:00:31.053">esto </span>
+        <span begin="00:00:31.053" end="00:00:31.363">está </span>
+        <span begin="00:00:31.363" end="00:00:31.725">como, </span>
+        <span begin="00:00:31.725" end="00:00:32.162">como </span>
+        <span begin="00:00:32.162" end="00:00:32.641">pa, </span>
+        <span begin="00:00:32.641" end="00:00:32.998">como </span>
+        <span begin="00:00:32.998" end="00:00:33.396">pa, </span>
+        <span begin="00:00:33.396" end="00:00:33.640">como </span>
+        <span begin="00:00:33.640" end="00:00:33.969">pa </span>
+        <span begin="00:00:33.969" end="00:00:34.129">rum </span>
+        <span begin="00:00:34.129" end="00:00:34.459">biar </span>
+      </p>
+      <p begin="00:00:34.459" end="00:00:38.612" ttm:agent="v1">
+        <span begin="00:00:34.459" end="00:00:34.741">Pa </span>
+        <span begin="00:00:34.741" end="00:00:35.308">pasarla </span>
+        <span begin="00:00:35.308" end="00:00:36.458">caliente, </span>
+        <span begin="00:00:36.458" end="00:00:36.881">con </span>
+        <span begin="00:00:36.881" end="00:00:37.219">toda </span>
+        <span begin="00:00:37.219" end="00:00:37.436">mi </span>
+        <span begin="00:00:37.436" end="00:00:37.977">gen </span>
+        <span begin="00:00:37.977" end="00:00:38.612">te </span>
+        <span begin="00:00:36.270" end="00:00:38.612" ttm:role="x-bg">
+          <span begin="00:00:36.270" end="00:00:37.843">¡Masivo!, </span>
+          <span begin="00:00:37.843" end="00:00:37.977">&apos;til </span>
+          <span begin="00:00:37.977" end="00:00:38.612">tomorrow </span>
+        </span>
+      </p>
+      <p begin="00:00:38.802" end="00:00:42.276" ttm:agent="v1">
+        <span begin="00:00:38.802" end="00:00:38.998">Nos </span>
+        <span begin="00:00:38.998" end="00:00:39.358">favo </span>
+        <span begin="00:00:39.358" end="00:00:39.721">rece </span>
+        <span begin="00:00:39.721" end="00:00:39.971">el </span>
+        <span begin="00:00:39.971" end="00:00:40.312">sol, </span>
+        <span begin="00:00:40.312" end="00:00:40.538">tu </span>
+        <span begin="00:00:40.538" end="00:00:40.783">bron </span>
+        <span begin="00:00:40.783" end="00:00:41.069">cea </span>
+        <span begin="00:00:41.069" end="00:00:41.294">do </span>
+        <span begin="00:00:41.294" end="00:00:41.395">y </span>
+        <span begin="00:00:41.395" end="00:00:41.677">el </span>
+        <span begin="00:00:41.677" end="00:00:42.276">calor </span>
+      </p>
+      <p begin="00:00:42.645" end="00:00:44.495" ttm:agent="v1">
+        <span begin="00:00:42.645" end="00:00:42.798">No </span>
+        <span begin="00:00:42.798" end="00:00:43.205">puede </span>
+        <span begin="00:00:43.205" end="00:00:43.684">estar </span>
+        <span begin="00:00:43.684" end="00:00:44.495">mejor </span>
+      </p>
+      <p begin="00:00:44.490" end="00:00:46.088" ttm:agent="v1">
+        <span begin="00:00:44.490" end="00:00:44.830">¡Zu- </span>
+        <span begin="00:00:44.830" end="00:00:45.505">zu- </span>
+        <span begin="00:00:45.505" end="00:00:46.088">zumba! </span>
+      </p>
+      <p begin="00:00:45.831" end="00:00:49.816" ttm:agent="v1">
+        <span begin="00:00:45.831" end="00:00:46.108">Y </span>
+        <span begin="00:00:46.108" end="00:00:46.460">esto </span>
+        <span begin="00:00:46.460" end="00:00:46.822">está </span>
+        <span begin="00:00:46.822" end="00:00:47.031">como, </span>
+        <span begin="00:00:47.031" end="00:00:47.389">como </span>
+        <span begin="00:00:47.389" end="00:00:47.917">pa, </span>
+        <span begin="00:00:47.917" end="00:00:48.407">como </span>
+        <span begin="00:00:48.407" end="00:00:48.765">pa, </span>
+        <span begin="00:00:48.765" end="00:00:49.006">como </span>
+        <span begin="00:00:49.006" end="00:00:49.219">pa&apos; </span>
+        <span begin="00:00:49.219" end="00:00:49.485">rum </span>
+        <span begin="00:00:49.485" end="00:00:49.816">biar </span>
+      </p>
+      <p begin="00:00:49.816" end="00:00:53.802" ttm:agent="v1">
+        <span begin="00:00:49.816" end="00:00:49.981">Pa </span>
+        <span begin="00:00:49.981" end="00:00:50.631">bailarlo </span>
+        <span begin="00:00:50.631" end="00:00:52.003">caliente, </span>
+        <span begin="00:00:52.003" end="00:00:52.203">de </span>
+        <span begin="00:00:52.203" end="00:00:52.491">espalda </span>
+        <span begin="00:00:52.491" end="00:00:52.605">y </span>
+        <span begin="00:00:52.605" end="00:00:52.720">de </span>
+        <span begin="00:00:52.720" end="00:00:53.322">fren </span>
+        <span begin="00:00:53.322" end="00:00:53.802">te </span>
+      </p>
+      <p begin="00:00:54.167" end="00:00:57.800" ttm:agent="v1">
+        <span begin="00:00:54.167" end="00:00:54.298">Nos </span>
+        <span begin="00:00:54.298" end="00:00:54.768">favo </span>
+        <span begin="00:00:54.768" end="00:00:55.040">rece </span>
+        <span begin="00:00:55.040" end="00:00:55.149">el </span>
+        <span begin="00:00:55.149" end="00:00:55.709">sol, </span>
+        <span begin="00:00:55.709" end="00:00:56.000">tu </span>
+        <span begin="00:00:56.000" end="00:00:56.167">bron </span>
+        <span begin="00:00:56.167" end="00:00:56.427">cea </span>
+        <span begin="00:00:56.427" end="00:00:56.669">do </span>
+        <span begin="00:00:56.669" end="00:00:56.779">y </span>
+        <span begin="00:00:56.779" end="00:00:57.034">el </span>
+        <span begin="00:00:57.034" end="00:00:57.800">calor </span>
+        <span begin="00:00:57.034" end="00:00:57.799" ttm:role="x-bg">
+          <span begin="00:00:57.034" end="00:00:57.799">¡Masivo! </span>
+        </span>
+      </p>
+      <p begin="00:00:57.799" end="00:00:59.779" ttm:agent="v1">
+        <span begin="00:00:57.799" end="00:00:58.123">No </span>
+        <span begin="00:00:58.123" end="00:00:58.643">puede </span>
+        <span begin="00:00:58.643" end="00:00:59.046">estar </span>
+        <span begin="00:00:59.046" end="00:00:59.779">mejor </span>
+      </p>
+      <p begin="00:00:59.779" end="00:01:01.357" ttm:agent="v1">
+        <span begin="00:00:59.779" end="00:01:00.277">¡Zu- </span>
+        <span begin="00:01:00.277" end="00:01:00.954">zu- </span>
+        <span begin="00:01:00.954" end="00:01:01.357">zumba! </span>
+      </p>
+      <p begin="00:01:01.357" end="00:01:03.366" ttm:agent="v1">
+        <span begin="00:01:01.357" end="00:01:01.917">Súbela, </span>
+        <span begin="00:01:01.917" end="00:01:02.320">bájala </span>
+        <span begin="00:01:02.320" end="00:01:02.425">y </span>
+        <span begin="00:01:02.425" end="00:01:02.643">por </span>
+        <span begin="00:01:02.643" end="00:01:02.921">debajo </span>
+        <span begin="00:01:02.921" end="00:01:03.366">pásala </span>
+      </p>
+      <p begin="00:01:03.366" end="00:01:05.465" ttm:agent="v1">
+        <span begin="00:01:03.366" end="00:01:03.841">Suelta </span>
+        <span begin="00:01:03.841" end="00:01:03.952">la </span>
+        <span begin="00:01:03.952" end="00:01:04.274">cadera </span>
+        <span begin="00:01:04.274" end="00:01:04.367">y </span>
+        <span begin="00:01:04.367" end="00:01:04.582">mueve </span>
+        <span begin="00:01:04.582" end="00:01:04.731">to </span>
+        <span begin="00:01:04.731" end="00:01:04.809">lo </span>
+        <span begin="00:01:04.809" end="00:01:04.968">que </span>
+        <span begin="00:01:04.968" end="00:01:05.309">tienes </span>
+        <span begin="00:01:05.309" end="00:01:05.465">ahí </span>
+      </p>
+      <p begin="00:01:05.465" end="00:01:07.781" ttm:agent="v1">
+        <span begin="00:01:05.465" end="00:01:05.815">Sigue, </span>
+        <span begin="00:01:05.815" end="00:01:06.161">síguelo </span>
+        <span begin="00:01:06.161" end="00:01:06.468">así, </span>
+        <span begin="00:01:06.468" end="00:01:06.718">que </span>
+        <span begin="00:01:06.718" end="00:01:06.772">este </span>
+        <span begin="00:01:06.772" end="00:01:06.954">party </span>
+        <span begin="00:01:06.954" end="00:01:07.120">no </span>
+        <span begin="00:01:07.120" end="00:01:07.332">tiene </span>
+        <span begin="00:01:07.332" end="00:01:07.781">fin </span>
+      </p>
+      <p begin="00:01:07.794" end="00:01:10.556" ttm:agent="v1">
+        <span begin="00:01:07.794" end="00:01:08.162">Activao, </span>
+        <span begin="00:01:08.162" end="00:01:08.568">brinca </span>
+        <span begin="00:01:08.568" end="00:01:08.707">la </span>
+        <span begin="00:01:08.707" end="00:01:09.067">casa </span>
+        <span begin="00:01:09.067" end="00:01:09.165">can </span>
+        <span begin="00:01:09.165" end="00:01:09.490">dela, </span>
+        <span begin="00:01:09.490" end="00:01:09.849">gasta </span>
+        <span begin="00:01:09.849" end="00:01:10.151">las </span>
+        <span begin="00:01:10.151" end="00:01:10.556">suelas </span>
+      </p>
+      <p begin="00:01:10.556" end="00:01:12.985" ttm:agent="v1">
+        <span begin="00:01:10.556" end="00:01:10.833">Funde </span>
+        <span begin="00:01:10.833" end="00:01:10.977">esa </span>
+        <span begin="00:01:10.977" end="00:01:11.437">tela, </span>
+        <span begin="00:01:11.437" end="00:01:12.047">sígueme </span>
+        <span begin="00:01:12.047" end="00:01:12.181">el </span>
+        <span begin="00:01:12.181" end="00:01:12.519">paso, </span>
+        <span begin="00:01:12.519" end="00:01:12.985">¿qué? </span>
+      </p>
+      <p begin="00:01:12.985" end="00:01:15.410" ttm:agent="v1">
+        <span begin="00:01:12.985" end="00:01:13.363">Suena, </span>
+        <span begin="00:01:13.363" end="00:01:13.610">la </span>
+        <span begin="00:01:13.610" end="00:01:13.929">rumba </span>
+        <span begin="00:01:13.929" end="00:01:14.077">es </span>
+        <span begin="00:01:14.077" end="00:01:14.328">buena, </span>
+        <span begin="00:01:14.328" end="00:01:14.401">que </span>
+        <span begin="00:01:14.401" end="00:01:14.687">hay </span>
+        <span begin="00:01:14.687" end="00:01:14.931">muchas </span>
+        <span begin="00:01:14.931" end="00:01:15.410">nenas </span>
+      </p>
+      <p begin="00:01:15.410" end="00:01:16.935" ttm:agent="v1">
+        <span begin="00:01:15.410" end="00:01:15.590">Mira </span>
+        <span begin="00:01:15.590" end="00:01:15.830">la </span>
+        <span begin="00:01:15.830" end="00:01:16.333">escena, </span>
+        <span begin="00:01:16.333" end="00:01:16.935">¿qué? </span>
+        <span begin="00:01:16.324" end="00:01:16.935" ttm:role="x-bg">
+          <span begin="00:01:16.324" end="00:01:16.535">Go, </span>
+          <span begin="00:01:16.535" end="00:01:16.753">go, </span>
+          <span begin="00:01:16.753" end="00:01:16.935">go </span>
+        </span>
+      </p>
+      <p begin="00:01:16.935" end="00:01:18.276" ttm:agent="v1">
+        <span begin="00:01:16.935" end="00:01:17.322">Oh- </span>
+        <span begin="00:01:17.322" end="00:01:17.801">eh- </span>
+        <span begin="00:01:17.801" end="00:01:18.276">oh </span>
+      </p>
+      <p begin="00:01:18.478" end="00:01:20.633" ttm:agent="v1">
+        <span begin="00:01:18.478" end="00:01:18.761">Mano </span>
+        <span begin="00:01:18.761" end="00:01:19.014">arriba, </span>
+        <span begin="00:01:19.014" end="00:01:19.212">no </span>
+        <span begin="00:01:19.212" end="00:01:19.431">la </span>
+        <span begin="00:01:19.431" end="00:01:19.955">dejes </span>
+        <span begin="00:01:19.955" end="00:01:20.633">caer </span>
+      </p>
+      <p begin="00:01:20.633" end="00:01:22.427" ttm:agent="v1">
+        <span begin="00:01:20.633" end="00:01:21.160">Oh- </span>
+        <span begin="00:01:21.160" end="00:01:21.593">eh- </span>
+        <span begin="00:01:21.593" end="00:01:22.427">oh </span>
+      </p>
+      <p begin="00:01:24.499" end="00:01:28.458" ttm:agent="v1">
+        <span begin="00:01:24.499" end="00:01:24.878">Vamos </span>
+        <span begin="00:01:24.878" end="00:01:25.910">cógele </span>
+        <span begin="00:01:25.910" end="00:01:26.054">el </span>
+        <span begin="00:01:26.054" end="00:01:26.555">ritmo, </span>
+        <span begin="00:01:26.555" end="00:01:27.237">cintura, </span>
+        <span begin="00:01:27.237" end="00:01:27.840">rodilla </span>
+        <span begin="00:01:27.840" end="00:01:28.027">al </span>
+        <span begin="00:01:28.027" end="00:01:28.458">piso </span>
+      </p>
+      <p begin="00:01:28.458" end="00:01:32.162" ttm:agent="v1">
+        <span begin="00:01:28.458" end="00:01:29.231">Baja </span>
+        <span begin="00:01:29.231" end="00:01:29.365">y </span>
+        <span begin="00:01:29.365" end="00:01:30.008">pasa </span>
+        <span begin="00:01:30.008" end="00:01:30.170">el </span>
+        <span begin="00:01:30.170" end="00:01:30.548">lim</span>
+        <span begin="00:01:30.548" end="00:01:32.162">bo </span>
+        <span begin="00:01:30.975" end="00:01:32.162" ttm:role="x-bg">
+          <span begin="00:01:30.975" end="00:01:31.323">DY </span>
+          <span begin="00:01:31.323" end="00:01:32.162">controlando </span>
+        </span>
+      </p>
+      <p begin="00:01:32.162" end="00:01:36.028" ttm:agent="v1">
+        <span begin="00:01:32.162" end="00:01:32.544">Vamos </span>
+        <span begin="00:01:32.544" end="00:01:33.562">cógele </span>
+        <span begin="00:01:33.562" end="00:01:33.663">el </span>
+        <span begin="00:01:33.663" end="00:01:34.123">ritmo, </span>
+        <span begin="00:01:34.123" end="00:01:34.785">cintura, </span>
+        <span begin="00:01:34.785" end="00:01:35.429">rodilla </span>
+        <span begin="00:01:35.429" end="00:01:35.589">al </span>
+        <span begin="00:01:35.589" end="00:01:36.028">piso </span>
+      </p>
+      <p begin="00:01:36.028" end="00:01:39.859" ttm:agent="v1">
+        <span begin="00:01:36.028" end="00:01:36.897">Baja </span>
+        <span begin="00:01:36.897" end="00:01:37.073">y </span>
+        <span begin="00:01:37.073" end="00:01:37.680">pasa </span>
+        <span begin="00:01:37.680" end="00:01:37.857">el </span>
+        <span begin="00:01:37.857" end="00:01:38.249">lim</span>
+        <span begin="00:01:38.249" end="00:01:39.859">bo </span>
+        <span begin="00:01:38.250" end="00:01:39.859" ttm:role="x-bg">
+          <span begin="00:01:38.250" end="00:01:38.478">Yo, </span>
+          <span begin="00:01:38.478" end="00:01:38.896">Luny, </span>
+          <span begin="00:01:38.896" end="00:01:39.064">there </span>
+          <span begin="00:01:39.064" end="00:01:39.305">you </span>
+          <span begin="00:01:39.305" end="00:01:39.859">go </span>
+        </span>
+      </p>
+      <p begin="00:01:39.859" end="00:01:43.725" ttm:agent="v1">
+        <span begin="00:01:39.859" end="00:01:39.909">Y </span>
+        <span begin="00:01:39.904" end="00:01:40.189">esto </span>
+        <span begin="00:01:40.189" end="00:01:40.448">está </span>
+        <span begin="00:01:40.448" end="00:01:40.825">como, </span>
+        <span begin="00:01:40.825" end="00:01:41.310">como </span>
+        <span begin="00:01:41.310" end="00:01:41.796">pa, </span>
+        <span begin="00:01:41.796" end="00:01:42.117">como </span>
+        <span begin="00:01:42.117" end="00:01:42.516">pa, </span>
+        <span begin="00:01:42.516" end="00:01:42.718">como </span>
+        <span begin="00:01:42.718" end="00:01:43.117">pa </span>
+        <span begin="00:01:43.117" end="00:01:43.199">rum </span>
+        <span begin="00:01:43.199" end="00:01:43.725">biar </span>
+      </p>
+      <p begin="00:01:43.725" end="00:01:47.691" ttm:agent="v1">
+        <span begin="00:01:43.725" end="00:01:43.862">Pa </span>
+        <span begin="00:01:43.862" end="00:01:44.400">pasarla </span>
+        <span begin="00:01:44.400" end="00:01:45.730">caliente, </span>
+        <span begin="00:01:45.730" end="00:01:45.947">con </span>
+        <span begin="00:01:45.947" end="00:01:46.360">toda </span>
+        <span begin="00:01:46.360" end="00:01:46.604">mi </span>
+        <span begin="00:01:46.604" end="00:01:47.096">gen </span>
+        <span begin="00:01:47.096" end="00:01:47.691">te </span>
+        <span begin="00:01:46.917" end="00:01:47.691" ttm:role="x-bg">
+          <span begin="00:01:46.917" end="00:01:47.691">¡Zumba! </span>
+        </span>
+      </p>
+      <p begin="00:01:47.916" end="00:01:51.600" ttm:agent="v1">
+        <span begin="00:01:47.916" end="00:01:48.030">Nos </span>
+        <span begin="00:01:48.030" end="00:01:48.483">favo</span>
+        <span begin="00:01:48.483" end="00:01:48.880">rece </span>
+        <span begin="00:01:48.880" end="00:01:48.936">el </span>
+        <span begin="00:01:48.936" end="00:01:49.441">sol, </span>
+        <span begin="00:01:49.441" end="00:01:49.731">tu </span>
+        <span begin="00:01:49.731" end="00:01:49.908">bron </span>
+        <span begin="00:01:49.908" end="00:01:50.135">cea </span>
+        <span begin="00:01:50.135" end="00:01:50.382">do </span>
+        <span begin="00:01:50.382" end="00:01:50.573">y </span>
+        <span begin="00:01:50.573" end="00:01:50.760">el </span>
+        <span begin="00:01:50.760" end="00:01:51.600">calor </span>
+      </p>
+      <p begin="00:01:51.755" end="00:01:53.510" ttm:agent="v1">
+        <span begin="00:01:51.755" end="00:01:51.884">No </span>
+        <span begin="00:01:51.884" end="00:01:52.395">puede </span>
+        <span begin="00:01:52.395" end="00:01:52.798">estar </span>
+        <span begin="00:01:52.798" end="00:01:53.510">mejor </span>
+      </p>
+      <p begin="00:01:53.510" end="00:01:55.419" ttm:agent="v1">
+        <span begin="00:01:53.510" end="00:01:53.971">¡Zu-</span>
+        <span begin="00:01:53.971" end="00:01:54.769">zu- </span>
+        <span begin="00:01:54.769" end="00:01:55.419">zumba! </span>
+      </p>
+      <p begin="00:01:55.190" end="00:01:59.020" ttm:agent="v1">
+        <span begin="00:01:55.190" end="00:01:55.421">Y </span>
+        <span begin="00:01:55.421" end="00:01:55.593">esto </span>
+        <span begin="00:01:55.593" end="00:01:55.799">está </span>
+        <span begin="00:01:55.799" end="00:01:56.192">como, </span>
+        <span begin="00:01:56.192" end="00:01:56.634">como </span>
+        <span begin="00:01:56.634" end="00:01:57.013">pa, </span>
+        <span begin="00:01:57.013" end="00:01:57.475">como </span>
+        <span begin="00:01:57.475" end="00:01:57.876">pa, </span>
+        <span begin="00:01:57.876" end="00:01:58.084">como </span>
+        <span begin="00:01:58.084" end="00:01:58.470">pa </span>
+        <span begin="00:01:58.470" end="00:01:58.597">rum </span>
+        <span begin="00:01:58.597" end="00:01:59.020">biar </span>
+      </p>
+      <p begin="00:01:59.020" end="00:02:02.882" ttm:agent="v1">
+        <span begin="00:01:59.020" end="00:01:59.368">Pa </span>
+        <span begin="00:01:59.368" end="00:01:59.802">bailarlo </span>
+        <span begin="00:01:59.802" end="00:02:01.131">caliente, </span>
+        <span begin="00:02:01.131" end="00:02:01.354">de </span>
+        <span begin="00:02:01.354" end="00:02:01.772">espalda </span>
+        <span begin="00:02:01.772" end="00:02:01.902">y </span>
+        <span begin="00:02:01.902" end="00:02:02.065">de </span>
+        <span begin="00:02:02.065" end="00:02:02.395">fren </span>
+        <span begin="00:02:02.395" end="00:02:02.882">te </span>
+      </p>
+      <p begin="00:02:02.882" end="00:02:06.941" ttm:agent="v1">
+        <span begin="00:02:02.882" end="00:02:03.514">Nos </span>
+        <span begin="00:02:03.514" end="00:02:03.878">favo</span>
+        <span begin="00:02:03.878" end="00:02:04.208">rece </span>
+        <span begin="00:02:04.208" end="00:02:04.291">el </span>
+        <span begin="00:02:04.291" end="00:02:04.836">sol, </span>
+        <span begin="00:02:04.836" end="00:02:05.000">tu </span>
+        <span begin="00:02:05.000" end="00:02:05.269">bron </span>
+        <span begin="00:02:05.269" end="00:02:05.516">cea </span>
+        <span begin="00:02:05.516" end="00:02:05.776">do </span>
+        <span begin="00:02:05.776" end="00:02:05.875">y </span>
+        <span begin="00:02:05.875" end="00:02:05.977">el </span>
+        <span begin="00:02:05.977" end="00:02:06.941">calor </span>
+      </p>
+      <p begin="00:02:07.074" end="00:02:08.969" ttm:agent="v1">
+        <span begin="00:02:07.074" end="00:02:07.192">No </span>
+        <span begin="00:02:07.192" end="00:02:07.711">puede </span>
+        <span begin="00:02:07.711" end="00:02:08.190">estar </span>
+        <span begin="00:02:08.190" end="00:02:08.969">mejor </span>
+      </p>
+      <p begin="00:02:08.721" end="00:02:10.596" ttm:agent="v1">
+        <span begin="00:02:08.721" end="00:02:09.292">¡Zu-</span>
+        <span begin="00:02:09.292" end="00:02:10.031">zu- </span>
+        <span begin="00:02:10.031" end="00:02:10.596">zumba! </span>
+      </p>
+      <p begin="00:02:10.596" end="00:02:11.994" ttm:agent="v1">
+        <span begin="00:02:10.596" end="00:02:10.925">Bailando, </span>
+        <span begin="00:02:10.925" end="00:02:11.168">así </span>
+        <span begin="00:02:11.168" end="00:02:11.273">es </span>
+        <span begin="00:02:11.273" end="00:02:11.406">que </span>
+        <span begin="00:02:11.406" end="00:02:11.688">me </span>
+        <span begin="00:02:11.688" end="00:02:11.994">gusta </span>
+      </p>
+      <p begin="00:02:11.994" end="00:02:13.801" ttm:agent="v1">
+        <span begin="00:02:11.994" end="00:02:12.278">Como </span>
+        <span begin="00:02:12.278" end="00:02:12.365">la </span>
+        <span begin="00:02:12.365" end="00:02:12.832">cintura </span>
+        <span begin="00:02:12.832" end="00:02:13.009">al </span>
+        <span begin="00:02:13.009" end="00:02:13.178">ritmo </span>
+        <span begin="00:02:13.178" end="00:02:13.332">se </span>
+        <span begin="00:02:13.332" end="00:02:13.801">ajusta </span>
+      </p>
+      <p begin="00:02:13.947" end="00:02:15.867" ttm:agent="v1">
+        <span begin="00:02:13.947" end="00:02:14.022">Es </span>
+        <span begin="00:02:14.022" end="00:02:14.197">que </span>
+        <span begin="00:02:14.197" end="00:02:14.362">me </span>
+        <span begin="00:02:14.362" end="00:02:14.541">tiene </span>
+        <span begin="00:02:14.541" end="00:02:14.769">loco </span>
+        <span begin="00:02:14.769" end="00:02:15.101">tanta </span>
+        <span begin="00:02:15.101" end="00:02:15.337">sol</span>
+        <span begin="00:02:15.337" end="00:02:15.867">tura </span>
+      </p>
+      <p begin="00:02:15.867" end="00:02:17.679" ttm:agent="v1">
+        <span begin="00:02:15.867" end="00:02:16.076">Ese </span>
+        <span begin="00:02:16.076" end="00:02:16.714">movimiento </span>
+        <span begin="00:02:16.714" end="00:02:16.946">es </span>
+        <span begin="00:02:16.946" end="00:02:17.023">una </span>
+        <span begin="00:02:17.023" end="00:02:17.679">dulzura </span>
+      </p>
+      <p begin="00:02:18.283" end="00:02:20.259" ttm:agent="v1">
+        <span begin="00:02:18.283" end="00:02:18.602">No </span>
+        <span begin="00:02:18.602" end="00:02:19.247">importa </span>
+        <span begin="00:02:19.247" end="00:02:19.440">la&apos; </span>
+        <span begin="00:02:19.440" end="00:02:20.259">banderas </span>
+      </p>
+      <p begin="00:02:20.259" end="00:02:22.266" ttm:agent="v1">
+        <span begin="00:02:20.259" end="00:02:20.441">Se </span>
+        <span begin="00:02:20.441" end="00:02:21.031">forma </span>
+        <span begin="00:02:21.031" end="00:02:21.190">y </span>
+        <span begin="00:02:21.190" end="00:02:21.339">sal </span>
+        <span begin="00:02:21.339" end="00:02:21.517">pa </span>
+        <span begin="00:02:21.517" end="00:02:22.266">fuera </span>
+      </p>
+      <p begin="00:02:22.266" end="00:02:24.145" ttm:agent="v1">
+        <span begin="00:02:22.266" end="00:02:22.618">Aquí </span>
+        <span begin="00:02:22.618" end="00:02:23.034">cabe </span>
+        <span begin="00:02:23.034" end="00:02:23.156">to </span>
+        <span begin="00:02:23.156" end="00:02:23.296">el </span>
+        <span begin="00:02:23.296" end="00:02:23.552">que </span>
+        <span begin="00:02:23.552" end="00:02:24.145">quiera </span>
+      </p>
+      <p begin="00:02:24.145" end="00:02:25.400" ttm:agent="v1">
+        <span begin="00:02:24.145" end="00:02:24.368">No </span>
+        <span begin="00:02:24.368" end="00:02:24.560">lo </span>
+        <span begin="00:02:24.560" end="00:02:24.772">pare </span>
+        <span begin="00:02:24.772" end="00:02:25.400">ahora </span>
+      </p>
+      <p begin="00:02:25.424" end="00:02:27.610" ttm:agent="v1">
+        <span begin="00:02:25.424" end="00:02:25.902">Dime, </span>
+        <span begin="00:02:25.902" end="00:02:26.462">oh- </span>
+        <span begin="00:02:26.462" end="00:02:26.872">eh- </span>
+        <span begin="00:02:26.872" end="00:02:27.610">oh </span>
+      </p>
+      <p begin="00:02:27.610" end="00:02:29.829" ttm:agent="v1">
+        <span begin="00:02:27.610" end="00:02:27.881">Mano </span>
+        <span begin="00:02:27.881" end="00:02:28.246">arriba, </span>
+        <span begin="00:02:28.246" end="00:02:28.367">no </span>
+        <span begin="00:02:28.367" end="00:02:28.587">la </span>
+        <span begin="00:02:28.587" end="00:02:29.119">dejes </span>
+        <span begin="00:02:29.119" end="00:02:29.829">caer </span>
+        <span begin="00:02:28.831" end="00:02:29.718" ttm:role="x-bg">
+          <span begin="00:02:28.831" end="00:02:29.158">Sube, </span>
+          <span begin="00:02:29.158" end="00:02:29.718">sube </span>
+        </span>
+      </p>
+      <p begin="00:02:29.718" end="00:02:31.422" ttm:agent="v1">
+        <span begin="00:02:29.718" end="00:02:30.183">Oh- </span>
+        <span begin="00:02:30.183" end="00:02:30.718">eh- </span>
+        <span begin="00:02:30.718" end="00:02:31.422">oh </span>
+      </p>
+      <p begin="00:02:31.422" end="00:02:33.032" ttm:agent="v1">
+        <span begin="00:02:31.422" end="00:02:31.822">Seguimo&apos; </span>
+        <span begin="00:02:31.822" end="00:02:31.959">hasta </span>
+        <span begin="00:02:31.959" end="00:02:32.069">el </span>
+        <span begin="00:02:32.069" end="00:02:33.032">amanecer </span>
+      </p>
+      <p begin="00:02:33.032" end="00:02:36.953" ttm:agent="v1">
+        <span begin="00:02:33.032" end="00:02:33.403">Mi </span>
+        <span begin="00:02:33.403" end="00:02:33.717">vida, </span>
+        <span begin="00:02:33.717" end="00:02:34.287">llegando </span>
+        <span begin="00:02:34.287" end="00:02:34.435">de </span>
+        <span begin="00:02:34.435" end="00:02:35.034">Aruba, </span>
+        <span begin="00:02:35.034" end="00:02:35.657">gozando </span>
+        <span begin="00:02:35.657" end="00:02:35.918">la </span>
+        <span begin="00:02:35.918" end="00:02:36.953">temperatura </span>
+      </p>
+      <p begin="00:02:36.953" end="00:02:41.449" ttm:agent="v1">
+        <span begin="00:02:36.953" end="00:02:37.441">Yo </span>
+        <span begin="00:02:37.441" end="00:02:37.955">te </span>
+        <span begin="00:02:37.955" end="00:02:38.206">vi </span>
+        <span begin="00:02:38.206" end="00:02:39.023">bailando </span>
+        <span begin="00:02:39.023" end="00:02:39.243">el </span>
+        <span begin="00:02:39.243" end="00:02:41.449">limbo </span>
+        <span begin="00:02:37.168" end="00:02:41.449" ttm:role="x-bg">
+          <span begin="00:02:37.168" end="00:02:39.661">¿Cómo?, </span>
+          <span begin="00:02:39.661" end="00:02:40.130">DY </span>
+          <span begin="00:02:40.130" end="00:02:40.571">controlando </span>
+          <span begin="00:02:40.571" end="00:02:40.704">el </span>
+          <span begin="00:02:40.704" end="00:02:41.117">área, </span>
+          <span begin="00:02:41.117" end="00:02:41.449">boy </span>
+        </span>
+      </p>
+      <p begin="00:02:40.789" end="00:02:45.116" ttm:agent="v1">
+        <span begin="00:02:40.789" end="00:02:41.106">Me </span>
+        <span begin="00:02:41.106" end="00:02:41.589">barriste </span>
+        <span begin="00:02:41.589" end="00:02:42.042">puesto </span>
+        <span begin="00:02:42.042" end="00:02:42.096">en </span>
+        <span begin="00:02:42.096" end="00:02:42.200">la </span>
+        <span begin="00:02:42.200" end="00:02:42.983">esquina, </span>
+        <span begin="00:02:42.983" end="00:02:43.630">DJ </span>
+        <span begin="00:02:43.630" end="00:02:43.956">par </span>
+        <span begin="00:02:43.956" end="00:02:44.112">de </span>
+        <span begin="00:02:44.112" end="00:02:45.116">bocina </span>
+        <span begin="00:02:42.989" end="00:02:45.116" ttm:role="x-bg">
+          <span begin="00:02:42.989" end="00:02:44.418">Sube, </span>
+          <span begin="00:02:44.418" end="00:02:44.898">su- </span>
+          <span begin="00:02:44.898" end="00:02:45.116">sube </span>
+        </span>
+      </p>
+      <p begin="00:02:44.651" end="00:02:49.027" ttm:agent="v1">
+        <span begin="00:02:44.651" end="00:02:45.235">Sí, </span>
+        <span begin="00:02:45.235" end="00:02:45.642">todos </span>
+        <span begin="00:02:45.642" end="00:02:46.359">llegarán </span>
+        <span begin="00:02:46.359" end="00:02:46.599">por </span>
+        <span begin="00:02:46.599" end="00:02:46.836">el </span>
+        <span begin="00:02:46.836" end="00:02:49.027">ritmo </span>
+        <span begin="00:02:47.358" end="00:02:49.027" ttm:role="x-bg">
+          <span begin="00:02:47.358" end="00:02:47.538">Go- </span>
+          <span begin="00:02:47.538" end="00:02:47.762">go- </span>
+          <span begin="00:02:47.762" end="00:02:48.011">go- </span>
+          <span begin="00:02:48.011" end="00:02:48.206">go- </span>
+          <span begin="00:02:48.206" end="00:02:48.506">go- </span>
+          <span begin="00:02:48.506" end="00:02:49.027">go </span>
+        </span>
+      </p>
+      <p begin="00:02:48.011" end="00:02:48.530" ttm:agent="v1">
+        <span begin="00:02:48.011" end="00:02:48.510">Porque </span>
+        <span begin="00:02:48.510" end="00:02:48.560">esto— </span>
+      </p>
+      <p begin="00:02:48.720" end="00:02:52.739" ttm:agent="v1">
+        <span begin="00:02:48.720" end="00:02:49.082">Y </span>
+        <span begin="00:02:49.082" end="00:02:49.310">esto </span>
+        <span begin="00:02:49.310" end="00:02:49.582">está </span>
+        <span begin="00:02:49.582" end="00:02:49.923">como, </span>
+        <span begin="00:02:49.923" end="00:02:50.381">como </span>
+        <span begin="00:02:50.381" end="00:02:50.899">pa, </span>
+        <span begin="00:02:50.899" end="00:02:51.224">como </span>
+        <span begin="00:02:51.224" end="00:02:51.584">pa, </span>
+        <span begin="00:02:51.584" end="00:02:51.861">como </span>
+        <span begin="00:02:51.861" end="00:02:52.139">pa </span>
+        <span begin="00:02:52.139" end="00:02:52.345">rum </span>
+        <span begin="00:02:52.345" end="00:02:52.739">biar </span>
+      </p>
+      <p begin="00:02:52.739" end="00:02:56.905" ttm:agent="v1">
+        <span begin="00:02:52.739" end="00:02:52.927">Pa </span>
+        <span begin="00:02:52.927" end="00:02:53.550">pasarla </span>
+        <span begin="00:02:53.550" end="00:02:54.878">caliente, </span>
+        <span begin="00:02:54.878" end="00:02:55.107">con </span>
+        <span begin="00:02:55.107" end="00:02:55.499">toda </span>
+        <span begin="00:02:55.499" end="00:02:55.713">mi </span>
+        <span begin="00:02:55.713" end="00:02:56.198">gen </span>
+        <span begin="00:02:56.198" end="00:02:56.905">te </span>
+        <span begin="00:02:55.881" end="00:02:56.905" ttm:role="x-bg">
+          <span begin="00:02:55.881" end="00:02:56.292">Ven, </span>
+          <span begin="00:02:56.292" end="00:02:56.905">síguelo </span>
+        </span>
+      </p>
+      <p begin="00:02:57.030" end="00:03:00.867" ttm:agent="v1">
+        <span begin="00:02:57.030" end="00:02:57.209">Nos </span>
+        <span begin="00:02:57.209" end="00:02:57.636">favo</span>
+        <span begin="00:02:57.636" end="00:02:57.943">rece </span>
+        <span begin="00:02:57.943" end="00:02:58.100">el </span>
+        <span begin="00:02:58.100" end="00:02:58.597">sol, </span>
+        <span begin="00:02:58.597" end="00:02:58.838">tu </span>
+        <span begin="00:02:58.838" end="00:02:59.076">bron </span>
+        <span begin="00:02:59.076" end="00:02:59.286">cea </span>
+        <span begin="00:02:59.286" end="00:02:59.567">do </span>
+        <span begin="00:02:59.567" end="00:02:59.690">y </span>
+        <span begin="00:02:59.690" end="00:02:59.877">el </span>
+        <span begin="00:02:59.877" end="00:03:00.867">calor </span>
+        <span begin="00:02:59.692" end="00:03:00.867" ttm:role="x-bg">
+          <span begin="00:02:59.692" end="00:03:00.867">Persíguelo </span>
+        </span>
+      </p>
+      <p begin="00:03:00.867" end="00:03:02.704" ttm:agent="v1">
+        <span begin="00:03:00.867" end="00:03:01.111">No </span>
+        <span begin="00:03:01.111" end="00:03:01.422">puede </span>
+        <span begin="00:03:01.422" end="00:03:01.912">estar </span>
+        <span begin="00:03:01.912" end="00:03:02.704">mejor </span>
+      </p>
+      <p begin="00:03:02.621" end="00:03:04.342" ttm:agent="v1">
+        <span begin="00:03:02.621" end="00:03:03.060">¡Zu-</span>
+        <span begin="00:03:03.060" end="00:03:03.761">zu- </span>
+        <span begin="00:03:03.761" end="00:03:04.342">zumba! </span>
+      </p>
+      <p begin="00:03:04.122" end="00:03:08.522" ttm:agent="v1">
+        <span begin="00:03:04.122" end="00:03:04.339">Y </span>
+        <span begin="00:03:04.339" end="00:03:04.521">esto </span>
+        <span begin="00:03:04.521" end="00:03:04.939">está </span>
+        <span begin="00:03:04.939" end="00:03:05.262">como, </span>
+        <span begin="00:03:05.262" end="00:03:05.629">como </span>
+        <span begin="00:03:05.629" end="00:03:06.108">pa, </span>
+        <span begin="00:03:06.108" end="00:03:06.634">como </span>
+        <span begin="00:03:06.634" end="00:03:06.931">pa, </span>
+        <span begin="00:03:06.931" end="00:03:07.191">como </span>
+        <span begin="00:03:07.191" end="00:03:07.481">pa </span>
+        <span begin="00:03:07.481" end="00:03:07.684">rum </span>
+        <span begin="00:03:07.684" end="00:03:08.522">biar </span>
+        <span begin="00:03:07.598" end="00:03:08.522" ttm:role="x-bg">
+          <span begin="00:03:07.598" end="00:03:08.522">Persíguelo </span>
+        </span>
+      </p>
+      <p begin="00:03:08.177" end="00:03:12.293" ttm:agent="v1">
+        <span begin="00:03:08.177" end="00:03:08.362">Pa </span>
+        <span begin="00:03:08.362" end="00:03:08.875">bailarlo </span>
+        <span begin="00:03:08.875" end="00:03:10.289">caliente, </span>
+        <span begin="00:03:10.289" end="00:03:10.430">de </span>
+        <span begin="00:03:10.430" end="00:03:10.732">espalda </span>
+        <span begin="00:03:10.732" end="00:03:10.913">y </span>
+        <span begin="00:03:10.913" end="00:03:10.999">de </span>
+        <span begin="00:03:10.999" end="00:03:11.407">fren </span>
+        <span begin="00:03:11.407" end="00:03:12.293">te </span>
+        <span begin="00:03:09.881" end="00:03:12.293" ttm:role="x-bg">
+          <span begin="00:03:09.881" end="00:03:11.411">¿Cómo?, </span>
+          <span begin="00:03:11.411" end="00:03:12.293">persíguelo </span>
+        </span>
+      </p>
+      <p begin="00:03:12.244" end="00:03:16.108" ttm:agent="v1">
+        <span begin="00:03:12.244" end="00:03:12.596">Nos </span>
+        <span begin="00:03:12.596" end="00:03:12.991">favo</span>
+        <span begin="00:03:12.991" end="00:03:13.313">rece </span>
+        <span begin="00:03:13.313" end="00:03:13.435">el </span>
+        <span begin="00:03:13.435" end="00:03:13.962">sol, </span>
+        <span begin="00:03:13.962" end="00:03:14.241">tu </span>
+        <span begin="00:03:14.241" end="00:03:14.483">bron </span>
+        <span begin="00:03:14.483" end="00:03:14.631">cea </span>
+        <span begin="00:03:14.631" end="00:03:14.924">do </span>
+        <span begin="00:03:14.924" end="00:03:15.077">y </span>
+        <span begin="00:03:15.077" end="00:03:15.205">el </span>
+        <span begin="00:03:15.205" end="00:03:16.108">calor </span>
+        <span begin="00:03:15.088" end="00:03:16.108" ttm:role="x-bg">
+          <span begin="00:03:15.088" end="00:03:15.344">¡Ma- </span>
+          <span begin="00:03:15.344" end="00:03:15.587">ma- </span>
+          <span begin="00:03:15.587" end="00:03:16.108">masivo! </span>
+        </span>
+      </p>
+      <p begin="00:03:16.108" end="00:03:17.932" ttm:agent="v1">
+        <span begin="00:03:16.108" end="00:03:16.212">No </span>
+        <span begin="00:03:16.212" end="00:03:16.787">puede </span>
+        <span begin="00:03:16.787" end="00:03:17.305">estar </span>
+        <span begin="00:03:17.305" end="00:03:17.932">mejor </span>
+      </p>
+      <p begin="00:03:17.932" end="00:03:19.889" ttm:agent="v1">
+        <span begin="00:03:17.932" end="00:03:18.390">¡Zu-</span>
+        <span begin="00:03:18.390" end="00:03:19.115">zu- </span>
+        <span begin="00:03:19.115" end="00:03:19.889">zumba! </span>
+      </p>
+      <p begin="00:03:20.063" end="00:03:21.625" ttm:agent="v1">
+        <span begin="00:03:20.063" end="00:03:20.426">¡Ma-</span>
+        <span begin="00:03:20.426" end="00:03:20.900">ma-</span>
+        <span begin="00:03:20.900" end="00:03:21.625">masivo! </span>
+      </p>
+      <p begin="00:03:21.852" end="00:03:23.558" ttm:agent="v1">
+        <span begin="00:03:21.852" end="00:03:22.327">¡Ma-</span>
+        <span begin="00:03:22.327" end="00:03:22.779">ma-</span>
+        <span begin="00:03:22.779" end="00:03:23.558">masivo! </span>
+      </p>
+      <p begin="00:03:23.738" end="00:03:25.461" ttm:agent="v1">
+        <span begin="00:03:23.738" end="00:03:24.245">¡Ma- </span>
+        <span begin="00:03:24.245" end="00:03:24.754">ma- </span>
+        <span begin="00:03:24.754" end="00:03:25.461">masivo! </span>
+      </p>
+      <p begin="00:03:25.669" end="00:03:27.351" ttm:agent="v1">
+        <span begin="00:03:25.669" end="00:03:26.181">¡Da-</span>
+        <span begin="00:03:26.181" end="00:03:26.385">Da-</span>
+        <span begin="00:03:26.385" end="00:03:26.753">Daddy </span>
+        <span begin="00:03:26.753" end="00:03:27.161">Yankee, </span>
+        <span begin="00:03:27.161" end="00:03:27.351">yo! </span>
+      </p>
+      <p begin="00:03:27.626" end="00:03:29.315" ttm:agent="v1">
+        <span begin="00:03:27.626" end="00:03:28.081">¡Ma-</span>
+        <span begin="00:03:28.081" end="00:03:28.611">ma-</span>
+        <span begin="00:03:28.611" end="00:03:29.315">masivo! </span>
+      </p>
+      <p begin="00:03:29.547" end="00:03:31.223" ttm:agent="v1">
+        <span begin="00:03:29.547" end="00:03:30.026">¡Ma-</span>
+        <span begin="00:03:30.026" end="00:03:30.502">ma-</span>
+        <span begin="00:03:30.502" end="00:03:31.223">masivo! </span>
+      </p>
+      <p begin="00:03:31.472" end="00:03:33.153" ttm:agent="v1">
+        <span begin="00:03:31.472" end="00:03:31.941">¡Ma- </span>
+        <span begin="00:03:31.941" end="00:03:32.433">ma- </span>
+        <span begin="00:03:32.433" end="00:03:33.153">masivo! </span>
+      </p>
+      <p begin="00:03:33.391" end="00:03:35.142" ttm:agent="v1">
+        <span begin="00:03:33.391" end="00:03:33.672">Daddy </span>
+        <span begin="00:03:33.672" end="00:03:34.057">Yankee, </span>
+        <span begin="00:03:34.057" end="00:03:34.275">yo- </span>
+        <span begin="00:03:34.275" end="00:03:34.440">yo- </span>
+        <span begin="00:03:34.440" end="00:03:34.647">yo- </span>
+        <span begin="00:03:34.647" end="00:03:34.905">yo- </span>
+        <span begin="00:03:34.905" end="00:03:35.142">yo </span>
+      </p>
+    </div>
+  </body>
+</tt>

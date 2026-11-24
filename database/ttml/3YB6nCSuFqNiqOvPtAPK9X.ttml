@@ -1,0 +1,637 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml"
+    xmlns:ttm="http://www.w3.org/ns/ttml#metadata"
+    xmlns:itunes="http://music.apple.com/lyric-ttml-extensions"
+    xml:lang="en">
+  <head>
+    <metadata>
+      <ttm:title>Be My Lover</ttm:title>
+      <ttm:agent>La Bouche</ttm:agent>
+      <itunes:spotifyId>3YB6nCSuFqNiqOvPtAPK9X</itunes:spotifyId>
+      <itunes:duration>00:04:01.133</itunes:duration>
+      <itunes:contributor>Bru</itunes:contributor>
+    </metadata>
+  </head>
+  <body dur="00:04:01.133">
+    <div>
+      <p begin="00:00:00.410" end="00:00:03.491" ttm:agent="v1">
+        <span begin="00:00:00.410" end="00:00:00.730">La-</span>
+        <span begin="00:00:00.730" end="00:00:00.916">da-</span>
+        <span begin="00:00:00.916" end="00:00:01.194">da-</span>
+        <span begin="00:00:01.194" end="00:00:01.402">dee- </span>
+        <span begin="00:00:01.402" end="00:00:01.634">da-</span>
+        <span begin="00:00:01.634" end="00:00:02.070">da- </span>
+        <span begin="00:00:02.070" end="00:00:02.278">da-</span>
+        <span begin="00:00:02.278" end="00:00:03.491">da </span>
+      </p>
+      <p begin="00:00:04.082" end="00:00:07.172" ttm:agent="v1">
+        <span begin="00:00:04.082" end="00:00:04.374">La-</span>
+        <span begin="00:00:04.374" end="00:00:04.611">da-</span>
+        <span begin="00:00:04.611" end="00:00:04.844">da-</span>
+        <span begin="00:00:04.844" end="00:00:05.040">dee- </span>
+        <span begin="00:00:05.040" end="00:00:05.238">da-</span>
+        <span begin="00:00:05.238" end="00:00:05.724">da- </span>
+        <span begin="00:00:05.724" end="00:00:05.922">da-</span>
+        <span begin="00:00:05.922" end="00:00:07.172">da </span>
+      </p>
+      <p begin="00:00:07.488" end="00:00:09.241" ttm:agent="v1">
+        <span begin="00:00:07.488" end="00:00:07.872">La-</span>
+        <span begin="00:00:07.872" end="00:00:08.123">da-</span>
+        <span begin="00:00:08.123" end="00:00:08.363">da-</span>
+        <span begin="00:00:08.363" end="00:00:08.662">dee- </span>
+        <span begin="00:00:08.662" end="00:00:09.241">da </span>
+      </p>
+      <p begin="00:00:09.241" end="00:00:10.957" ttm:agent="v1">
+        <span begin="00:00:09.241" end="00:00:09.391">La-</span>
+        <span begin="00:00:09.391" end="00:00:09.612">da-</span>
+        <span begin="00:00:09.612" end="00:00:09.878">da- </span>
+        <span begin="00:00:09.878" end="00:00:10.110">da- </span>
+        <span begin="00:00:10.110" end="00:00:10.296">dee-</span>
+        <span begin="00:00:10.296" end="00:00:10.957">da </span>
+      </p>
+      <p begin="00:00:10.967" end="00:00:14.236" ttm:agent="v1">
+        <span begin="00:00:10.967" end="00:00:11.183">La- </span>
+        <span begin="00:00:11.183" end="00:00:11.485">la- </span>
+        <span begin="00:00:11.485" end="00:00:11.778">dee-</span>
+        <span begin="00:00:11.778" end="00:00:12.111">da- </span>
+        <span begin="00:00:12.111" end="00:00:12.355">da-</span>
+        <span begin="00:00:12.355" end="00:00:12.777">da- </span>
+        <span begin="00:00:12.777" end="00:00:13.021">da-</span>
+        <span begin="00:00:13.021" end="00:00:14.236">da </span>
+      </p>
+      <p begin="00:00:15.758" end="00:00:19.359" ttm:agent="v1">
+        <span begin="00:00:15.758" end="00:00:16.276">Be </span>
+        <span begin="00:00:16.276" end="00:00:16.686">my </span>
+        <span begin="00:00:16.686" end="00:00:17.190">lover, </span>
+        <span begin="00:00:17.190" end="00:00:17.585">wanna </span>
+        <span begin="00:00:17.585" end="00:00:18.053">be </span>
+        <span begin="00:00:18.053" end="00:00:18.508">my </span>
+        <span begin="00:00:18.508" end="00:00:19.359">lover </span>
+      </p>
+      <p begin="00:00:26.551" end="00:00:29.929" ttm:agent="v1">
+        <span begin="00:00:26.551" end="00:00:27.051">Looking </span>
+        <span begin="00:00:27.051" end="00:00:27.301">back </span>
+        <span begin="00:00:27.301" end="00:00:27.475">on </span>
+        <span begin="00:00:27.475" end="00:00:27.961">all </span>
+        <span begin="00:00:27.961" end="00:00:28.139">the </span>
+        <span begin="00:00:28.139" end="00:00:28.605">time </span>
+        <span begin="00:00:28.605" end="00:00:28.736">we </span>
+        <span begin="00:00:28.736" end="00:00:29.085">spent </span>
+        <span begin="00:00:29.085" end="00:00:29.929">together </span>
+      </p>
+      <p begin="00:00:30.002" end="00:00:33.201" ttm:agent="v1">
+        <span begin="00:00:30.002" end="00:00:30.258">You </span>
+        <span begin="00:00:30.258" end="00:00:30.686">oughta </span>
+        <span begin="00:00:30.686" end="00:00:30.896">know </span>
+        <span begin="00:00:30.896" end="00:00:31.174">by </span>
+        <span begin="00:00:31.174" end="00:00:31.598">now, </span>
+        <span begin="00:00:31.598" end="00:00:31.794">if </span>
+        <span begin="00:00:31.794" end="00:00:32.015">you </span>
+        <span begin="00:00:32.015" end="00:00:32.525">wanna </span>
+        <span begin="00:00:32.525" end="00:00:32.585">be </span>
+        <span begin="00:00:32.585" end="00:00:32.780">my </span>
+        <span begin="00:00:32.780" end="00:00:33.201">lover </span>
+      </p>
+      <p begin="00:00:33.219" end="00:00:35.781" ttm:agent="v1">
+        <span begin="00:00:33.219" end="00:00:33.659">Wanna </span>
+        <span begin="00:00:33.659" end="00:00:34.151">be </span>
+        <span begin="00:00:34.151" end="00:00:34.563">my </span>
+        <span begin="00:00:34.563" end="00:00:35.781">lover </span>
+      </p>
+      <p begin="00:00:37.026" end="00:00:40.474" ttm:agent="v1">
+        <span begin="00:00:37.026" end="00:00:37.228">Go </span>
+        <span begin="00:00:37.228" end="00:00:37.555">ahead </span>
+        <span begin="00:00:37.555" end="00:00:37.740">and </span>
+        <span begin="00:00:37.740" end="00:00:38.036">take </span>
+        <span begin="00:00:38.036" end="00:00:38.174">your </span>
+        <span begin="00:00:38.174" end="00:00:38.708">time, </span>
+        <span begin="00:00:38.708" end="00:00:38.906">boy, </span>
+        <span begin="00:00:38.906" end="00:00:39.126">you </span>
+        <span begin="00:00:39.126" end="00:00:39.440">gotta </span>
+        <span begin="00:00:39.440" end="00:00:39.769">feel </span>
+        <span begin="00:00:39.769" end="00:00:40.474">secure </span>
+      </p>
+      <p begin="00:00:40.595" end="00:00:43.724" ttm:agent="v1">
+        <span begin="00:00:40.595" end="00:00:40.995">Before </span>
+        <span begin="00:00:40.995" end="00:00:41.249">I </span>
+        <span begin="00:00:41.249" end="00:00:41.441">make </span>
+        <span begin="00:00:41.441" end="00:00:41.662">you </span>
+        <span begin="00:00:41.662" end="00:00:42.126">mine, </span>
+        <span begin="00:00:42.126" end="00:00:42.578">baby, </span>
+        <span begin="00:00:42.578" end="00:00:42.826">you </span>
+        <span begin="00:00:42.826" end="00:00:43.036">have </span>
+        <span begin="00:00:43.036" end="00:00:43.262">to </span>
+        <span begin="00:00:43.262" end="00:00:43.427">be </span>
+        <span begin="00:00:43.427" end="00:00:43.724">sure </span>
+      </p>
+      <p begin="00:00:43.726" end="00:00:49.980" ttm:agent="v1">
+        <span begin="00:00:43.726" end="00:00:43.982">You </span>
+        <span begin="00:00:43.982" end="00:00:44.400">wanna </span>
+        <span begin="00:00:44.400" end="00:00:44.846">be </span>
+        <span begin="00:00:44.846" end="00:00:45.350">my </span>
+        <span begin="00:00:45.350" end="00:00:45.808">lover, </span>
+        <span begin="00:00:45.808" end="00:00:46.267">wanna </span>
+        <span begin="00:00:46.267" end="00:00:46.673">be </span>
+        <span begin="00:00:46.673" end="00:00:47.171">my </span>
+        <span begin="00:00:47.171" end="00:00:47.629">lover, </span>
+        <span begin="00:00:47.629" end="00:00:48.087">wanna </span>
+        <span begin="00:00:48.087" end="00:00:48.499">be </span>
+        <span begin="00:00:48.499" end="00:00:48.789">my </span>
+        <span begin="00:00:48.789" end="00:00:49.980">lover </span>
+      </p>
+      <p begin="00:00:50.270" end="00:00:53.318" ttm:agent="v1">
+        <span begin="00:00:50.270" end="00:00:50.625">La-</span>
+        <span begin="00:00:50.625" end="00:00:50.811">da-</span>
+        <span begin="00:00:50.811" end="00:00:51.077">da-</span>
+        <span begin="00:00:51.077" end="00:00:51.264">dee- </span>
+        <span begin="00:00:51.264" end="00:00:51.530">da-</span>
+        <span begin="00:00:51.530" end="00:00:51.960">da- </span>
+        <span begin="00:00:51.960" end="00:00:52.186">da-</span>
+        <span begin="00:00:52.186" end="00:00:53.318">da </span>
+      </p>
+      <p begin="00:00:53.817" end="00:00:57.033" ttm:agent="v1">
+        <span begin="00:00:53.817" end="00:00:54.273">La-</span>
+        <span begin="00:00:54.273" end="00:00:54.500">da-</span>
+        <span begin="00:00:54.500" end="00:00:54.732">da-</span>
+        <span begin="00:00:54.732" end="00:00:54.934">dee- </span>
+        <span begin="00:00:54.934" end="00:00:55.132">da-</span>
+        <span begin="00:00:55.132" end="00:00:55.630">da- </span>
+        <span begin="00:00:55.630" end="00:00:55.868">da-</span>
+        <span begin="00:00:55.868" end="00:00:57.033">da </span>
+      </p>
+      <p begin="00:00:57.442" end="00:00:59.018" ttm:agent="v1">
+        <span begin="00:00:57.442" end="00:00:57.668">La-</span>
+        <span begin="00:00:57.668" end="00:00:57.946">da-</span>
+        <span begin="00:00:57.946" end="00:00:58.138">da-</span>
+        <span begin="00:00:58.138" end="00:00:58.392">dee- </span>
+        <span begin="00:00:58.392" end="00:00:59.018">da </span>
+      </p>
+      <p begin="00:00:59.028" end="00:01:00.748" ttm:agent="v1">
+        <span begin="00:00:59.028" end="00:00:59.314">La-</span>
+        <span begin="00:00:59.314" end="00:00:59.546">da-</span>
+        <span begin="00:00:59.546" end="00:00:59.738">da- </span>
+        <span begin="00:00:59.738" end="00:00:59.964">da- </span>
+        <span begin="00:00:59.964" end="00:01:00.236">dee-</span>
+        <span begin="00:01:00.236" end="00:01:00.748">da </span>
+      </p>
+      <p begin="00:01:00.758" end="00:01:04.138" ttm:agent="v1">
+        <span begin="00:01:00.758" end="00:01:01.121">La- </span>
+        <span begin="00:01:01.121" end="00:01:01.331">la- </span>
+        <span begin="00:01:01.331" end="00:01:01.676">dee-</span>
+        <span begin="00:01:01.676" end="00:01:02.009">da- </span>
+        <span begin="00:01:02.009" end="00:01:02.287">da-</span>
+        <span begin="00:01:02.287" end="00:01:02.670">da- </span>
+        <span begin="00:01:02.670" end="00:01:02.965">da-</span>
+        <span begin="00:01:02.965" end="00:01:04.138">da </span>
+      </p>
+      <p begin="00:01:04.582" end="00:01:07.549" ttm:agent="v1">
+        <span begin="00:01:04.582" end="00:01:04.844">La-</span>
+        <span begin="00:01:04.844" end="00:01:05.006">da-</span>
+        <span begin="00:01:05.006" end="00:01:05.278">da-</span>
+        <span begin="00:01:05.278" end="00:01:05.458">dee- </span>
+        <span begin="00:01:05.458" end="00:01:05.678">da-</span>
+        <span begin="00:01:05.678" end="00:01:06.188">da- </span>
+        <span begin="00:01:06.188" end="00:01:06.884">da-</span>
+        <span begin="00:01:06.884" end="00:01:07.549">da </span>
+      </p>
+      <p begin="00:01:08.146" end="00:01:11.197" ttm:agent="v1">
+        <span begin="00:01:08.146" end="00:01:08.467">La-</span>
+        <span begin="00:01:08.467" end="00:01:08.653">da-</span>
+        <span begin="00:01:08.653" end="00:01:08.885">da-</span>
+        <span begin="00:01:08.885" end="00:01:09.122">dee- </span>
+        <span begin="00:01:09.122" end="00:01:09.366">da-</span>
+        <span begin="00:01:09.366" end="00:01:09.790">da- </span>
+        <span begin="00:01:09.790" end="00:01:10.056">da-</span>
+        <span begin="00:01:10.056" end="00:01:11.197">da </span>
+      </p>
+      <p begin="00:01:11.600" end="00:01:13.356" ttm:agent="v1">
+        <span begin="00:01:11.600" end="00:01:12.100">La-</span>
+        <span begin="00:01:12.100" end="00:01:12.304">da-</span>
+        <span begin="00:01:12.304" end="00:01:12.576">da-</span>
+        <span begin="00:01:12.576" end="00:01:12.784">dee- </span>
+        <span begin="00:01:12.784" end="00:01:13.356">da </span>
+      </p>
+      <p begin="00:01:13.366" end="00:01:15.103" ttm:agent="v1">
+        <span begin="00:01:13.366" end="00:01:13.705">La-</span>
+        <span begin="00:01:13.705" end="00:01:13.937">da-</span>
+        <span begin="00:01:13.937" end="00:01:14.185">da- </span>
+        <span begin="00:01:14.185" end="00:01:14.285">da- </span>
+        <span begin="00:01:14.285" end="00:01:14.383">dee-</span>
+        <span begin="00:01:14.383" end="00:01:15.103">da </span>
+      </p>
+      <p begin="00:01:15.113" end="00:01:18.331" ttm:agent="v1">
+        <span begin="00:01:15.113" end="00:01:15.540">La- </span>
+        <span begin="00:01:15.540" end="00:01:15.640">la- </span>
+        <span begin="00:01:15.640" end="00:01:15.874">dee-</span>
+        <span begin="00:01:15.874" end="00:01:16.236">da- </span>
+        <span begin="00:01:16.236" end="00:01:16.440">da-</span>
+        <span begin="00:01:16.440" end="00:01:16.902">da- </span>
+        <span begin="00:01:16.902" end="00:01:17.170">da-</span>
+        <span begin="00:01:17.170" end="00:01:18.331">da </span>
+      </p>
+      <p begin="00:01:20.026" end="00:01:23.590" ttm:agent="v1">
+        <span begin="00:01:20.026" end="00:01:20.388">Ah-</span>
+        <span begin="00:01:20.388" end="00:01:20.783">ha, </span>
+        <span begin="00:01:20.783" end="00:01:21.915">yeah, </span>
+        <span begin="00:01:21.915" end="00:01:22.165">wanna </span>
+        <span begin="00:01:22.165" end="00:01:22.422">be </span>
+        <span begin="00:01:22.422" end="00:01:22.623">my </span>
+        <span begin="00:01:22.623" end="00:01:23.590">lover </span>
+      </p>
+      <p begin="00:01:23.600" end="00:01:27.088" ttm:agent="v1">
+        <span begin="00:01:23.600" end="00:01:23.920">Ah-</span>
+        <span begin="00:01:23.920" end="00:01:24.361">ha, </span>
+        <span begin="00:01:24.361" end="00:01:25.470">yeah, </span>
+        <span begin="00:01:25.470" end="00:01:25.760">wanna </span>
+        <span begin="00:01:25.760" end="00:01:25.977">be </span>
+        <span begin="00:01:25.977" end="00:01:26.178">my </span>
+        <span begin="00:01:26.178" end="00:01:27.088">lover </span>
+      </p>
+      <p begin="00:01:27.098" end="00:01:30.606" ttm:agent="v1">
+        <span begin="00:01:27.098" end="00:01:27.453">Ah-</span>
+        <span begin="00:01:27.453" end="00:01:27.908">ha, </span>
+        <span begin="00:01:27.908" end="00:01:29.008">yeah, </span>
+        <span begin="00:01:29.008" end="00:01:29.293">wanna </span>
+        <span begin="00:01:29.293" end="00:01:29.453">be </span>
+        <span begin="00:01:29.453" end="00:01:29.725">my </span>
+        <span begin="00:01:29.725" end="00:01:30.606">lover </span>
+      </p>
+      <p begin="00:01:30.624" end="00:01:38.403" ttm:agent="v1">
+        <span begin="00:01:30.624" end="00:01:31.026">Ah-</span>
+        <span begin="00:01:31.026" end="00:01:31.443">ha, </span>
+        <span begin="00:01:31.443" end="00:01:32.685">yeah, </span>
+        <span begin="00:01:32.685" end="00:01:32.882">wanna </span>
+        <span begin="00:01:32.882" end="00:01:33.078">be </span>
+        <span begin="00:01:33.078" end="00:01:33.310">my </span>
+        <span begin="00:01:33.310" end="00:01:36.343">lover, </span>
+        <span begin="00:01:36.343" end="00:01:36.969">hey, </span>
+        <span begin="00:01:36.969" end="00:01:37.646">hey, </span>
+        <span begin="00:01:37.646" end="00:01:38.403">yeah </span>
+      </p>
+      <p begin="00:01:38.113" end="00:01:40.064" ttm:agent="v1">
+        <span begin="00:01:38.113" end="00:01:38.581">I </span>
+        <span begin="00:01:38.581" end="00:01:38.942">must </span>
+        <span begin="00:01:38.942" end="00:01:40.064">confess </span>
+      </p>
+      <p begin="00:01:40.074" end="00:01:41.811" ttm:agent="v1">
+        <span begin="00:01:40.074" end="00:01:40.389">Girl, </span>
+        <span begin="00:01:40.389" end="00:01:40.685">yes, </span>
+        <span begin="00:01:40.685" end="00:01:40.745">I </span>
+        <span begin="00:01:40.745" end="00:01:40.988">wanna </span>
+        <span begin="00:01:40.988" end="00:01:41.145">be </span>
+        <span begin="00:01:41.145" end="00:01:41.395">your </span>
+        <span begin="00:01:41.395" end="00:01:41.811">lover </span>
+      </p>
+      <p begin="00:01:41.813" end="00:01:43.625" ttm:agent="v1">
+        <span begin="00:01:41.813" end="00:01:42.093">Take </span>
+        <span begin="00:01:42.093" end="00:01:42.206">a </span>
+        <span begin="00:01:42.206" end="00:01:42.416">chance, </span>
+        <span begin="00:01:42.416" end="00:01:42.516">my </span>
+        <span begin="00:01:42.516" end="00:01:42.636">love </span>
+        <span begin="00:01:42.636" end="00:01:42.749">is </span>
+        <span begin="00:01:42.749" end="00:01:42.969">like </span>
+        <span begin="00:01:42.969" end="00:01:43.265">no </span>
+        <span begin="00:01:43.265" end="00:01:43.625">other </span>
+      </p>
+      <p begin="00:01:43.635" end="00:01:45.337" ttm:agent="v1">
+        <span begin="00:01:43.635" end="00:01:43.889">On </span>
+        <span begin="00:01:43.889" end="00:01:44.038">the </span>
+        <span begin="00:01:44.038" end="00:01:44.407">dance </span>
+        <span begin="00:01:44.407" end="00:01:44.639">floor </span>
+        <span begin="00:01:44.639" end="00:01:45.091">getting </span>
+        <span begin="00:01:45.091" end="00:01:45.337">down </span>
+      </p>
+      <p begin="00:01:45.347" end="00:01:47.049" ttm:agent="v1">
+        <span begin="00:01:45.347" end="00:01:45.651">Hold </span>
+        <span begin="00:01:45.651" end="00:01:45.866">tight, </span>
+        <span begin="00:01:45.866" end="00:01:45.966">I&apos;ll </span>
+        <span begin="00:01:45.966" end="00:01:46.170">never </span>
+        <span begin="00:01:46.170" end="00:01:46.420">let </span>
+        <span begin="00:01:46.420" end="00:01:46.634">you </span>
+        <span begin="00:01:46.634" end="00:01:47.049">down </span>
+      </p>
+      <p begin="00:01:47.067" end="00:01:48.686" ttm:agent="v1">
+        <span begin="00:01:47.067" end="00:01:47.505">My </span>
+        <span begin="00:01:47.505" end="00:01:47.775">love&apos;s </span>
+        <span begin="00:01:47.775" end="00:01:48.233">definitely </span>
+        <span begin="00:01:48.233" end="00:01:48.529">the </span>
+        <span begin="00:01:48.529" end="00:01:48.686">key </span>
+      </p>
+      <p begin="00:01:48.704" end="00:01:50.555" ttm:agent="v1">
+        <span begin="00:01:48.704" end="00:01:48.954">Like </span>
+        <span begin="00:01:48.954" end="00:01:49.190">Boyz </span>
+        <span begin="00:01:49.190" end="00:01:49.333">II </span>
+        <span begin="00:01:49.333" end="00:01:49.519">Men, </span>
+        <span begin="00:01:49.519" end="00:01:49.696">I&apos;m </span>
+        <span begin="00:01:49.696" end="00:01:49.898">on </span>
+        <span begin="00:01:49.898" end="00:01:50.322">bended </span>
+        <span begin="00:01:50.322" end="00:01:50.555">knee </span>
+      </p>
+      <p begin="00:01:50.667" end="00:01:53.162" ttm:agent="v1">
+        <span begin="00:01:50.667" end="00:01:51.127">Loving </span>
+        <span begin="00:01:51.127" end="00:01:51.470">you, </span>
+        <span begin="00:01:51.470" end="00:01:51.674">not </span>
+        <span begin="00:01:51.674" end="00:01:51.946">like </span>
+        <span begin="00:01:51.946" end="00:01:52.202">your </span>
+        <span begin="00:01:52.202" end="00:01:52.654">brother, </span>
+        <span begin="00:01:52.654" end="00:01:53.005">aw, </span>
+        <span begin="00:01:53.005" end="00:01:53.162">yeah </span>
+      </p>
+      <p begin="00:01:53.172" end="00:01:54.426" ttm:agent="v1">
+        <span begin="00:01:53.172" end="00:01:53.303">Wanna </span>
+        <span begin="00:01:53.303" end="00:01:53.581">be </span>
+        <span begin="00:01:53.581" end="00:01:53.807">your </span>
+        <span begin="00:01:53.807" end="00:01:54.426">lover </span>
+      </p>
+      <p begin="00:01:54.551" end="00:01:58.013" ttm:agent="v1">
+        <span begin="00:01:54.551" end="00:01:54.902">I </span>
+        <span begin="00:01:54.902" end="00:01:55.174">hear </span>
+        <span begin="00:01:55.174" end="00:01:55.388">what </span>
+        <span begin="00:01:55.388" end="00:01:55.488">you </span>
+        <span begin="00:01:55.488" end="00:01:56.322">say, </span>
+        <span begin="00:01:56.322" end="00:01:56.592">I </span>
+        <span begin="00:01:56.592" end="00:01:56.949">see </span>
+        <span begin="00:01:56.949" end="00:01:57.215">what </span>
+        <span begin="00:01:57.215" end="00:01:57.407">you </span>
+        <span begin="00:01:57.407" end="00:01:58.013">do </span>
+      </p>
+      <p begin="00:01:58.023" end="00:02:01.792" ttm:agent="v1">
+        <span begin="00:01:58.023" end="00:01:58.534">I </span>
+        <span begin="00:01:58.534" end="00:01:58.842">know </span>
+        <span begin="00:01:58.842" end="00:01:59.961">everything </span>
+        <span begin="00:01:59.961" end="00:02:00.141">I </span>
+        <span begin="00:02:00.141" end="00:02:00.361">need </span>
+        <span begin="00:02:00.361" end="00:02:00.621">to </span>
+        <span begin="00:02:00.621" end="00:02:00.883">know </span>
+        <span begin="00:02:00.883" end="00:02:01.331">about </span>
+        <span begin="00:02:01.331" end="00:02:01.792">you </span>
+      </p>
+      <p begin="00:02:01.999" end="00:02:05.470" ttm:agent="v1">
+        <span begin="00:02:01.999" end="00:02:02.417">And </span>
+        <span begin="00:02:02.417" end="00:02:02.557">I </span>
+        <span begin="00:02:02.557" end="00:02:03.012">want </span>
+        <span begin="00:02:03.012" end="00:02:03.333">you </span>
+        <span begin="00:02:03.333" end="00:02:03.571">to </span>
+        <span begin="00:02:03.571" end="00:02:03.944">know </span>
+        <span begin="00:02:03.944" end="00:02:04.279">that </span>
+        <span begin="00:02:04.279" end="00:02:04.505">it&apos;s </span>
+        <span begin="00:02:04.505" end="00:02:04.861">telling </span>
+        <span begin="00:02:04.861" end="00:02:05.470">me </span>
+      </p>
+      <p begin="00:02:05.597" end="00:02:08.418" ttm:agent="v1">
+        <span begin="00:02:05.597" end="00:02:05.872">You </span>
+        <span begin="00:02:05.872" end="00:02:06.364">wanna </span>
+        <span begin="00:02:06.364" end="00:02:06.817">be </span>
+        <span begin="00:02:06.817" end="00:02:07.235">my </span>
+        <span begin="00:02:07.235" end="00:02:08.418">lover </span>
+      </p>
+      <p begin="00:02:08.752" end="00:02:11.791" ttm:agent="v1">
+        <span begin="00:02:08.752" end="00:02:08.913">La-</span>
+        <span begin="00:02:08.913" end="00:02:09.109">da-</span>
+        <span begin="00:02:09.109" end="00:02:09.365">da-</span>
+        <span begin="00:02:09.365" end="00:02:09.545">dee- </span>
+        <span begin="00:02:09.545" end="00:02:09.805">da-</span>
+        <span begin="00:02:09.805" end="00:02:10.275">da- </span>
+        <span begin="00:02:10.275" end="00:02:10.467">da-</span>
+        <span begin="00:02:10.467" end="00:02:11.791">da </span>
+      </p>
+      <p begin="00:02:12.153" end="00:02:15.372" ttm:agent="v1">
+        <span begin="00:02:12.153" end="00:02:12.506">La-</span>
+        <span begin="00:02:12.506" end="00:02:12.732">da-</span>
+        <span begin="00:02:12.732" end="00:02:13.004">da-</span>
+        <span begin="00:02:13.004" end="00:02:13.160">dee- </span>
+        <span begin="00:02:13.160" end="00:02:13.438">da-</span>
+        <span begin="00:02:13.438" end="00:02:13.902">da- </span>
+        <span begin="00:02:13.902" end="00:02:14.140">da-</span>
+        <span begin="00:02:14.140" end="00:02:15.372">da </span>
+      </p>
+      <p begin="00:02:15.749" end="00:02:17.309" ttm:agent="v1">
+        <span begin="00:02:15.749" end="00:02:16.137">La-</span>
+        <span begin="00:02:16.137" end="00:02:16.427">da-</span>
+        <span begin="00:02:16.427" end="00:02:16.619">da-</span>
+        <span begin="00:02:16.619" end="00:02:16.833">dee- </span>
+        <span begin="00:02:16.833" end="00:02:17.309">da </span>
+      </p>
+      <p begin="00:02:17.327" end="00:02:19.152" ttm:agent="v1">
+        <span begin="00:02:17.327" end="00:02:17.593">La-</span>
+        <span begin="00:02:17.593" end="00:02:17.819">da-</span>
+        <span begin="00:02:17.819" end="00:02:18.011">da- </span>
+        <span begin="00:02:18.011" end="00:02:18.249">da- </span>
+        <span begin="00:02:18.249" end="00:02:18.469">dee-</span>
+        <span begin="00:02:18.469" end="00:02:19.152">da </span>
+      </p>
+      <p begin="00:02:19.170" end="00:02:22.401" ttm:agent="v1">
+        <span begin="00:02:19.170" end="00:02:19.400">La- </span>
+        <span begin="00:02:19.400" end="00:02:19.644">la- </span>
+        <span begin="00:02:19.644" end="00:02:19.943">dee-</span>
+        <span begin="00:02:19.943" end="00:02:20.270">da- </span>
+        <span begin="00:02:20.270" end="00:02:20.520">da-</span>
+        <span begin="00:02:20.520" end="00:02:20.931">da- </span>
+        <span begin="00:02:20.931" end="00:02:21.233">da-</span>
+        <span begin="00:02:21.233" end="00:02:22.401">da </span>
+      </p>
+      <p begin="00:02:22.488" end="00:02:24.060" ttm:agent="v1">
+        <span begin="00:02:22.488" end="00:02:24.060">Mhmm </span>
+      </p>
+      <p begin="00:02:24.070" end="00:02:27.668" ttm:agent="v1">
+        <span begin="00:02:24.070" end="00:02:24.448">Ah-</span>
+        <span begin="00:02:24.448" end="00:02:24.888">ha, </span>
+        <span begin="00:02:24.888" end="00:02:25.980">yeah, </span>
+        <span begin="00:02:25.980" end="00:02:26.238">wanna </span>
+        <span begin="00:02:26.238" end="00:02:26.473">be </span>
+        <span begin="00:02:26.473" end="00:02:26.688">my </span>
+        <span begin="00:02:26.688" end="00:02:27.668">lover </span>
+      </p>
+      <p begin="00:02:27.678" end="00:02:31.189" ttm:agent="v1">
+        <span begin="00:02:27.678" end="00:02:28.078">Ah-</span>
+        <span begin="00:02:28.078" end="00:02:28.439">ha, </span>
+        <span begin="00:02:28.439" end="00:02:29.547">yeah, </span>
+        <span begin="00:02:29.547" end="00:02:29.838">wanna </span>
+        <span begin="00:02:29.838" end="00:02:30.063">be </span>
+        <span begin="00:02:30.063" end="00:02:30.238">my </span>
+        <span begin="00:02:30.238" end="00:02:31.189">lover </span>
+      </p>
+      <p begin="00:02:31.199" end="00:02:34.790" ttm:agent="v1">
+        <span begin="00:02:31.199" end="00:02:31.559">Ah-</span>
+        <span begin="00:02:31.559" end="00:02:32.049">ha, </span>
+        <span begin="00:02:32.049" end="00:02:33.028">yeah, </span>
+        <span begin="00:02:33.028" end="00:02:33.359">wanna </span>
+        <span begin="00:02:33.359" end="00:02:33.599">be </span>
+        <span begin="00:02:33.599" end="00:02:33.817">my </span>
+        <span begin="00:02:33.817" end="00:02:34.790">lover </span>
+      </p>
+      <p begin="00:02:34.800" end="00:02:42.763" ttm:agent="v1">
+        <span begin="00:02:34.800" end="00:02:35.178">Ah-</span>
+        <span begin="00:02:35.178" end="00:02:35.561">ha, </span>
+        <span begin="00:02:35.561" end="00:02:36.737">yeah, </span>
+        <span begin="00:02:36.737" end="00:02:36.995">wanna </span>
+        <span begin="00:02:36.995" end="00:02:37.204">be </span>
+        <span begin="00:02:37.204" end="00:02:37.445">my </span>
+        <span begin="00:02:37.445" end="00:02:40.713">lover, </span>
+        <span begin="00:02:40.713" end="00:02:41.612">hey, </span>
+        <span begin="00:02:41.612" end="00:02:42.080">hey, </span>
+        <span begin="00:02:42.080" end="00:02:42.763">yeah </span>
+      </p>
+      <p begin="00:02:51.229" end="00:02:57.524" ttm:agent="v1">
+        <span begin="00:02:51.229" end="00:02:51.591">Oh, </span>
+        <span begin="00:02:51.591" end="00:02:51.947">be </span>
+        <span begin="00:02:51.947" end="00:02:52.206">my </span>
+        <span begin="00:02:52.206" end="00:02:53.791">lover, </span>
+        <span begin="00:02:53.791" end="00:02:57.524">yeah </span>
+      </p>
+      <p begin="00:02:58.236" end="00:03:01.085" ttm:agent="v1">
+        <span begin="00:02:58.236" end="00:02:59.236">Oh, </span>
+        <span begin="00:02:59.236" end="00:02:59.473">be </span>
+        <span begin="00:02:59.473" end="00:02:59.751">my </span>
+        <span begin="00:02:59.751" end="00:03:01.085">lover </span>
+      </p>
+      <p begin="00:03:02.207" end="00:03:04.550" ttm:agent="v1">
+        <span begin="00:03:02.207" end="00:03:02.363">I </span>
+        <span begin="00:03:02.363" end="00:03:02.581">know </span>
+        <span begin="00:03:02.581" end="00:03:02.754">you </span>
+        <span begin="00:03:02.754" end="00:03:03.021">wanna </span>
+        <span begin="00:03:03.021" end="00:03:03.169">be </span>
+        <span begin="00:03:03.169" end="00:03:03.263">my </span>
+        <span begin="00:03:03.263" end="00:03:04.550">lover </span>
+      </p>
+      <p begin="00:03:05.760" end="00:03:10.376" ttm:agent="v1">
+        <span begin="00:03:05.760" end="00:03:05.971">I </span>
+        <span begin="00:03:05.971" end="00:03:06.168">know </span>
+        <span begin="00:03:06.168" end="00:03:06.296">you </span>
+        <span begin="00:03:06.296" end="00:03:06.720">wanna </span>
+        <span begin="00:03:06.720" end="00:03:06.880">be </span>
+        <span begin="00:03:06.880" end="00:03:08.497">mine, </span>
+        <span begin="00:03:08.497" end="00:03:10.376">oh </span>
+      </p>
+      <p begin="00:03:09.261" end="00:03:12.310" ttm:agent="v1">
+        <span begin="00:03:09.261" end="00:03:09.553">La-</span>
+        <span begin="00:03:09.553" end="00:03:09.807">da-</span>
+        <span begin="00:03:09.807" end="00:03:09.999">da-</span>
+        <span begin="00:03:09.999" end="00:03:10.253">dee- </span>
+        <span begin="00:03:10.253" end="00:03:10.485">da-</span>
+        <span begin="00:03:10.485" end="00:03:10.921">da- </span>
+        <span begin="00:03:10.921" end="00:03:11.181">da-</span>
+        <span begin="00:03:11.181" end="00:03:12.310">da </span>
+      </p>
+      <p begin="00:03:12.782" end="00:03:15.994" ttm:agent="v1">
+        <span begin="00:03:12.782" end="00:03:13.136">La-</span>
+        <span begin="00:03:13.136" end="00:03:13.355">da-</span>
+        <span begin="00:03:13.355" end="00:03:13.627">da-</span>
+        <span begin="00:03:13.627" end="00:03:13.862">dee- </span>
+        <span begin="00:03:13.862" end="00:03:14.038">da-</span>
+        <span begin="00:03:14.038" end="00:03:14.470">da- </span>
+        <span begin="00:03:14.470" end="00:03:14.728">da-</span>
+        <span begin="00:03:14.728" end="00:03:15.994">da </span>
+      </p>
+      <p begin="00:03:16.249" end="00:03:17.974" ttm:agent="v1">
+        <span begin="00:03:16.249" end="00:03:16.637">La-</span>
+        <span begin="00:03:16.637" end="00:03:16.909">da-</span>
+        <span begin="00:03:16.909" end="00:03:17.135">da-</span>
+        <span begin="00:03:17.135" end="00:03:17.350">dee- </span>
+        <span begin="00:03:17.350" end="00:03:17.974">da </span>
+      </p>
+      <p begin="00:03:17.992" end="00:03:19.712" ttm:agent="v1">
+        <span begin="00:03:17.992" end="00:03:18.236">La-</span>
+        <span begin="00:03:18.236" end="00:03:18.468">da-</span>
+        <span begin="00:03:18.468" end="00:03:18.694">da- </span>
+        <span begin="00:03:18.694" end="00:03:18.920">da- </span>
+        <span begin="00:03:18.920" end="00:03:19.140">dee-</span>
+        <span begin="00:03:19.140" end="00:03:19.712">da </span>
+      </p>
+      <p begin="00:03:19.722" end="00:03:23.023" ttm:agent="v1">
+        <span begin="00:03:19.722" end="00:03:19.954">La- </span>
+        <span begin="00:03:19.954" end="00:03:20.237">la- </span>
+        <span begin="00:03:20.237" end="00:03:20.538">dee-</span>
+        <span begin="00:03:20.538" end="00:03:20.856">da- </span>
+        <span begin="00:03:20.856" end="00:03:21.122">da-</span>
+        <span begin="00:03:21.122" end="00:03:21.610">da- </span>
+        <span begin="00:03:21.610" end="00:03:21.845">da-</span>
+        <span begin="00:03:21.845" end="00:03:23.023">da </span>
+      </p>
+      <p begin="00:03:23.482" end="00:03:26.484" ttm:agent="v1">
+        <span begin="00:03:23.482" end="00:03:23.739">La-</span>
+        <span begin="00:03:23.739" end="00:03:23.960">da-</span>
+        <span begin="00:03:23.960" end="00:03:24.238">da-</span>
+        <span begin="00:03:24.238" end="00:03:24.446">dee- </span>
+        <span begin="00:03:24.446" end="00:03:24.644">da-</span>
+        <span begin="00:03:24.644" end="00:03:25.148">da- </span>
+        <span begin="00:03:25.148" end="00:03:25.844">da-</span>
+        <span begin="00:03:25.844" end="00:03:26.484">da </span>
+      </p>
+      <p begin="00:03:26.843" end="00:03:30.179" ttm:agent="v1">
+        <span begin="00:03:26.843" end="00:03:27.374">La-</span>
+        <span begin="00:03:27.374" end="00:03:27.606">da-</span>
+        <span begin="00:03:27.606" end="00:03:27.850">da-</span>
+        <span begin="00:03:27.850" end="00:03:28.040">dee- </span>
+        <span begin="00:03:28.040" end="00:03:28.278">da-</span>
+        <span begin="00:03:28.278" end="00:03:28.771">da- </span>
+        <span begin="00:03:28.771" end="00:03:28.975">da-</span>
+        <span begin="00:03:28.975" end="00:03:30.179">da </span>
+      </p>
+      <p begin="00:03:30.455" end="00:03:32.234" ttm:agent="v1">
+        <span begin="00:03:30.455" end="00:03:30.864">La-</span>
+        <span begin="00:03:30.864" end="00:03:31.102">da-</span>
+        <span begin="00:03:31.102" end="00:03:31.294">da-</span>
+        <span begin="00:03:31.294" end="00:03:31.508">dee- </span>
+        <span begin="00:03:31.508" end="00:03:32.234">da </span>
+      </p>
+      <p begin="00:03:32.244" end="00:03:33.973" ttm:agent="v1">
+        <span begin="00:03:32.244" end="00:03:32.486">La-</span>
+        <span begin="00:03:32.486" end="00:03:32.686">da-</span>
+        <span begin="00:03:32.686" end="00:03:32.942">da- </span>
+        <span begin="00:03:32.942" end="00:03:33.193">da- </span>
+        <span begin="00:03:33.193" end="00:03:33.409">dee-</span>
+        <span begin="00:03:33.409" end="00:03:33.973">da </span>
+      </p>
+      <p begin="00:03:33.983" end="00:03:37.197" ttm:agent="v1">
+        <span begin="00:03:33.983" end="00:03:34.287">La- </span>
+        <span begin="00:03:34.287" end="00:03:34.479">la- </span>
+        <span begin="00:03:34.479" end="00:03:34.830">dee-</span>
+        <span begin="00:03:34.830" end="00:03:35.151">da- </span>
+        <span begin="00:03:35.151" end="00:03:35.395">da-</span>
+        <span begin="00:03:35.395" end="00:03:35.805">da- </span>
+        <span begin="00:03:35.805" end="00:03:36.119">da-</span>
+        <span begin="00:03:36.119" end="00:03:37.197">da </span>
+      </p>
+      <p begin="00:03:38.920" end="00:03:42.474" ttm:agent="v1">
+        <span begin="00:03:38.920" end="00:03:39.296">Ah-</span>
+        <span begin="00:03:39.296" end="00:03:39.679">ha, </span>
+        <span begin="00:03:39.679" end="00:03:40.797">yeah, </span>
+        <span begin="00:03:40.797" end="00:03:41.059">wanna </span>
+        <span begin="00:03:41.059" end="00:03:41.313">be </span>
+        <span begin="00:03:41.313" end="00:03:41.491">my </span>
+        <span begin="00:03:41.491" end="00:03:42.474">lover </span>
+      </p>
+      <p begin="00:03:42.484" end="00:03:46.026" ttm:agent="v1">
+        <span begin="00:03:42.484" end="00:03:42.827">Ah-</span>
+        <span begin="00:03:42.827" end="00:03:43.267">ha, </span>
+        <span begin="00:03:43.267" end="00:03:44.469">yeah, </span>
+        <span begin="00:03:44.469" end="00:03:44.701">wanna </span>
+        <span begin="00:03:44.701" end="00:03:44.861">be </span>
+        <span begin="00:03:44.861" end="00:03:45.079">my </span>
+        <span begin="00:03:45.079" end="00:03:46.026">lover </span>
+      </p>
+      <p begin="00:03:46.028" end="00:03:49.547" ttm:agent="v1">
+        <span begin="00:03:46.028" end="00:03:46.388">Ah-</span>
+        <span begin="00:03:46.388" end="00:03:46.829">ha, </span>
+        <span begin="00:03:46.829" end="00:03:47.964">yeah, </span>
+        <span begin="00:03:47.964" end="00:03:48.156">wanna </span>
+        <span begin="00:03:48.156" end="00:03:48.373">be </span>
+        <span begin="00:03:48.373" end="00:03:48.663">my </span>
+        <span begin="00:03:48.663" end="00:03:49.547">lover </span>
+      </p>
+      <p begin="00:03:49.557" end="00:03:51.567" ttm:agent="v1">
+        <span begin="00:03:49.557" end="00:03:49.992">Ah-</span>
+        <span begin="00:03:49.992" end="00:03:50.384">ha, </span>
+        <span begin="00:03:50.384" end="00:03:51.567">yeah </span>
+      </p>
+      <p begin="00:03:51.778" end="00:03:58.056" ttm:agent="v1">
+        <span begin="00:03:51.778" end="00:03:52.132">Oh, </span>
+        <span begin="00:03:52.132" end="00:03:52.488">be </span>
+        <span begin="00:03:52.488" end="00:03:52.747">my </span>
+        <span begin="00:03:52.747" end="00:03:54.228">lover, </span>
+        <span begin="00:03:54.228" end="00:03:58.056">yeah </span>
+      </p>
+    </div>
+  </body>
+</tt>

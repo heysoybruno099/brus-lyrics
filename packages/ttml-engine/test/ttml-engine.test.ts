@@ -1014,12 +1014,13 @@ describe('Upload Fidelity & Syllable Verification Suite', () => {
     assert.equal(res.lines[0]?.text, 'Full line text string');
   });
 
-  it('verifies all 39 songs in catalog are marked is_verified: 1 and valid TTML exists', () => {
+  it('verifies all 92 songs in catalog are marked is_verified: 1 and valid TTML exists', () => {
     const catalogPath = path.resolve(__dirname, '../../../database/catalog.json');
     const catalogData = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
-    assert.equal(catalogData.songs.length, 39);
+    assert.equal(catalogData.songs.length, 92);
     for (const song of catalogData.songs) {
       assert.equal(song.is_verified, 1, `Song ${song.title} should have is_verified: 1`);
+      assert.ok(song.artwork_url && song.artwork_url.startsWith('http'), `Song ${song.title} must have valid artwork_url`);
       const ttmlFilePath = path.resolve(__dirname, '../../../', song.file_path);
       assert.ok(fs.existsSync(ttmlFilePath), `TTML file must exist at ${song.file_path}`);
       const ttmlContent = fs.readFileSync(ttmlFilePath, 'utf8');

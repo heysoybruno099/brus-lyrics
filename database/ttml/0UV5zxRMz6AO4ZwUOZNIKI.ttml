@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml"
+    xmlns:ttm="http://www.w3.org/ns/ttml#metadata"
+    xmlns:itunes="http://music.apple.com/lyric-ttml-extensions"
+    xml:lang="en">
+  <head>
+    <metadata>
+      <ttm:title>Where&apos;d All the Time Go?</ttm:title>
+      <ttm:agent>Dr. Dog</ttm:agent>
+      <itunes:spotifyId>0UV5zxRMz6AO4ZwUOZNIKI</itunes:spotifyId>
+      <itunes:duration>00:03:54.800</itunes:duration>
+      <itunes:contributor>Bru</itunes:contributor>
+    </metadata>
+  </head>
+  <body dur="00:03:54.800">
+    <div>
+      <p begin="00:00:28.266" end="00:00:36.035" ttm:agent="v1">
+        <span begin="00:00:28.266" end="00:00:28.705">Where&apos;d </span>
+        <span begin="00:00:28.705" end="00:00:29.058">all </span>
+        <span begin="00:00:29.058" end="00:00:29.402">the </span>
+        <span begin="00:00:29.402" end="00:00:30.141">time </span>
+        <span begin="00:00:30.141" end="00:00:30.818">go? </span>
+        <span begin="00:00:30.818" end="00:00:31.183">It&apos;s </span>
+        <span begin="00:00:31.183" end="00:00:31.913">starting </span>
+        <span begin="00:00:31.913" end="00:00:32.293">to </span>
+        <span begin="00:00:32.293" end="00:00:36.035">fly </span>
+      </p>
+      <p begin="00:00:39.702" end="00:00:47.589" ttm:agent="v1">
+        <span begin="00:00:39.702" end="00:00:40.244">See </span>
+        <span begin="00:00:40.244" end="00:00:40.636">how </span>
+        <span begin="00:00:40.636" end="00:00:40.970">the </span>
+        <span begin="00:00:40.970" end="00:00:41.688">hands </span>
+        <span begin="00:00:41.688" end="00:00:42.631">go, </span>
+        <span begin="00:00:42.631" end="00:00:43.491">waving </span>
+        <span begin="00:00:43.491" end="00:00:43.845">good </span>
+        <span begin="00:00:43.845" end="00:00:47.589">bye </span>
+      </p>
+      <p begin="00:00:51.042" end="00:00:56.482" ttm:agent="v1">
+        <span begin="00:00:51.042" end="00:00:51.219">And </span>
+        <span begin="00:00:51.219" end="00:00:51.393">you </span>
+        <span begin="00:00:51.393" end="00:00:51.636">know </span>
+        <span begin="00:00:51.636" end="00:00:51.797">I </span>
+        <span begin="00:00:51.797" end="00:00:52.038">get </span>
+        <span begin="00:00:52.038" end="00:00:52.443">so </span>
+        <span begin="00:00:52.443" end="00:00:52.954">forget</span>
+        <span begin="00:00:52.954" end="00:00:53.923">ful </span>
+        <span begin="00:00:53.923" end="00:00:54.162">when </span>
+        <span begin="00:00:54.162" end="00:00:54.283">I </span>
+        <span begin="00:00:54.283" end="00:00:54.493">look </span>
+        <span begin="00:00:54.493" end="00:00:55.005">in </span>
+        <span begin="00:00:55.005" end="00:00:55.347">your </span>
+        <span begin="00:00:55.347" end="00:00:56.482">eyes </span>
+      </p>
+      <p begin="00:01:02.524" end="00:01:10.624" ttm:agent="v1">
+        <span begin="00:01:02.524" end="00:01:02.902">Now </span>
+        <span begin="00:01:02.902" end="00:01:03.347">she&apos;s </span>
+        <span begin="00:01:03.347" end="00:01:04.052">walkin&apos; </span>
+        <span begin="00:01:04.052" end="00:01:04.720">back</span>
+        <span begin="00:01:04.720" end="00:01:05.797">wards </span>
+        <span begin="00:01:05.797" end="00:01:06.210">through </span>
+        <span begin="00:01:06.210" end="00:01:06.536">a </span>
+        <span begin="00:01:06.536" end="00:01:06.938">pa </span>
+        <span begin="00:01:06.938" end="00:01:10.624">rade </span>
+        <span begin="00:01:04.202" end="00:01:07.175" ttm:role="x-bg">
+          <span begin="00:01:04.202" end="00:01:04.744">She&apos;s </span>
+          <span begin="00:01:04.744" end="00:01:05.487">walkin&apos; </span>
+          <span begin="00:01:05.487" end="00:01:06.206">back</span>
+          <span begin="00:01:06.206" end="00:01:07.175">wards </span>
+        </span>
+      </p>
+      <p begin="00:01:13.974" end="00:01:22.188" ttm:agent="v1">
+        <span begin="00:01:13.974" end="00:01:14.182">And </span>
+        <span begin="00:01:14.182" end="00:01:14.482">I&apos;m </span>
+        <span begin="00:01:14.482" end="00:01:14.809">stuck </span>
+        <span begin="00:01:14.809" end="00:01:15.192">in </span>
+        <span begin="00:01:15.192" end="00:01:15.458">the </span>
+        <span begin="00:01:15.458" end="00:01:16.263">sha</span>
+        <span begin="00:01:16.263" end="00:01:17.267">dow, </span>
+        <span begin="00:01:17.267" end="00:01:18.132">blocking </span>
+        <span begin="00:01:18.132" end="00:01:18.359">the </span>
+        <span begin="00:01:18.359" end="00:01:22.188">shade </span>
+        <span begin="00:01:15.730" end="00:01:18.770" ttm:role="x-bg">
+          <span begin="00:01:15.730" end="00:01:16.309">Stuck </span>
+          <span begin="00:01:16.309" end="00:01:16.605">in </span>
+          <span begin="00:01:16.605" end="00:01:16.971">the </span>
+          <span begin="00:01:16.971" end="00:01:17.810">sha</span>
+          <span begin="00:01:17.810" end="00:01:18.770">dow </span>
+        </span>
+      </p>
+      <p begin="00:01:25.549" end="00:01:30.875" ttm:agent="v1">
+        <span begin="00:01:25.549" end="00:01:25.722">And </span>
+        <span begin="00:01:25.722" end="00:01:25.882">there </span>
+        <span begin="00:01:25.882" end="00:01:26.253">ain&apos;t </span>
+        <span begin="00:01:26.253" end="00:01:26.581">no </span>
+        <span begin="00:01:26.581" end="00:01:27.083">way </span>
+        <span begin="00:01:27.083" end="00:01:27.321">to </span>
+        <span begin="00:01:27.321" end="00:01:27.756">sweep </span>
+        <span begin="00:01:27.756" end="00:01:28.572">up </span>
+        <span begin="00:01:28.572" end="00:01:28.741">the </span>
+        <span begin="00:01:28.741" end="00:01:29.240">mess </span>
+        <span begin="00:01:29.240" end="00:01:29.498">that </span>
+        <span begin="00:01:29.498" end="00:01:29.943">we </span>
+        <span begin="00:01:29.943" end="00:01:30.875">made </span>
+      </p>
+      <p begin="00:01:36.937" end="00:01:42.874" ttm:agent="v1">
+        <span begin="00:01:36.937" end="00:01:37.268">She </span>
+        <span begin="00:01:37.268" end="00:01:37.572">gets </span>
+        <span begin="00:01:37.572" end="00:01:37.911">dressed </span>
+        <span begin="00:01:37.911" end="00:01:38.240">up </span>
+        <span begin="00:01:38.240" end="00:01:38.632">like </span>
+        <span begin="00:01:38.632" end="00:01:38.833">a </span>
+        <span begin="00:01:38.833" end="00:01:39.682">pillow </span>
+        <span begin="00:01:39.682" end="00:01:40.027">so </span>
+        <span begin="00:01:40.027" end="00:01:40.366">she&apos;s </span>
+        <span begin="00:01:40.366" end="00:01:40.851">al </span>
+        <span begin="00:01:40.851" end="00:01:41.394">ways </span>
+        <span begin="00:01:41.394" end="00:01:41.904">in </span>
+        <span begin="00:01:41.904" end="00:01:42.874">bed </span>
+      </p>
+      <p begin="00:01:43.185" end="00:01:46.487" ttm:agent="v1">
+        <span begin="00:01:43.185" end="00:01:43.732">Flo</span>
+        <span begin="00:01:43.732" end="00:01:44.110">wers </span>
+        <span begin="00:01:44.110" end="00:01:44.495">for </span>
+        <span begin="00:01:44.495" end="00:01:44.774">the </span>
+        <span begin="00:01:44.774" end="00:01:45.353">sick </span>
+        <span begin="00:01:45.353" end="00:01:45.872">and </span>
+        <span begin="00:01:45.872" end="00:01:46.487">dead </span>
+      </p>
+      <p begin="00:01:46.487" end="00:01:52.276" ttm:agent="v1">
+        <span begin="00:01:46.487" end="00:01:46.922">She&apos;s </span>
+        <span begin="00:01:46.922" end="00:01:47.351">on </span>
+        <span begin="00:01:47.351" end="00:01:47.530">the </span>
+        <span begin="00:01:47.530" end="00:01:49.006">go, </span>
+        <span begin="00:01:49.006" end="00:01:49.418">way </span>
+        <span begin="00:01:49.418" end="00:01:49.786">too </span>
+        <span begin="00:01:49.786" end="00:01:50.163">fast </span>
+        <span begin="00:01:50.163" end="00:01:50.512">and </span>
+        <span begin="00:01:50.512" end="00:01:51.094">way </span>
+        <span begin="00:01:51.094" end="00:01:51.515">too </span>
+        <span begin="00:01:51.515" end="00:01:52.276">slow </span>
+      </p>
+      <p begin="00:01:52.276" end="00:01:58.093" ttm:agent="v1">
+        <span begin="00:01:52.276" end="00:01:52.656">She&apos;ll </span>
+        <span begin="00:01:52.656" end="00:01:53.099">turn </span>
+        <span begin="00:01:53.099" end="00:01:53.299">to </span>
+        <span begin="00:01:53.299" end="00:01:54.731">stone </span>
+        <span begin="00:01:54.731" end="00:01:54.931">at </span>
+        <span begin="00:01:54.931" end="00:01:55.242">hos</span>
+        <span begin="00:01:55.242" end="00:01:55.500">pi</span>
+        <span begin="00:01:55.500" end="00:01:55.822">tals </span>
+        <span begin="00:01:55.822" end="00:01:56.275">and </span>
+        <span begin="00:01:56.275" end="00:01:56.859">fune</span>
+        <span begin="00:01:56.859" end="00:01:57.358">ral </span>
+        <span begin="00:01:57.358" end="00:01:58.093">homes </span>
+      </p>
+      <p begin="00:01:58.093" end="00:02:01.923" ttm:agent="v1">
+        <span begin="00:01:58.093" end="00:01:58.484">And </span>
+        <span begin="00:01:58.484" end="00:01:58.800">when </span>
+        <span begin="00:01:58.800" end="00:01:59.163">the </span>
+        <span begin="00:01:59.163" end="00:02:00.646">fog </span>
+        <span begin="00:02:00.646" end="00:02:01.401">ri</span>
+        <span begin="00:02:01.401" end="00:02:01.923">ses </span>
+      </p>
+      <p begin="00:02:01.983" end="00:02:07.327" ttm:agent="v1">
+        <span begin="00:02:01.983" end="00:02:02.458">Some</span>
+        <span begin="00:02:02.458" end="00:02:02.834">bo</span>
+        <span begin="00:02:02.834" end="00:02:03.193">dy </span>
+        <span begin="00:02:03.193" end="00:02:03.754">sighs </span>
+        <span begin="00:02:03.754" end="00:02:04.018">who </span>
+        <span begin="00:02:04.018" end="00:02:04.325">is </span>
+        <span begin="00:02:04.325" end="00:02:04.619">not </span>
+        <span begin="00:02:04.619" end="00:02:04.976">in </span>
+        <span begin="00:02:04.976" end="00:02:05.286">dis</span>
+        <span begin="00:02:05.286" end="00:02:05.976">guise </span>
+        <span begin="00:02:05.976" end="00:02:06.342">any</span>
+        <span begin="00:02:06.342" end="00:02:07.327">more </span>
+      </p>
+      <p begin="00:02:18.989" end="00:02:27.224" ttm:agent="v1">
+        <span begin="00:02:18.989" end="00:02:19.426">There&apos;s </span>
+        <span begin="00:02:19.426" end="00:02:20.176">nothing </span>
+        <span begin="00:02:20.176" end="00:02:20.478">to </span>
+        <span begin="00:02:20.478" end="00:02:21.218">keep </span>
+        <span begin="00:02:21.218" end="00:02:21.905">you </span>
+        <span begin="00:02:21.905" end="00:02:22.296">from </span>
+        <span begin="00:02:22.296" end="00:02:22.907">falling </span>
+        <span begin="00:02:22.907" end="00:02:23.398">in </span>
+        <span begin="00:02:23.398" end="00:02:27.224">love </span>
+        <span begin="00:02:20.848" end="00:02:23.489" ttm:role="x-bg">
+          <span begin="00:02:20.848" end="00:02:21.586">Nothing </span>
+          <span begin="00:02:21.586" end="00:02:21.946">to </span>
+          <span begin="00:02:21.946" end="00:02:22.703">keep </span>
+          <span begin="00:02:22.703" end="00:02:23.489">you </span>
+        </span>
+      </p>
+      <p begin="00:02:30.518" end="00:02:38.686" ttm:agent="v1">
+        <span begin="00:02:30.518" end="00:02:30.854">It </span>
+        <span begin="00:02:30.854" end="00:02:31.349">starts </span>
+        <span begin="00:02:31.349" end="00:02:31.630">at </span>
+        <span begin="00:02:31.630" end="00:02:31.999">the </span>
+        <span begin="00:02:31.999" end="00:02:32.812">bot</span>
+        <span begin="00:02:32.812" end="00:02:33.504">tom, </span>
+        <span begin="00:02:33.504" end="00:02:33.834">it </span>
+        <span begin="00:02:33.834" end="00:02:34.228">comes </span>
+        <span begin="00:02:34.228" end="00:02:34.595">from </span>
+        <span begin="00:02:34.595" end="00:02:34.922">a </span>
+        <span begin="00:02:34.922" end="00:02:38.686">bove </span>
+        <span begin="00:02:32.245" end="00:02:35.021" ttm:role="x-bg">
+          <span begin="00:02:32.245" end="00:02:32.810">Starts </span>
+          <span begin="00:02:32.810" end="00:02:33.184">at </span>
+          <span begin="00:02:33.184" end="00:02:33.509">the </span>
+          <span begin="00:02:33.509" end="00:02:34.237">bot</span>
+          <span begin="00:02:34.237" end="00:02:35.021">tom </span>
+        </span>
+      </p>
+      <p begin="00:02:42.126" end="00:02:47.131" ttm:agent="v1">
+        <span begin="00:02:42.126" end="00:02:42.477">Like </span>
+        <span begin="00:02:42.477" end="00:02:42.850">pie</span>
+        <span begin="00:02:42.850" end="00:02:43.078">ces </span>
+        <span begin="00:02:43.078" end="00:02:43.335">of </span>
+        <span begin="00:02:43.335" end="00:02:43.525">a </span>
+        <span begin="00:02:43.525" end="00:02:44.870">puzzle, </span>
+        <span begin="00:02:44.870" end="00:02:45.102">like </span>
+        <span begin="00:02:45.102" end="00:02:45.310">a </span>
+        <span begin="00:02:45.310" end="00:02:45.930">hand </span>
+        <span begin="00:02:45.930" end="00:02:46.200">in </span>
+        <span begin="00:02:46.200" end="00:02:46.377">a </span>
+        <span begin="00:02:46.377" end="00:02:47.131">glove </span>
+      </p>
+      <p begin="00:02:53.475" end="00:02:59.165" ttm:agent="v1">
+        <span begin="00:02:53.475" end="00:02:53.750">She </span>
+        <span begin="00:02:53.750" end="00:02:54.047">gets </span>
+        <span begin="00:02:54.047" end="00:02:54.449">dressed </span>
+        <span begin="00:02:54.449" end="00:02:54.722">up </span>
+        <span begin="00:02:54.722" end="00:02:55.138">like </span>
+        <span begin="00:02:55.138" end="00:02:55.398">a </span>
+        <span begin="00:02:55.398" end="00:02:56.189">pillow </span>
+        <span begin="00:02:56.189" end="00:02:56.543">so </span>
+        <span begin="00:02:56.543" end="00:02:56.788">she&apos;s </span>
+        <span begin="00:02:56.788" end="00:02:57.298">al</span>
+        <span begin="00:02:57.298" end="00:02:57.814">ways </span>
+        <span begin="00:02:57.814" end="00:02:58.390">in </span>
+        <span begin="00:02:58.390" end="00:02:59.165">bed </span>
+      </p>
+      <p begin="00:02:59.738" end="00:03:02.905" ttm:agent="v1">
+        <span begin="00:02:59.738" end="00:03:00.195">Flo</span>
+        <span begin="00:03:00.195" end="00:03:00.497">wers </span>
+        <span begin="00:03:00.497" end="00:03:00.894">for </span>
+        <span begin="00:03:00.894" end="00:03:01.219">the </span>
+        <span begin="00:03:01.219" end="00:03:01.771">sick </span>
+        <span begin="00:03:01.771" end="00:03:02.371">and </span>
+        <span begin="00:03:02.371" end="00:03:02.905">dead </span>
+      </p>
+      <p begin="00:03:03.005" end="00:03:08.801" ttm:agent="v1">
+        <span begin="00:03:03.005" end="00:03:03.416">She&apos;s </span>
+        <span begin="00:03:03.416" end="00:03:03.820">on </span>
+        <span begin="00:03:03.820" end="00:03:04.039">the </span>
+        <span begin="00:03:04.039" end="00:03:05.488">go, </span>
+        <span begin="00:03:05.488" end="00:03:05.898">way </span>
+        <span begin="00:03:05.898" end="00:03:06.219">too </span>
+        <span begin="00:03:06.219" end="00:03:06.674">fast </span>
+        <span begin="00:03:06.674" end="00:03:07.011">and </span>
+        <span begin="00:03:07.011" end="00:03:07.554">way </span>
+        <span begin="00:03:07.554" end="00:03:08.078">too </span>
+        <span begin="00:03:08.078" end="00:03:08.801">slow </span>
+      </p>
+      <p begin="00:03:08.801" end="00:03:14.607" ttm:agent="v1">
+        <span begin="00:03:08.801" end="00:03:09.198">She&apos;ll </span>
+        <span begin="00:03:09.198" end="00:03:09.542">turn </span>
+        <span begin="00:03:09.542" end="00:03:09.754">to </span>
+        <span begin="00:03:09.754" end="00:03:11.167">stone </span>
+        <span begin="00:03:11.167" end="00:03:11.380">at </span>
+        <span begin="00:03:11.380" end="00:03:11.686">hos</span>
+        <span begin="00:03:11.686" end="00:03:11.950">pi</span>
+        <span begin="00:03:11.950" end="00:03:12.318">tals </span>
+        <span begin="00:03:12.318" end="00:03:12.779">and </span>
+        <span begin="00:03:12.779" end="00:03:13.310">fune</span>
+        <span begin="00:03:13.310" end="00:03:13.878">ral </span>
+        <span begin="00:03:13.878" end="00:03:14.607">homes </span>
+      </p>
+      <p begin="00:03:14.607" end="00:03:18.421" ttm:agent="v1">
+        <span begin="00:03:14.607" end="00:03:14.963">And </span>
+        <span begin="00:03:14.963" end="00:03:15.331">when </span>
+        <span begin="00:03:15.331" end="00:03:15.712">the </span>
+        <span begin="00:03:15.712" end="00:03:17.142">tide </span>
+        <span begin="00:03:17.142" end="00:03:17.825">ri</span>
+        <span begin="00:03:17.825" end="00:03:18.421">ses </span>
+      </p>
+      <p begin="00:03:18.521" end="00:03:23.872" ttm:agent="v1">
+        <span begin="00:03:18.521" end="00:03:18.895">Some</span>
+        <span begin="00:03:18.895" end="00:03:19.357">bo</span>
+        <span begin="00:03:19.357" end="00:03:19.621">dy </span>
+        <span begin="00:03:19.621" end="00:03:20.232">sinks </span>
+        <span begin="00:03:20.232" end="00:03:20.437">and </span>
+        <span begin="00:03:20.437" end="00:03:20.766">is </span>
+        <span begin="00:03:20.766" end="00:03:21.161">gone </span>
+        <span begin="00:03:21.161" end="00:03:21.411">in </span>
+        <span begin="00:03:21.411" end="00:03:21.764">the </span>
+        <span begin="00:03:21.764" end="00:03:22.386">blink </span>
+        <span begin="00:03:22.386" end="00:03:22.601">of </span>
+        <span begin="00:03:22.601" end="00:03:22.804">an </span>
+        <span begin="00:03:22.804" end="00:03:23.872">eye </span>
+      </p>
+      <p begin="00:03:40.006" end="00:03:46.488" ttm:agent="v1">
+        <span begin="00:03:40.006" end="00:03:40.540">Some</span>
+        <span begin="00:03:40.540" end="00:03:41.016">bo</span>
+        <span begin="00:03:41.016" end="00:03:41.329">dy </span>
+        <span begin="00:03:41.329" end="00:03:41.661">sinks </span>
+        <span begin="00:03:41.661" end="00:03:42.073">and </span>
+        <span begin="00:03:42.073" end="00:03:42.368">is </span>
+        <span begin="00:03:42.368" end="00:03:42.830">gone </span>
+        <span begin="00:03:42.830" end="00:03:43.128">in </span>
+        <span begin="00:03:43.128" end="00:03:43.480">the </span>
+        <span begin="00:03:43.480" end="00:03:44.029">blink </span>
+        <span begin="00:03:44.029" end="00:03:44.330">of </span>
+        <span begin="00:03:44.330" end="00:03:44.562">an </span>
+        <span begin="00:03:44.562" end="00:03:46.488">eye </span>
+      </p>
+    </div>
+  </body>
+</tt>

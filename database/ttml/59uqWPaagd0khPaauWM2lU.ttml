@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml"
+    xmlns:ttm="http://www.w3.org/ns/ttml#metadata"
+    xmlns:itunes="http://music.apple.com/lyric-ttml-extensions"
+    xml:lang="en">
+  <head>
+    <metadata>
+      <ttm:title>Corazon Espinado (feat. Mana)</ttm:title>
+      <ttm:agent>Santana, Maná</ttm:agent>
+      <itunes:spotifyId>59uqWPaagd0khPaauWM2lU</itunes:spotifyId>
+      <itunes:duration>00:04:34.773</itunes:duration>
+      <itunes:contributor>Bru</itunes:contributor>
+    </metadata>
+  </head>
+  <body dur="00:04:34.773">
+    <div>
+      <p begin="00:00:05.132" end="00:00:06.228" ttm:agent="v1">
+        <span begin="00:00:05.132" end="00:00:05.351">Y </span>
+        <span begin="00:00:05.351" end="00:00:06.228">vámonos </span>
+      </p>
+      <p begin="00:00:24.414" end="00:00:27.458" ttm:agent="v1">
+        <span begin="00:00:24.414" end="00:00:24.947">Esa </span>
+        <span begin="00:00:24.947" end="00:00:25.907">mujer </span>
+        <span begin="00:00:25.907" end="00:00:26.081">me </span>
+        <span begin="00:00:26.081" end="00:00:26.393">está </span>
+        <span begin="00:00:26.393" end="00:00:27.458">matando </span>
+      </p>
+      <p begin="00:00:28.281" end="00:00:30.670" ttm:agent="v1">
+        <span begin="00:00:28.281" end="00:00:28.510">Me </span>
+        <span begin="00:00:28.510" end="00:00:28.676">ha </span>
+        <span begin="00:00:28.676" end="00:00:29.409">espinado </span>
+        <span begin="00:00:29.409" end="00:00:29.668">el </span>
+        <span begin="00:00:29.668" end="00:00:30.670">corazón </span>
+      </p>
+      <p begin="00:00:32.372" end="00:00:34.792" ttm:agent="v1">
+        <span begin="00:00:32.372" end="00:00:32.699">Por </span>
+        <span begin="00:00:32.699" end="00:00:33.003">más </span>
+        <span begin="00:00:33.003" end="00:00:33.187">que </span>
+        <span begin="00:00:33.187" end="00:00:33.471">trato </span>
+        <span begin="00:00:33.471" end="00:00:33.585">de </span>
+        <span begin="00:00:33.585" end="00:00:34.792">olvidarla </span>
+      </p>
+      <p begin="00:00:35.843" end="00:00:38.686" ttm:agent="v1">
+        <span begin="00:00:35.843" end="00:00:36.187">Mi </span>
+        <span begin="00:00:36.187" end="00:00:37.457">alma </span>
+        <span begin="00:00:37.457" end="00:00:37.707">no </span>
+        <span begin="00:00:37.707" end="00:00:37.907">da </span>
+        <span begin="00:00:37.907" end="00:00:38.686">razón </span>
+      </p>
+      <p begin="00:00:40.376" end="00:00:42.932" ttm:agent="v1">
+        <span begin="00:00:40.376" end="00:00:40.709">Mi </span>
+        <span begin="00:00:40.709" end="00:00:41.509">corazón </span>
+        <span begin="00:00:41.509" end="00:00:42.932">aplastado </span>
+      </p>
+      <p begin="00:00:44.340" end="00:00:46.677" ttm:agent="v1">
+        <span begin="00:00:44.340" end="00:00:44.932">Dolido </span>
+        <span begin="00:00:44.932" end="00:00:45.119">y </span>
+        <span begin="00:00:45.119" end="00:00:46.677">abandonado </span>
+      </p>
+      <p begin="00:00:47.384" end="00:00:51.563" ttm:agent="v1">
+        <span begin="00:00:47.384" end="00:00:47.667">A </span>
+        <span begin="00:00:47.667" end="00:00:47.976">ver, </span>
+        <span begin="00:00:47.976" end="00:00:48.208">a </span>
+        <span begin="00:00:48.208" end="00:00:48.961">ver, </span>
+        <span begin="00:00:48.961" end="00:00:49.217">tú </span>
+        <span begin="00:00:49.217" end="00:00:49.927">sabes, </span>
+        <span begin="00:00:49.927" end="00:00:50.644">dime, </span>
+        <span begin="00:00:50.644" end="00:00:50.844">mi </span>
+        <span begin="00:00:50.844" end="00:00:51.563">amor </span>
+      </p>
+      <p begin="00:00:51.663" end="00:00:55.314" ttm:agent="v1">
+        <span begin="00:00:51.663" end="00:00:51.971">¿Cuánto </span>
+        <span begin="00:00:51.971" end="00:00:53.482">amor </span>
+        <span begin="00:00:53.482" end="00:00:53.717">y </span>
+        <span begin="00:00:53.717" end="00:00:53.983">qué </span>
+        <span begin="00:00:53.983" end="00:00:54.466">dolor </span>
+        <span begin="00:00:54.466" end="00:00:54.626">nos </span>
+        <span begin="00:00:54.626" end="00:00:55.314">quedó? </span>
+      </p>
+      <p begin="00:00:56.156" end="00:01:00.603" ttm:agent="v1">
+        <span begin="00:00:56.156" end="00:00:57.223">Ah,</span>
+        <span begin="00:00:57.223" end="00:00:58.007">ah, </span>
+        <span begin="00:00:58.007" end="00:00:58.740">ay, </span>
+        <span begin="00:00:58.740" end="00:00:59.492">corazón </span>
+        <span begin="00:00:59.492" end="00:01:00.603">espinado </span>
+      </p>
+      <p begin="00:01:00.603" end="00:01:03.403" ttm:agent="v1">
+        <span begin="00:01:00.603" end="00:01:01.248">Cómo </span>
+        <span begin="00:01:01.248" end="00:01:01.910">duele, </span>
+        <span begin="00:01:01.910" end="00:01:02.200">me </span>
+        <span begin="00:01:02.200" end="00:01:02.643">duele, </span>
+        <span begin="00:01:02.643" end="00:01:03.403">mamá </span>
+      </p>
+      <p begin="00:01:04.188" end="00:01:08.504" ttm:agent="v1">
+        <span begin="00:01:04.188" end="00:01:05.258">Ah,</span>
+        <span begin="00:01:05.258" end="00:01:05.991">ah, </span>
+        <span begin="00:01:05.991" end="00:01:06.489">ay, </span>
+        <span begin="00:01:06.489" end="00:01:06.972">cómo </span>
+        <span begin="00:01:06.972" end="00:01:07.116">me </span>
+        <span begin="00:01:07.116" end="00:01:07.481">duele </span>
+        <span begin="00:01:07.481" end="00:01:07.692">el </span>
+        <span begin="00:01:07.692" end="00:01:08.504">amor </span>
+      </p>
+      <p begin="00:01:12.719" end="00:01:15.757" ttm:agent="v1">
+        <span begin="00:01:12.719" end="00:01:13.174">Cómo </span>
+        <span begin="00:01:13.174" end="00:01:13.927">duele, </span>
+        <span begin="00:01:13.927" end="00:01:14.138">cómo </span>
+        <span begin="00:01:14.138" end="00:01:14.596">duele </span>
+        <span begin="00:01:14.596" end="00:01:14.890">el </span>
+        <span begin="00:01:14.890" end="00:01:15.757">corazón </span>
+      </p>
+      <p begin="00:01:16.328" end="00:01:18.749" ttm:agent="v1">
+        <span begin="00:01:16.328" end="00:01:16.717">Cuando </span>
+        <span begin="00:01:16.717" end="00:01:16.995">uno </span>
+        <span begin="00:01:16.995" end="00:01:17.133">es </span>
+        <span begin="00:01:17.133" end="00:01:17.456">bien </span>
+        <span begin="00:01:17.456" end="00:01:18.749">entregado </span>
+      </p>
+      <p begin="00:01:19.386" end="00:01:23.460" ttm:agent="v1">
+        <span begin="00:01:19.386" end="00:01:20.032">Pero </span>
+        <span begin="00:01:20.032" end="00:01:20.200">no </span>
+        <span begin="00:01:20.200" end="00:01:20.733">olvides, </span>
+        <span begin="00:01:20.733" end="00:01:21.517">mujer, </span>
+        <span begin="00:01:21.517" end="00:01:21.647">que </span>
+        <span begin="00:01:21.647" end="00:01:21.994">algún </span>
+        <span begin="00:01:21.994" end="00:01:22.701">día </span>
+        <span begin="00:01:22.701" end="00:01:23.460">dirás </span>
+      </p>
+      <p begin="00:01:23.610" end="00:01:27.503" ttm:agent="v1">
+        <span begin="00:01:23.610" end="00:01:23.987">&quot;Ay- </span>
+        <span begin="00:01:23.987" end="00:01:24.181">ay- </span>
+        <span begin="00:01:24.181" end="00:01:25.523">ay, </span>
+        <span begin="00:01:25.523" end="00:01:26.044">cómo </span>
+        <span begin="00:01:26.044" end="00:01:26.231">me </span>
+        <span begin="00:01:26.231" end="00:01:26.599">duele </span>
+        <span begin="00:01:26.599" end="00:01:26.790">el </span>
+        <span begin="00:01:26.790" end="00:01:27.503">amor&quot; </span>
+      </p>
+      <p begin="00:01:28.210" end="00:01:32.722" ttm:agent="v1">
+        <span begin="00:01:28.210" end="00:01:29.287">Ah,</span>
+        <span begin="00:01:29.287" end="00:01:30.015">ah, </span>
+        <span begin="00:01:30.015" end="00:01:30.706">ay, </span>
+        <span begin="00:01:30.706" end="00:01:31.495">corazón </span>
+        <span begin="00:01:31.495" end="00:01:32.722">espinado </span>
+      </p>
+      <p begin="00:01:32.722" end="00:01:35.383" ttm:agent="v1">
+        <span begin="00:01:32.722" end="00:01:33.271">Cómo </span>
+        <span begin="00:01:33.271" end="00:01:33.964">duele, </span>
+        <span begin="00:01:33.964" end="00:01:34.239">me </span>
+        <span begin="00:01:34.239" end="00:01:34.706">duele, </span>
+        <span begin="00:01:34.706" end="00:01:35.383">mamá </span>
+      </p>
+      <p begin="00:01:36.071" end="00:01:40.400" ttm:agent="v1">
+        <span begin="00:01:36.071" end="00:01:37.258">Ah,</span>
+        <span begin="00:01:37.258" end="00:01:38.032">ah, </span>
+        <span begin="00:01:38.032" end="00:01:38.461">ay, </span>
+        <span begin="00:01:38.461" end="00:01:38.999">cómo </span>
+        <span begin="00:01:38.999" end="00:01:39.127">me </span>
+        <span begin="00:01:39.127" end="00:01:39.495">duele </span>
+        <span begin="00:01:39.495" end="00:01:39.706">el </span>
+        <span begin="00:01:39.706" end="00:01:40.400">amor </span>
+      </p>
+      <p begin="00:01:44.178" end="00:01:48.738" ttm:agent="v1">
+        <span begin="00:01:44.178" end="00:01:45.282">Ah,</span>
+        <span begin="00:01:45.282" end="00:01:46.023">ah, </span>
+        <span begin="00:01:46.023" end="00:01:46.718">ay, </span>
+        <span begin="00:01:46.718" end="00:01:47.470">corazón </span>
+        <span begin="00:01:47.470" end="00:01:48.738">espinado </span>
+      </p>
+      <p begin="00:01:52.147" end="00:01:56.417" ttm:agent="v1">
+        <span begin="00:01:52.147" end="00:01:53.354">Ah,</span>
+        <span begin="00:01:53.354" end="00:01:54.032">ah, </span>
+        <span begin="00:01:54.032" end="00:01:54.482">ay, </span>
+        <span begin="00:01:54.482" end="00:01:54.964">cómo </span>
+        <span begin="00:01:54.964" end="00:01:55.130">me </span>
+        <span begin="00:01:55.130" end="00:01:55.498">duele </span>
+        <span begin="00:01:55.498" end="00:01:55.722">el </span>
+        <span begin="00:01:55.722" end="00:01:56.417">amor </span>
+      </p>
+      <p begin="00:02:00.859" end="00:02:02.518" ttm:agent="v1">
+        <span begin="00:02:00.859" end="00:02:01.019">Y </span>
+        <span begin="00:02:01.019" end="00:02:01.485">échale, </span>
+        <span begin="00:02:01.485" end="00:02:01.600">mi </span>
+        <span begin="00:02:01.600" end="00:02:02.518">Carlitos </span>
+      </p>
+      <p begin="00:02:37.269" end="00:02:40.996" ttm:agent="v1">
+        <span begin="00:02:37.269" end="00:02:38.099">Cómo </span>
+        <span begin="00:02:38.099" end="00:02:38.610">me </span>
+        <span begin="00:02:38.610" end="00:02:39.157">duele </span>
+        <span begin="00:02:39.157" end="00:02:39.592">el </span>
+        <span begin="00:02:39.592" end="00:02:40.996">olvido </span>
+      </p>
+      <p begin="00:02:45.182" end="00:02:48.663" ttm:agent="v1">
+        <span begin="00:02:45.182" end="00:02:46.115">Cómo </span>
+        <span begin="00:02:46.115" end="00:02:46.557">duele </span>
+        <span begin="00:02:46.557" end="00:02:46.957">el </span>
+        <span begin="00:02:46.957" end="00:02:48.663">corazón </span>
+      </p>
+      <p begin="00:02:53.166" end="00:02:57.009" ttm:agent="v1">
+        <span begin="00:02:53.166" end="00:02:54.143">Cómo </span>
+        <span begin="00:02:54.143" end="00:02:54.637">me </span>
+        <span begin="00:02:54.637" end="00:02:55.243">duele </span>
+        <span begin="00:02:55.243" end="00:02:56.038">estar </span>
+        <span begin="00:02:56.038" end="00:02:57.009">vivo </span>
+      </p>
+      <p begin="00:03:01.066" end="00:03:04.315" ttm:agent="v1">
+        <span begin="00:03:01.066" end="00:03:01.557">Sin </span>
+        <span begin="00:03:01.557" end="00:03:02.503">tenerte </span>
+        <span begin="00:03:02.503" end="00:03:02.563">a </span>
+        <span begin="00:03:02.563" end="00:03:02.989">un </span>
+        <span begin="00:03:02.989" end="00:03:03.474">lado, </span>
+        <span begin="00:03:03.474" end="00:03:04.315">amor </span>
+      </p>
+      <p begin="00:03:06.519" end="00:03:08.870" ttm:agent="v1">
+        <span begin="00:03:06.519" end="00:03:07.820">Corazón </span>
+        <span begin="00:03:07.820" end="00:03:08.870">espinado </span>
+      </p>
+      <p begin="00:03:10.460" end="00:03:12.790" ttm:agent="v1">
+        <span begin="00:03:10.460" end="00:03:11.798">Corazón </span>
+        <span begin="00:03:11.798" end="00:03:12.790">espinado </span>
+      </p>
+      <p begin="00:03:14.500" end="00:03:16.849" ttm:agent="v1">
+        <span begin="00:03:14.500" end="00:03:15.809">Corazón </span>
+        <span begin="00:03:15.809" end="00:03:16.849">espinado </span>
+      </p>
+      <p begin="00:03:18.517" end="00:03:20.511" ttm:agent="v1">
+        <span begin="00:03:18.517" end="00:03:19.571">Corazón </span>
+        <span begin="00:03:19.571" end="00:03:20.511">espinado </span>
+      </p>
+      <p begin="00:03:40.517" end="00:03:43.385" ttm:agent="v1">
+        <span begin="00:03:40.517" end="00:03:42.061">Corazón </span>
+        <span begin="00:03:42.061" end="00:03:43.385">espinado </span>
+      </p>
+      <p begin="00:03:44.532" end="00:03:47.380" ttm:agent="v1">
+        <span begin="00:03:44.532" end="00:03:46.063">Corazón </span>
+        <span begin="00:03:46.063" end="00:03:47.380">espinado </span>
+      </p>
+      <p begin="00:03:48.567" end="00:03:51.454" ttm:agent="v1">
+        <span begin="00:03:48.567" end="00:03:50.143">Corazón </span>
+        <span begin="00:03:50.143" end="00:03:51.454">espinado </span>
+      </p>
+      <p begin="00:03:52.498" end="00:03:55.544" ttm:agent="v1">
+        <span begin="00:03:52.498" end="00:03:54.101">Corazón </span>
+        <span begin="00:03:54.101" end="00:03:55.544">espinado </span>
+      </p>
+    </div>
+  </body>
+</tt>

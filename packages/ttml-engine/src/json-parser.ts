@@ -31,6 +31,63 @@ function sanitizeText(raw: any): string {
   return String(raw).replace(/\u200b/g, '');
 }
 
+function normChar(c: string): string {
+  return c.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+
+/**
+ * Sequential syllable alignment: marks IsPartOfWord=true on syllables that form parts of words
+ */
+export function markSyllablesPartOfWord(syllables: any[], refText?: string): any[] {
+  if (!syllables || syllables.length === 0) return [];
+  const result = syllables.map((s) => ({ ...s }));
+  if (!refText || !refText.trim() || syllables.length === 1) return result;
+
+  const rawText = refText.trim();
+  const normRaw = rawText.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+
+  let textPos = 0;
+
+  for (let i = 0; i < result.length - 1; i++) {
+    const curSyl = result[i].Text ?? result[i].text ?? '';
+    const nextSyl = result[i + 1].Text ?? result[i + 1].text ?? '';
+
+    const curClean = String(curSyl).replace(/[^a-zA-Z0-9áéíóúñüÁÉÍÓÚÑÜ]/g, '');
+    const nextClean = String(nextSyl).replace(/[^a-zA-Z0-9áéíóúñüÁÉÍÓÚÑÜ]/g, '');
+
+    if (!curClean || !nextClean) continue;
+
+    const normCur = normChar(curClean);
+    const normNext = normChar(nextClean);
+
+    let matchIdx = -1;
+    for (let p = textPos; p <= normRaw.length - normCur.length; p++) {
+      if (normRaw.substring(p, p + normCur.length) === normCur) {
+        matchIdx = p;
+        break;
+      }
+    }
+
+    if (matchIdx !== -1) {
+      const curEndInText = matchIdx + normCur.length;
+      const remainder = normRaw.substring(curEndInText);
+
+      // Check if remainder immediately starts with nextClean (no whitespace between)
+      if (remainder.startsWith(normNext) || remainder.startsWith('-' + normNext)) {
+        result[i].IsPartOfWord = true;
+      } else {
+        const matchNext = remainder.search(new RegExp('^' + normNext));
+        if (matchNext === 0) {
+          result[i].IsPartOfWord = true;
+        }
+      }
+      textPos = curEndInText;
+    }
+  }
+
+  return result;
+}
+
 function toMs(val: any): number {
   if (val === null || val === undefined || val === '') return 0;
   if (typeof val === 'number') {
@@ -117,7 +174,10 @@ export function parseJsonLyrics(
       const endMs = toMs(lead.EndTime ?? lead.endTime ?? lead.end);
       const syllables: TTMLSyllable[] = [];
 
-      const rawSyllables =
+      const refLineText =
+        sanitizeText(data.draft?.lines?.[i]?.text ?? data.draft?.Lines?.[i]?.text ?? lead.Text ?? lead.text ?? '').trim();
+
+      const rawSyllablesList =
         (Array.isArray(lead.Syllables) && lead.Syllables) ||
         (Array.isArray(lead.syllables) && lead.syllables) ||
         (Array.isArray(lead.tokens) && lead.tokens) ||
@@ -125,6 +185,11 @@ export function parseJsonLyrics(
         (Array.isArray(lead.words) && lead.words) ||
         (Array.isArray(lead.Words) && lead.Words) ||
         [];
+
+      const rawSyllables = refLineText
+        ? markSyllablesPartOfWord(rawSyllablesList, refLineText)
+        : rawSyllablesList;
+
       if (Array.isArray(rawSyllables) && rawSyllables.length > 0) {
         hasSyllables = true;
         for (let s = 0; s < rawSyllables.length; s++) {
@@ -183,7 +248,10 @@ export function parseJsonLyrics(
           const bgBegin = toMs(bgItem.StartTime ?? bgItem.start ?? beginMs);
           const bgEnd = toMs(bgItem.EndTime ?? bgItem.end ?? endMs);
           const bgSyllables: TTMLSyllable[] = [];
-          const bgRawSyllables = bgItem.Syllables || bgItem.syllables || bgItem.tokens || [];
+          const bgRawSyllablesList = bgItem.Syllables || bgItem.syllables || bgItem.tokens || [];
+          const bgRawSyllables = refLineText
+            ? markSyllablesPartOfWord(bgRawSyllablesList, bgItem.text || refLineText)
+            : bgRawSyllablesList;
 
           for (let bs = 0; bs < bgRawSyllables.length; bs++) {
             const syl = bgRawSyllables[bs];
@@ -196,7 +264,14 @@ export function parseJsonLyrics(
                   : bgEnd)
             );
             let sylText = sanitizeText(syl.Text ?? syl.text);
-            if (syl.IsPartOfWord === false || (bs < bgRawSyllables.length - 1 && !sylText.endsWith(' '))) {
+            if (syl.IsPartOfWord === false || syl.isPartOfWord === false) {
+              sylText = sylText.trimEnd() + ' ';
+            } else if (
+              syl.IsPartOfWord !== true &&
+              syl.isPartOfWord !== true &&
+              bs < bgRawSyllables.length - 1 &&
+              !sylText.endsWith(' ')
+            ) {
               sylText = sylText.trimEnd() + ' ';
             }
             bgSyllables.push({

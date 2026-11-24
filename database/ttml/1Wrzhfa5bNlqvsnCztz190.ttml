@@ -1,0 +1,417 @@
+<?xml version="1.0" encoding="utf-8"?>
+<tt xmlns="http://www.w3.org/ns/ttml"
+    xmlns:ttm="http://www.w3.org/ns/ttml#metadata"
+    xmlns:itunes="http://music.apple.com/lyric-ttml-extensions"
+    xml:lang="en">
+  <head>
+    <metadata>
+      <ttm:title>Devuélveme a mi chica</ttm:title>
+      <ttm:agent>Hombres G</ttm:agent>
+      <itunes:spotifyId>1Wrzhfa5bNlqvsnCztz190</itunes:spotifyId>
+      <itunes:duration>00:03:14.080</itunes:duration>
+      <itunes:contributor>Bru</itunes:contributor>
+    </metadata>
+  </head>
+  <body dur="00:03:14.080">
+    <div>
+      <p begin="00:00:12.010" end="00:00:15.314" ttm:agent="v1">
+        <span begin="00:00:12.010" end="00:00:12.204">Es</span>
+        <span begin="00:00:12.204" end="00:00:12.369">toy </span>
+        <span begin="00:00:12.369" end="00:00:12.704">llo</span>
+        <span begin="00:00:12.704" end="00:00:13.096">ran</span>
+        <span begin="00:00:13.096" end="00:00:13.146">do </span>
+        <span begin="00:00:13.108" end="00:00:13.450">en </span>
+        <span begin="00:00:13.450" end="00:00:13.500">mi </span>
+        <span begin="00:00:13.459" end="00:00:13.669">ha</span>
+        <span begin="00:00:13.669" end="00:00:13.923">bi</span>
+        <span begin="00:00:13.923" end="00:00:14.142">ta</span>
+        <span begin="00:00:14.142" end="00:00:15.314">ción </span>
+      </p>
+      <p begin="00:00:17.601" end="00:00:20.586" ttm:agent="v1">
+        <span begin="00:00:17.601" end="00:00:17.778">To</span>
+        <span begin="00:00:17.778" end="00:00:17.899">do </span>
+        <span begin="00:00:17.899" end="00:00:18.285">se </span>
+        <span begin="00:00:18.285" end="00:00:18.608">nu</span>
+        <span begin="00:00:18.608" end="00:00:18.658">bla </span>
+        <span begin="00:00:18.618" end="00:00:18.964">a </span>
+        <span begin="00:00:18.964" end="00:00:19.014">mi </span>
+        <span begin="00:00:18.974" end="00:00:19.175">al</span>
+        <span begin="00:00:19.175" end="00:00:19.477">re</span>
+        <span begin="00:00:19.477" end="00:00:19.676">de</span>
+        <span begin="00:00:19.676" end="00:00:20.586">dor </span>
+      </p>
+      <p begin="00:00:23.140" end="00:00:26.385" ttm:agent="v1">
+        <span begin="00:00:23.140" end="00:00:23.289">E</span>
+        <span begin="00:00:23.289" end="00:00:23.483">lla </span>
+        <span begin="00:00:23.483" end="00:00:23.768">se </span>
+        <span begin="00:00:23.768" end="00:00:24.146">fue </span>
+        <span begin="00:00:24.146" end="00:00:24.526">con </span>
+        <span begin="00:00:24.526" end="00:00:24.701">un </span>
+        <span begin="00:00:24.701" end="00:00:25.003">ni</span>
+        <span begin="00:00:25.003" end="00:00:25.230">ño </span>
+        <span begin="00:00:25.230" end="00:00:25.572">pi</span>
+        <span begin="00:00:25.572" end="00:00:26.385">jo </span>
+      </p>
+      <p begin="00:00:28.619" end="00:00:33.928" ttm:agent="v1">
+        <span begin="00:00:28.619" end="00:00:28.778">Tie</span>
+        <span begin="00:00:28.778" end="00:00:28.828">ne </span>
+        <span begin="00:00:28.795" end="00:00:28.998">un </span>
+        <span begin="00:00:28.998" end="00:00:29.299">Ford </span>
+        <span begin="00:00:29.299" end="00:00:29.687">Fies</span>
+        <span begin="00:00:29.687" end="00:00:29.986">ta </span>
+        <span begin="00:00:29.986" end="00:00:30.370">blan</span>
+        <span begin="00:00:30.370" end="00:00:31.421">co </span>
+        <span begin="00:00:31.421" end="00:00:31.624">y </span>
+        <span begin="00:00:31.624" end="00:00:31.814">un </span>
+        <span begin="00:00:31.814" end="00:00:32.090">jer</span>
+        <span begin="00:00:32.090" end="00:00:32.321">sey </span>
+        <span begin="00:00:32.321" end="00:00:32.734">a</span>
+        <span begin="00:00:32.734" end="00:00:32.881">ma</span>
+        <span begin="00:00:32.881" end="00:00:33.310">ri</span>
+        <span begin="00:00:33.310" end="00:00:33.928">llo </span>
+      </p>
+      <p begin="00:00:34.359" end="00:00:37.014" ttm:agent="v1">
+        <span begin="00:00:34.359" end="00:00:34.550">Por </span>
+        <span begin="00:00:34.550" end="00:00:34.911">el </span>
+        <span begin="00:00:34.911" end="00:00:35.266">par</span>
+        <span begin="00:00:35.266" end="00:00:35.582">que </span>
+        <span begin="00:00:35.582" end="00:00:35.735">les </span>
+        <span begin="00:00:35.735" end="00:00:35.833">ve</span>
+        <span begin="00:00:35.833" end="00:00:36.088">o </span>
+        <span begin="00:00:36.088" end="00:00:36.310">pa</span>
+        <span begin="00:00:36.310" end="00:00:37.014">sar </span>
+      </p>
+      <p begin="00:00:39.774" end="00:00:42.714" ttm:agent="v1">
+        <span begin="00:00:39.774" end="00:00:39.920">Cuan</span>
+        <span begin="00:00:39.920" end="00:00:40.099">do </span>
+        <span begin="00:00:40.099" end="00:00:40.424">se </span>
+        <span begin="00:00:40.424" end="00:00:40.795">be</span>
+        <span begin="00:00:40.795" end="00:00:41.175">san, </span>
+        <span begin="00:00:41.175" end="00:00:41.324">lo </span>
+        <span begin="00:00:41.324" end="00:00:41.488">pa</span>
+        <span begin="00:00:41.488" end="00:00:41.708">so </span>
+        <span begin="00:00:41.708" end="00:00:41.839">fa</span>
+        <span begin="00:00:41.839" end="00:00:42.714">tal </span>
+      </p>
+      <p begin="00:00:45.300" end="00:00:48.451" ttm:agent="v1">
+        <span begin="00:00:45.300" end="00:00:45.503">Voy </span>
+        <span begin="00:00:45.503" end="00:00:45.642">a </span>
+        <span begin="00:00:45.642" end="00:00:45.989">ven</span>
+        <span begin="00:00:45.989" end="00:00:46.388">gar</span>
+        <span begin="00:00:46.388" end="00:00:46.695">me </span>
+        <span begin="00:00:46.695" end="00:00:46.745">de </span>
+        <span begin="00:00:46.702" end="00:00:46.915">e</span>
+        <span begin="00:00:46.915" end="00:00:47.095">se </span>
+        <span begin="00:00:47.095" end="00:00:47.427">ma</span>
+        <span begin="00:00:47.427" end="00:00:47.749">ri</span>
+        <span begin="00:00:47.749" end="00:00:48.451">ca </span>
+      </p>
+      <p begin="00:00:50.925" end="00:00:55.938" ttm:agent="v1">
+        <span begin="00:00:50.925" end="00:00:51.080">Voy </span>
+        <span begin="00:00:51.080" end="00:00:51.215">a </span>
+        <span begin="00:00:51.215" end="00:00:51.590">lle</span>
+        <span begin="00:00:51.590" end="00:00:51.940">nar</span>
+        <span begin="00:00:51.940" end="00:00:51.990">le </span>
+        <span begin="00:00:51.947" end="00:00:52.284">el </span>
+        <span begin="00:00:52.284" end="00:00:52.588">cue</span>
+        <span begin="00:00:52.588" end="00:00:53.689">llo </span>
+        <span begin="00:00:53.689" end="00:00:53.869">de </span>
+        <span begin="00:00:53.869" end="00:00:54.013">pol</span>
+        <span begin="00:00:54.013" end="00:00:54.358">vos </span>
+        <span begin="00:00:54.358" end="00:00:54.669">pi</span>
+        <span begin="00:00:54.669" end="00:00:55.080">ca-</span>
+        <span begin="00:00:55.080" end="00:00:55.593">pi</span>
+        <span begin="00:00:55.593" end="00:00:55.938">ca </span>
+      </p>
+      <p begin="00:00:55.938" end="00:01:00.760" ttm:agent="v1">
+        <span begin="00:00:55.938" end="00:00:56.318">Su</span>
+        <span begin="00:00:56.318" end="00:00:56.793">fre, </span>
+        <span begin="00:00:56.793" end="00:00:57.152">ma</span>
+        <span begin="00:00:57.152" end="00:00:58.548">món, </span>
+        <span begin="00:00:58.548" end="00:00:58.678">de</span>
+        <span begin="00:00:58.678" end="00:00:58.989">vuél</span>
+        <span begin="00:00:58.989" end="00:00:59.163">ve</span>
+        <span begin="00:00:59.163" end="00:00:59.213">me </span>
+        <span begin="00:00:59.201" end="00:00:59.543">a </span>
+        <span begin="00:00:59.543" end="00:00:59.920">mi </span>
+        <span begin="00:00:59.920" end="00:01:00.276">chi</span>
+        <span begin="00:01:00.276" end="00:01:00.760">ca </span>
+      </p>
+      <p begin="00:01:01.276" end="00:01:06.438" ttm:agent="v1">
+        <span begin="00:01:01.276" end="00:01:01.490">O </span>
+        <span begin="00:01:01.490" end="00:01:01.649">te </span>
+        <span begin="00:01:01.649" end="00:01:01.946">re</span>
+        <span begin="00:01:01.946" end="00:01:02.346">tor</span>
+        <span begin="00:01:02.346" end="00:01:02.822">ce</span>
+        <span begin="00:01:02.822" end="00:01:03.543">rás </span>
+        <span begin="00:01:03.543" end="00:01:03.927">en</span>
+        <span begin="00:01:03.927" end="00:01:04.252">tre </span>
+        <span begin="00:01:04.252" end="00:01:04.633">pol</span>
+        <span begin="00:01:04.633" end="00:01:04.955">vos </span>
+        <span begin="00:01:04.955" end="00:01:05.146">pi</span>
+        <span begin="00:01:05.146" end="00:01:05.491">ca-</span>
+        <span begin="00:01:05.491" end="00:01:05.792">pi</span>
+        <span begin="00:01:05.792" end="00:01:06.438">ca </span>
+      </p>
+      <p begin="00:01:06.991" end="00:01:11.965" ttm:agent="v1">
+        <span begin="00:01:06.991" end="00:01:07.375">Su</span>
+        <span begin="00:01:07.375" end="00:01:07.874">fre, </span>
+        <span begin="00:01:07.874" end="00:01:08.203">ma</span>
+        <span begin="00:01:08.203" end="00:01:09.647">món, </span>
+        <span begin="00:01:09.647" end="00:01:09.793">de</span>
+        <span begin="00:01:09.793" end="00:01:10.061">vuél</span>
+        <span begin="00:01:10.061" end="00:01:10.316">ve</span>
+        <span begin="00:01:10.316" end="00:01:10.366">me </span>
+        <span begin="00:01:10.334" end="00:01:10.691">a </span>
+        <span begin="00:01:10.691" end="00:01:10.990">mi </span>
+        <span begin="00:01:10.990" end="00:01:11.411">chi</span>
+        <span begin="00:01:11.411" end="00:01:11.965">ca </span>
+      </p>
+      <p begin="00:01:12.384" end="00:01:17.680" ttm:agent="v1">
+        <span begin="00:01:12.384" end="00:01:12.551">O </span>
+        <span begin="00:01:12.551" end="00:01:12.720">te </span>
+        <span begin="00:01:12.720" end="00:01:13.096">re</span>
+        <span begin="00:01:13.096" end="00:01:13.465">tor</span>
+        <span begin="00:01:13.465" end="00:01:13.990">ce</span>
+        <span begin="00:01:13.990" end="00:01:14.642">rás </span>
+        <span begin="00:01:14.642" end="00:01:15.030">en</span>
+        <span begin="00:01:15.030" end="00:01:15.377">tre </span>
+        <span begin="00:01:15.377" end="00:01:15.691">pol</span>
+        <span begin="00:01:15.691" end="00:01:16.091">vos </span>
+        <span begin="00:01:16.091" end="00:01:16.224">pi</span>
+        <span begin="00:01:16.224" end="00:01:16.595">ca-</span>
+        <span begin="00:01:16.595" end="00:01:16.910">pi</span>
+        <span begin="00:01:16.910" end="00:01:17.680">ca </span>
+      </p>
+      <p begin="00:01:41.021" end="00:01:43.836" ttm:agent="v1">
+        <span begin="00:01:41.021" end="00:01:41.098">Le </span>
+        <span begin="00:01:41.098" end="00:01:41.267">he </span>
+        <span begin="00:01:41.267" end="00:01:41.555">que</span>
+        <span begin="00:01:41.555" end="00:01:41.925">ma</span>
+        <span begin="00:01:41.925" end="00:01:42.265">do </span>
+        <span begin="00:01:42.265" end="00:01:42.603">su </span>
+        <span begin="00:01:42.603" end="00:01:42.983">jer</span>
+        <span begin="00:01:42.983" end="00:01:43.836">sey </span>
+      </p>
+      <p begin="00:01:46.446" end="00:01:49.524" ttm:agent="v1">
+        <span begin="00:01:46.446" end="00:01:46.610">Y </span>
+        <span begin="00:01:46.610" end="00:01:46.660">se </span>
+        <span begin="00:01:46.615" end="00:01:46.797">ha </span>
+        <span begin="00:01:46.797" end="00:01:47.126">com</span>
+        <span begin="00:01:47.126" end="00:01:47.496">pra</span>
+        <span begin="00:01:47.496" end="00:01:47.842">do </span>
+        <span begin="00:01:47.842" end="00:01:48.194">cin</span>
+        <span begin="00:01:48.194" end="00:01:48.244">co </span>
+        <span begin="00:01:48.200" end="00:01:48.512">o </span>
+        <span begin="00:01:48.512" end="00:01:49.524">seis </span>
+      </p>
+      <p begin="00:01:52.187" end="00:01:55.063" ttm:agent="v1">
+        <span begin="00:01:52.187" end="00:01:52.351">Voy </span>
+        <span begin="00:01:52.351" end="00:01:52.716">a </span>
+        <span begin="00:01:52.716" end="00:01:53.076">des</span>
+        <span begin="00:01:53.076" end="00:01:53.409">tro</span>
+        <span begin="00:01:53.409" end="00:01:53.737">zar</span>
+        <span begin="00:01:53.737" end="00:01:53.787">le </span>
+        <span begin="00:01:53.741" end="00:01:54.104">el </span>
+        <span begin="00:01:54.104" end="00:01:54.463">co</span>
+        <span begin="00:01:54.463" end="00:01:55.063">che </span>
+      </p>
+      <p begin="00:01:57.581" end="00:02:02.789" ttm:agent="v1">
+        <span begin="00:01:57.581" end="00:01:57.720">Lo </span>
+        <span begin="00:01:57.720" end="00:01:57.893">ten</span>
+        <span begin="00:01:57.893" end="00:01:58.227">go </span>
+        <span begin="00:01:58.227" end="00:01:58.623">pre</span>
+        <span begin="00:01:58.623" end="00:01:58.983">pa</span>
+        <span begin="00:01:58.983" end="00:01:59.283">ra</span>
+        <span begin="00:01:59.283" end="00:02:00.534">do, </span>
+        <span begin="00:02:00.534" end="00:02:01.050">voy </span>
+        <span begin="00:02:01.050" end="00:02:01.370">es</span>
+        <span begin="00:02:01.370" end="00:02:01.710">ta </span>
+        <span begin="00:02:01.710" end="00:02:02.085">no</span>
+        <span begin="00:02:02.085" end="00:02:02.789">che </span>
+      </p>
+      <p begin="00:02:03.157" end="00:02:05.937" ttm:agent="v1">
+        <span begin="00:02:03.157" end="00:02:03.318">No </span>
+        <span begin="00:02:03.318" end="00:02:03.437">te </span>
+        <span begin="00:02:03.437" end="00:02:03.763">rei</span>
+        <span begin="00:02:03.763" end="00:02:04.168">rás </span>
+        <span begin="00:02:04.168" end="00:02:04.483">nun</span>
+        <span begin="00:02:04.483" end="00:02:04.682">ca </span>
+        <span begin="00:02:04.682" end="00:02:05.028">más </span>
+        <span begin="00:02:05.028" end="00:02:05.188">de </span>
+        <span begin="00:02:05.188" end="00:02:05.937">mí </span>
+      </p>
+      <p begin="00:02:08.646" end="00:02:11.460" ttm:agent="v1">
+        <span begin="00:02:08.646" end="00:02:08.814">Lo </span>
+        <span begin="00:02:08.814" end="00:02:09.008">sien</span>
+        <span begin="00:02:09.008" end="00:02:09.356">to </span>
+        <span begin="00:02:09.356" end="00:02:09.721">ne</span>
+        <span begin="00:02:09.721" end="00:02:10.045">ne, </span>
+        <span begin="00:02:10.045" end="00:02:10.225">vas </span>
+        <span begin="00:02:10.225" end="00:02:10.364">a </span>
+        <span begin="00:02:10.364" end="00:02:10.741">mo</span>
+        <span begin="00:02:10.741" end="00:02:11.460">rir </span>
+      </p>
+      <p begin="00:02:14.417" end="00:02:17.355" ttm:agent="v1">
+        <span begin="00:02:14.417" end="00:02:14.580">Me </span>
+        <span begin="00:02:14.580" end="00:02:14.874">qui</span>
+        <span begin="00:02:14.874" end="00:02:15.286">tas</span>
+        <span begin="00:02:15.286" end="00:02:15.434">te </span>
+        <span begin="00:02:15.434" end="00:02:15.659">lo </span>
+        <span begin="00:02:15.659" end="00:02:15.800">que </span>
+        <span begin="00:02:15.800" end="00:02:16.125">más </span>
+        <span begin="00:02:16.125" end="00:02:16.316">que</span>
+        <span begin="00:02:16.316" end="00:02:16.670">rí</span>
+        <span begin="00:02:16.670" end="00:02:17.355">a </span>
+      </p>
+      <p begin="00:02:19.773" end="00:02:24.808" ttm:agent="v1">
+        <span begin="00:02:19.773" end="00:02:19.974">Y </span>
+        <span begin="00:02:19.974" end="00:02:20.135">vol</span>
+        <span begin="00:02:20.135" end="00:02:20.384">ve</span>
+        <span begin="00:02:20.384" end="00:02:20.831">rá </span>
+        <span begin="00:02:20.831" end="00:02:21.197">con</span>
+        <span begin="00:02:21.197" end="00:02:21.514">mi</span>
+        <span begin="00:02:21.514" end="00:02:22.784">go, </span>
+        <span begin="00:02:22.784" end="00:02:22.927">vol</span>
+        <span begin="00:02:22.927" end="00:02:23.240">ve</span>
+        <span begin="00:02:23.240" end="00:02:23.290">rá </span>
+        <span begin="00:02:23.278" end="00:02:23.602">al</span>
+        <span begin="00:02:23.602" end="00:02:23.980">gún </span>
+        <span begin="00:02:23.980" end="00:02:24.446">dí</span>
+        <span begin="00:02:24.446" end="00:02:24.808">a </span>
+      </p>
+      <p begin="00:02:24.808" end="00:02:29.696" ttm:agent="v1">
+        <span begin="00:02:24.808" end="00:02:25.177">Su</span>
+        <span begin="00:02:25.177" end="00:02:25.739">fre, </span>
+        <span begin="00:02:25.739" end="00:02:26.046">ma</span>
+        <span begin="00:02:26.046" end="00:02:27.463">món, </span>
+        <span begin="00:02:27.463" end="00:02:27.612">de</span>
+        <span begin="00:02:27.612" end="00:02:27.949">vuél</span>
+        <span begin="00:02:27.949" end="00:02:28.095">ve</span>
+        <span begin="00:02:28.095" end="00:02:28.145">me </span>
+        <span begin="00:02:28.106" end="00:02:28.449">a </span>
+        <span begin="00:02:28.449" end="00:02:28.797">mi </span>
+        <span begin="00:02:28.797" end="00:02:29.193">chi</span>
+        <span begin="00:02:29.193" end="00:02:29.696">ca </span>
+      </p>
+      <p begin="00:02:30.182" end="00:02:35.265" ttm:agent="v1">
+        <span begin="00:02:30.182" end="00:02:30.387">O </span>
+        <span begin="00:02:30.387" end="00:02:30.551">te </span>
+        <span begin="00:02:30.551" end="00:02:30.846">re</span>
+        <span begin="00:02:30.846" end="00:02:31.206">tor</span>
+        <span begin="00:02:31.206" end="00:02:31.735">ce</span>
+        <span begin="00:02:31.735" end="00:02:32.457">rás </span>
+        <span begin="00:02:32.457" end="00:02:32.851">en</span>
+        <span begin="00:02:32.851" end="00:02:33.202">tre </span>
+        <span begin="00:02:33.202" end="00:02:33.542">pol</span>
+        <span begin="00:02:33.542" end="00:02:33.845">vos </span>
+        <span begin="00:02:33.845" end="00:02:34.067">pi</span>
+        <span begin="00:02:34.067" end="00:02:34.372">ca-</span>
+        <span begin="00:02:34.372" end="00:02:34.737">pi</span>
+        <span begin="00:02:34.737" end="00:02:35.265">ca </span>
+      </p>
+      <p begin="00:02:35.931" end="00:02:40.875" ttm:agent="v1">
+        <span begin="00:02:35.931" end="00:02:36.241">Su</span>
+        <span begin="00:02:36.241" end="00:02:36.807">fre, </span>
+        <span begin="00:02:36.807" end="00:02:37.098">ma</span>
+        <span begin="00:02:37.098" end="00:02:38.507">món, </span>
+        <span begin="00:02:38.507" end="00:02:38.732">de</span>
+        <span begin="00:02:38.732" end="00:02:38.928">vuél</span>
+        <span begin="00:02:38.928" end="00:02:39.181">ve</span>
+        <span begin="00:02:39.181" end="00:02:39.231">me </span>
+        <span begin="00:02:39.188" end="00:02:39.570">a </span>
+        <span begin="00:02:39.570" end="00:02:39.885">mi </span>
+        <span begin="00:02:39.885" end="00:02:40.299">chi</span>
+        <span begin="00:02:40.299" end="00:02:40.875">ca </span>
+      </p>
+      <p begin="00:02:41.328" end="00:02:46.475" ttm:agent="v1">
+        <span begin="00:02:41.328" end="00:02:41.499">O </span>
+        <span begin="00:02:41.499" end="00:02:41.660">te </span>
+        <span begin="00:02:41.660" end="00:02:42.025">re</span>
+        <span begin="00:02:42.025" end="00:02:42.331">tor</span>
+        <span begin="00:02:42.331" end="00:02:42.839">ce</span>
+        <span begin="00:02:42.839" end="00:02:43.530">rás </span>
+        <span begin="00:02:43.530" end="00:02:43.923">en</span>
+        <span begin="00:02:43.923" end="00:02:44.244">tre </span>
+        <span begin="00:02:44.244" end="00:02:44.615">pol</span>
+        <span begin="00:02:44.615" end="00:02:44.967">vos </span>
+        <span begin="00:02:44.967" end="00:02:45.140">pi</span>
+        <span begin="00:02:45.140" end="00:02:45.475">ca-</span>
+        <span begin="00:02:45.475" end="00:02:45.774">pi</span>
+        <span begin="00:02:45.774" end="00:02:46.475">ca </span>
+      </p>
+      <p begin="00:02:47.003" end="00:02:54.899" ttm:agent="v1">
+        <span begin="00:02:47.003" end="00:02:47.345">Su</span>
+        <span begin="00:02:47.345" end="00:02:47.923">fre, </span>
+        <span begin="00:02:47.923" end="00:02:48.199">ma</span>
+        <span begin="00:02:48.199" end="00:02:54.899">món </span>
+      </p>
+      <p begin="00:02:47.003" end="00:02:51.851" ttm:agent="v1">
+        <span begin="00:02:47.003" end="00:02:47.345">Su</span>
+        <span begin="00:02:47.345" end="00:02:47.923">fre, </span>
+        <span begin="00:02:47.923" end="00:02:48.286">ma</span>
+        <span begin="00:02:48.286" end="00:02:49.677">món, </span>
+        <span begin="00:02:49.677" end="00:02:49.841">de</span>
+        <span begin="00:02:49.841" end="00:02:50.117">vuél</span>
+        <span begin="00:02:50.117" end="00:02:50.328">ve</span>
+        <span begin="00:02:50.328" end="00:02:50.378">me </span>
+        <span begin="00:02:50.334" end="00:02:50.691">a </span>
+        <span begin="00:02:50.691" end="00:02:51.051">mi </span>
+        <span begin="00:02:51.051" end="00:02:51.370">chi</span>
+        <span begin="00:02:51.370" end="00:02:51.851">ca </span>
+      </p>
+      <p begin="00:02:52.399" end="00:02:57.471" ttm:agent="v1">
+        <span begin="00:02:52.399" end="00:02:52.601">O </span>
+        <span begin="00:02:52.601" end="00:02:52.779">te </span>
+        <span begin="00:02:52.779" end="00:02:53.065">re</span>
+        <span begin="00:02:53.065" end="00:02:53.410">tor</span>
+        <span begin="00:02:53.410" end="00:02:54.001">ce</span>
+        <span begin="00:02:54.001" end="00:02:54.645">rás </span>
+        <span begin="00:02:54.645" end="00:02:55.046">en</span>
+        <span begin="00:02:55.046" end="00:02:55.351">tre </span>
+        <span begin="00:02:55.351" end="00:02:55.745">pol</span>
+        <span begin="00:02:55.745" end="00:02:56.126">vos </span>
+        <span begin="00:02:56.126" end="00:02:56.241">pi</span>
+        <span begin="00:02:56.241" end="00:02:56.579">ca-</span>
+        <span begin="00:02:56.579" end="00:02:56.906">pi</span>
+        <span begin="00:02:56.906" end="00:02:57.471">ca </span>
+      </p>
+      <p begin="00:02:58.128" end="00:03:02.909" ttm:agent="v1">
+        <span begin="00:02:58.128" end="00:02:58.475">Su</span>
+        <span begin="00:02:58.475" end="00:02:59.010">fre, </span>
+        <span begin="00:02:59.010" end="00:02:59.360">ma</span>
+        <span begin="00:02:59.360" end="00:03:00.724">món, </span>
+        <span begin="00:03:00.724" end="00:03:00.943">de</span>
+        <span begin="00:03:00.943" end="00:03:01.218">vuél</span>
+        <span begin="00:03:01.218" end="00:03:01.416">ve</span>
+        <span begin="00:03:01.416" end="00:03:01.466">me </span>
+        <span begin="00:03:01.422" end="00:03:01.767">a </span>
+        <span begin="00:03:01.767" end="00:03:02.098">mi </span>
+        <span begin="00:03:02.098" end="00:03:02.506">chi</span>
+        <span begin="00:03:02.506" end="00:03:02.909">ca </span>
+      </p>
+      <p begin="00:02:58.138" end="00:03:06.488" ttm:agent="v1">
+        <span begin="00:02:58.138" end="00:02:58.472">Su</span>
+        <span begin="00:02:58.472" end="00:02:59.028">fre, </span>
+        <span begin="00:02:59.028" end="00:02:59.361">ma</span>
+        <span begin="00:02:59.361" end="00:03:06.488">món </span>
+      </p>
+      <p begin="00:03:03.521" end="00:03:08.571" ttm:agent="v1">
+        <span begin="00:03:03.521" end="00:03:03.725">O </span>
+        <span begin="00:03:03.725" end="00:03:03.885">te </span>
+        <span begin="00:03:03.885" end="00:03:04.181">re</span>
+        <span begin="00:03:04.181" end="00:03:04.558">tor</span>
+        <span begin="00:03:04.558" end="00:03:05.047">ce</span>
+        <span begin="00:03:05.047" end="00:03:05.751">rás </span>
+        <span begin="00:03:05.751" end="00:03:06.160">en</span>
+        <span begin="00:03:06.160" end="00:03:06.478">tre </span>
+        <span begin="00:03:06.478" end="00:03:06.812">pol</span>
+        <span begin="00:03:06.812" end="00:03:07.182">vos </span>
+        <span begin="00:03:07.182" end="00:03:07.362">pi</span>
+        <span begin="00:03:07.362" end="00:03:07.746">ca-</span>
+        <span begin="00:03:07.746" end="00:03:08.058">pi</span>
+        <span begin="00:03:08.058" end="00:03:08.571">ca </span>
+      </p>
+    </div>
+  </body>
+</tt>
