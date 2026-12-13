@@ -266,15 +266,7 @@ export const App: React.FC = () => {
         }
       },
       onError: () => {
-        // If Spotify error occurs (e.g. non-premium), fallback to audio preview
-        const song = activeSongRef.current;
-        if (currentPlaybackSourceRef.current === 'spotify' && audioEngineRef.current) {
-          setCurrentPlaybackSource('preview');
-          if (song?.previewUrl) {
-            audioEngineRef.current.loadTrack(song.previewUrl, song.durationMs);
-            audioEngineRef.current.play().catch(() => {});
-          }
-        }
+        // Spotify-only mode: do not switch to YouTube or preview
       },
     });
 
@@ -731,20 +723,8 @@ export const App: React.FC = () => {
     youtubePlayerRef.current?.pause();
     spotifyPlayerRef.current?.pause();
 
-    // Auto-switch audio playback engine to this track (Spotify-only)
-    if (spotifyToken && isSpotifyPremium && song.spotifyId && spotifyPlayerRef.current) {
-      setCurrentPlaybackSource('spotify');
-    } else if (song.previewUrl && audioEngineRef.current) {
-      setCurrentPlaybackSource('preview');
-      audioEngineRef.current.loadTrack(song.previewUrl, song.durationMs);
-    } else {
-      setCurrentPlaybackSource('preview');
-      resolveTrackPreviewUrl(song.title, song.artist).then((url) => {
-        if (url && audioEngineRef.current) {
-          audioEngineRef.current.loadTrack(url, song.durationMs);
-        }
-      });
-    }
+    // Spotify-only playback mode
+    setCurrentPlaybackSource('spotify');
 
     // Auto-fetch synchronized lyrics for workstation or load saved track draft
     setStudioRawTtml(null);
@@ -858,17 +838,8 @@ export const App: React.FC = () => {
         setDurationMs(dur);
         setCurrentTimeMs(0);
 
-        // Auto-switch audio playback engine to the newly loaded song (Spotify-only)
-        if (cleanSpotifyId && isSpotifyPremium && spotifyPlayerRef.current) {
-          setCurrentPlaybackSource('spotify');
-        } else if (audioEngineRef.current) {
-          setCurrentPlaybackSource('preview');
-          resolveTrackPreviewUrl(songTitle, songArtist).then((url) => {
-            if (url && audioEngineRef.current) {
-              audioEngineRef.current.loadTrack(url, dur);
-            }
-          });
-        }
+        // Spotify-only playback mode
+        setCurrentPlaybackSource('spotify');
 
         return merged;
       });
@@ -922,17 +893,9 @@ export const App: React.FC = () => {
     [activeSong, studioMetadata]
   );
 
-  // Play Song Card Handler: Selects best available audio source and starts playback
+  // Play Song Card Handler: Spotify-only playback (no preview or YouTube fallback)
   const handlePlaySongCard = useCallback(async (song: UnifiedSongItem) => {
-    let playableSong = song;
-
-    // Resolve audio preview stream if needed
-    if (!playableSong.previewUrl) {
-      const resolved = await resolveTrackPreviewUrl(playableSong.title, playableSong.artist);
-      if (resolved) {
-        playableSong = { ...playableSong, previewUrl: resolved };
-      }
-    }
+    const playableSong = song;
 
     setActiveSong(playableSong);
     setIsLyricsPopupOpen(true);
@@ -944,16 +907,10 @@ export const App: React.FC = () => {
     youtubePlayerRef.current?.pause();
     spotifyPlayerRef.current?.pause();
 
-    // Source Selection Priority (Spotify-only):
-    // 1. Spotify Web Playback SDK (if user connected with Spotify Premium)
-    // 2. Audio Preview (30-second preview fallback)
+    // Spotify-only playback
+    setCurrentPlaybackSource('spotify');
     if (spotifyToken && isSpotifyPremium && playableSong.spotifyId && spotifyPlayerRef.current) {
-      setCurrentPlaybackSource('spotify');
       await spotifyPlayerRef.current.playTrack(playableSong.spotifyId, 0);
-    } else if (audioEngineRef.current) {
-      setCurrentPlaybackSource('preview');
-      audioEngineRef.current.loadTrack(playableSong.previewUrl, playableSong.durationMs);
-      await audioEngineRef.current.play().catch(() => {});
     }
 
     // Update studio metadata
@@ -1057,10 +1014,8 @@ export const App: React.FC = () => {
     clearSpotifyAuth();
     setSpotifyToken(null);
     setSpotifyUser(null);
-    if (currentPlaybackSource === 'spotify') {
-      setCurrentPlaybackSource('preview');
-      audioEngineRef.current?.play();
-    }
+    spotifyPlayerRef.current?.pause();
+    setIsPlaying(false);
   };
 
   // Sync Editor Workstation Save & Export Handlers
