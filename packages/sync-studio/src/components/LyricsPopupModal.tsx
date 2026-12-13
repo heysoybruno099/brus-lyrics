@@ -162,31 +162,6 @@ export const LyricsPopupModal: React.FC<LyricsPopupModalProps> = ({
                     Open in YouTube Music
                   </a>
                 )}
-                {onOpenStudio && (
-                  <button
-                    type="button"
-                    onClick={() => {
-                      onClose();
-                      onOpenStudio(song);
-                    }}
-                    title="Open sync workstation to add lyrics"
-                    style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: 4,
-                      padding: '2px 8px',
-                      borderRadius: 4,
-                      backgroundColor: '#ffffff',
-                      color: '#09090b',
-                      border: '1px solid #ffffff',
-                      fontSize: 10,
-                      fontWeight: 700,
-                      cursor: 'pointer',
-                    }}
-                  >
-                    Add Lyrics
-                  </button>
-                )}
               </div>
             </div>
           </div>
@@ -276,37 +251,6 @@ export const LyricsPopupModal: React.FC<LyricsPopupModalProps> = ({
           ) : lines.length === 0 ? (
             <div className="lyrics-status-center">
               <span className="lyrics-empty-notice">No synchronized lyrics available for this song yet.</span>
-              <span className="lyrics-empty-help">Sign in with Discord to be the first to sync it in the studio.</span>
-              {onOpenStudio && (
-                <button
-                  type="button"
-                  className="btn-add-lyrics"
-                  onClick={() => {
-                    onClose();
-                    onOpenStudio(song);
-                  }}
-                  style={{
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: 6,
-                    padding: '8px 18px',
-                    backgroundColor: '#ffffff',
-                    color: '#09090b',
-                    border: '1px solid #ffffff',
-                    borderRadius: 6,
-                    fontSize: 13,
-                    fontWeight: 700,
-                    cursor: 'pointer',
-                    marginTop: 14,
-                  }}
-                >
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-                    <line x1="12" y1="5" x2="12" y2="19" />
-                    <line x1="5" y1="12" x2="19" y2="12" />
-                  </svg>
-                  <span>Add Lyrics in Studio</span>
-                </button>
-              )}
             </div>
           ) : (
             <div className="lyrics-stream-wrapper">

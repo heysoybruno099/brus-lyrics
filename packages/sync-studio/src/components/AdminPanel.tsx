@@ -497,24 +497,6 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
                           <button
                             type="button"
                             className="btn btn-secondary"
-                            style={{ padding: '4px 8px', fontSize: 11 }}
-                            onClick={() =>
-                              onOpenStudioWithTrack({
-                                title: s.title,
-                                artist: s.artist,
-                                id: s.spotify_id || s.ytm_id || s.id,
-                                spotifyId: s.spotify_id || undefined,
-                                ytmId: s.ytm_id || undefined,
-                                durationMs: s.duration_ms,
-                              })
-                            }
-                            title="Edit lyrics in Studio"
-                          >
-                            Edit
-                          </button>
-                          <button
-                            type="button"
-                            className="btn btn-secondary"
                             style={{ padding: '4px 8px', fontSize: 11, color: '#4ade80', borderColor: '#22c55e' }}
                             onClick={() => handleVerifyLyrics(s.id || s.spotify_id!, s.title)}
                             title="Verify lyrics"
@@ -596,24 +578,6 @@ export const AdminPanel: React.FC<AdminPanelProps> = ({
                       </td>
                       <td style={{ padding: '12px 14px', textAlign: 'right' }}>
                         <div style={{ display: 'inline-flex', gap: 6 }}>
-                          <button
-                            type="button"
-                            className="btn btn-secondary"
-                            style={{ padding: '4px 8px', fontSize: 11 }}
-                            onClick={() =>
-                              onOpenStudioWithTrack({
-                                title: sub.title,
-                                artist: sub.artist,
-                                id: sub.spotify_id || sub.ytm_id || sub.id,
-                                spotifyId: sub.spotify_id || undefined,
-                                ytmId: sub.ytm_id || undefined,
-                                durationMs: sub.duration_ms,
-                              })
-                            }
-                            title="Edit submission in Studio"
-                          >
-                            Edit
-                          </button>
                           <button
                             type="button"
                             className="btn btn-secondary"

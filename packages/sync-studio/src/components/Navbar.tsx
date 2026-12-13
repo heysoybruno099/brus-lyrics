@@ -64,21 +64,6 @@ export const Navbar: React.FC<NavbarProps> = ({
             Discover &amp; Player
           </button>
 
-          <button
-            type="button"
-            className={`nav-tab ${currentView === 'studio' ? 'active' : ''}`}
-            onClick={() => {
-              if (user) {
-                onSelectView('studio');
-              } else {
-                onOpenAuthModal();
-              }
-            }}
-          >
-            Add Lyrics
-            {!user && <span className="nav-tag-badge">Sign-in Only</span>}
-          </button>
-
           {/* Profile Tab */}
           <button
             type="button"

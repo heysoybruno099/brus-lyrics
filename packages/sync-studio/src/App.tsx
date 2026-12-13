@@ -680,13 +680,14 @@ export const App: React.FC = () => {
   }, []);
 
   const navigateToView = useCallback((view: AppViewMode) => {
-    if (view === 'profile') {
+    const targetView: AppViewMode = view === 'studio' ? 'discover' : view;
+    if (targetView === 'profile') {
       setSelectedUserForPage(user?.username || null);
     }
-    setCurrentView(view);
+    setCurrentView(targetView);
     if (typeof window !== 'undefined') {
-      const path = view === 'discover' ? '/' : `/${view}`;
-      window.history.pushState({ view }, '', path);
+      const path = targetView === 'discover' ? '/' : `/${targetView}`;
+      window.history.pushState({ view: targetView }, '', path);
       if (window.document) {
         if (view === 'discover') {
           window.document.title = 'BruLyrics - Syllable-Synchronized Lyrics & Player';

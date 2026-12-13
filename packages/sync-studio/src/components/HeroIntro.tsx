@@ -94,7 +94,7 @@ export const HeroIntro: React.FC<HeroIntroProps> = ({
 
         {/* Description */}
         <p className="hero-subtitle">
-          Precision syllable-level animated lyrics with sub-millisecond spring scroll. Search any track across Spotify, the verified catalog, and community archives. Click any song card to play in-browser with live pop-up lyrics. the BEST lyrics there is avialbe. 
+          Free best lyrics out there.
         </p>
 
         {/* Search Bar with Dynamic Autocomplete */}

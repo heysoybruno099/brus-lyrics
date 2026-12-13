@@ -143,30 +143,6 @@ export const DedicatedSongView: React.FC<DedicatedSongViewProps> = ({
             </svg>
             <span>{copiedField === 'share' ? 'Link Copied' : 'Share Song Link'}</span>
           </button>
-
-          <button
-            type="button"
-            onClick={() => onOpenStudio(song)}
-            style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: 6,
-              padding: '7px 14px',
-              backgroundColor: '#ffffff',
-              color: '#09090b',
-              border: '1px solid #ffffff',
-              borderRadius: 6,
-              fontSize: 12,
-              fontWeight: 700,
-              cursor: 'pointer',
-            }}
-          >
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-              <path d="M12 20h9" />
-              <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
-            </svg>
-            <span>Edit in Studio</span>
-          </button>
         </div>
       </div>
 
@@ -450,23 +426,6 @@ export const DedicatedSongView: React.FC<DedicatedSongViewProps> = ({
         ) : !document || document.lines.length === 0 ? (
           <div style={{ textAlign: 'center', padding: '60px 0', color: '#71717a' }}>
             <p style={{ margin: 0, fontSize: 14 }}>No synchronized lyrics available for this song yet.</p>
-            <button
-              type="button"
-              onClick={() => onOpenStudio(song)}
-              style={{
-                marginTop: 12,
-                padding: '7px 14px',
-                backgroundColor: '#ffffff',
-                color: '#09090b',
-                border: 'none',
-                borderRadius: 6,
-                fontWeight: 700,
-                fontSize: 12,
-                cursor: 'pointer',
-              }}
-            >
-              Add Lyrics Now
-            </button>
           </div>
         ) : (
           <div style={{ display: 'flex', flexDirection: 'column', gap: 20, padding: '20px 0' }}>
@@ -501,6 +460,7 @@ export const DedicatedSongView: React.FC<DedicatedSongViewProps> = ({
                           key={`syl_${sIdx}`}
                           style={{
                             display: 'inline-block',
+                            whiteSpace: 'pre-wrap',
                             color: sylSinging || sylSung ? '#ffffff' : 'rgba(255, 255, 255, 0.32)',
                             opacity: sylSinging ? 1 : sylSung ? 0.95 : 0.35,
                             fontWeight: sylSinging ? 800 : sylSung ? 700 : 'inherit',
@@ -548,6 +508,7 @@ export const DedicatedSongView: React.FC<DedicatedSongViewProps> = ({
                                   }}
                                   style={{
                                     display: 'inline-block',
+                                    whiteSpace: 'pre-wrap',
                                     color: bgSylSung || bgSylSinging ? '#f472b6' : 'inherit',
                                     opacity: bgSylSung || bgSylSinging ? 1 : 0.7,
                                     textShadow: bgSylSinging ? '0 0 14px rgba(244, 114, 182, 0.6)' : 'none',
