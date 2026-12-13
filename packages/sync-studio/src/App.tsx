@@ -29,6 +29,7 @@ import {
   parseSpotifyOAuthToken,
   refreshSpotifyToken,
   fetchSpotifyUserProfile,
+  saveSpotifyUser,
   clearSpotifyAuth,
 } from './lib/spotify-auth.js';
 import {
@@ -259,6 +260,16 @@ export const App: React.FC = () => {
           setCurrentTimeMs(cur);
           if (dur > 0) setDurationMs(dur);
         }
+      },
+      onReady: () => {
+        // Web Playback SDK 'ready' confirms active Spotify Premium playback capability
+        setSpotifyUser((prev) => {
+          if (!prev) return prev;
+          if (prev.isPremium && prev.product === 'premium') return prev;
+          const updated = { ...prev, product: 'premium', isPremium: true };
+          saveSpotifyUser(updated);
+          return updated;
+        });
       },
       onPlayStateChange: (playing) => {
         if (currentPlaybackSourceRef.current === 'spotify') {
@@ -909,7 +920,7 @@ export const App: React.FC = () => {
 
     // Spotify-only playback
     setCurrentPlaybackSource('spotify');
-    if (spotifyToken && isSpotifyPremium && playableSong.spotifyId && spotifyPlayerRef.current) {
+    if (spotifyToken && playableSong.spotifyId && spotifyPlayerRef.current) {
       await spotifyPlayerRef.current.playTrack(playableSong.spotifyId, 0);
     }
 
@@ -941,8 +952,13 @@ export const App: React.FC = () => {
   // Audio control callbacks routed to active playback source
   const handleTogglePlay = () => {
     if (currentPlaybackSource === 'spotify' && spotifyPlayerRef.current) {
-      if (isPlaying) spotifyPlayerRef.current.pause();
-      else spotifyPlayerRef.current.resume();
+      if (isPlaying) {
+        spotifyPlayerRef.current.pause();
+      } else if (activeSong?.spotifyId && currentTimeMs === 0) {
+        spotifyPlayerRef.current.playTrack(activeSong.spotifyId, 0);
+      } else {
+        spotifyPlayerRef.current.resume();
+      }
     } else if (currentPlaybackSource === 'youtube' && youtubePlayerRef.current) {
       if (isPlaying) youtubePlayerRef.current.pause();
       else youtubePlayerRef.current.play();

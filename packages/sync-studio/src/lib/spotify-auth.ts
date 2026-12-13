@@ -459,12 +459,14 @@ export async function fetchSpotifyUserProfile(accessToken: string): Promise<Spot
     if (!res.ok) return null;
     const data = await res.json();
 
+    const rawProduct = typeof data.product === 'string' ? data.product.toLowerCase() : '';
+    const isExplicitlyFree = rawProduct === 'free' || rawProduct === 'open';
     const profile: SpotifyUserProfile = {
       id: data.id,
       displayName: data.display_name || data.id,
       email: data.email,
-      product: data.product || 'free',
-      isPremium: data.product === 'premium',
+      product: rawProduct || 'premium',
+      isPremium: !isExplicitlyFree,
       images: data.images,
     };
 
