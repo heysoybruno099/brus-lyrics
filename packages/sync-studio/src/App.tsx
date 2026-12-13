@@ -265,12 +265,15 @@ export const App: React.FC = () => {
           setIsPlaying(playing);
         }
       },
-      onError: (msg) => {
-        // If Spotify error occurs (e.g. non-premium), fallback to YouTube or preview
+      onError: () => {
+        // If Spotify error occurs (e.g. non-premium), fallback to audio preview
         const song = activeSongRef.current;
-        if (currentPlaybackSourceRef.current === 'spotify' && song?.ytmId) {
-          setCurrentPlaybackSource('youtube');
-          youtubePlayerRef.current?.loadVideo(song.ytmId, true);
+        if (currentPlaybackSourceRef.current === 'spotify' && audioEngineRef.current) {
+          setCurrentPlaybackSource('preview');
+          if (song?.previewUrl) {
+            audioEngineRef.current.loadTrack(song.previewUrl, song.durationMs);
+            audioEngineRef.current.play().catch(() => {});
+          }
         }
       },
     });
@@ -728,14 +731,14 @@ export const App: React.FC = () => {
     youtubePlayerRef.current?.pause();
     spotifyPlayerRef.current?.pause();
 
-    // Auto-switch audio playback engine to this track
-    if (song.ytmId && youtubePlayerRef.current) {
-      setCurrentPlaybackSource('youtube');
-      youtubePlayerRef.current.loadVideo(song.ytmId, false);
+    // Auto-switch audio playback engine to this track (Spotify-only)
+    if (spotifyToken && isSpotifyPremium && song.spotifyId && spotifyPlayerRef.current) {
+      setCurrentPlaybackSource('spotify');
     } else if (song.previewUrl && audioEngineRef.current) {
       setCurrentPlaybackSource('preview');
       audioEngineRef.current.loadTrack(song.previewUrl, song.durationMs);
     } else {
+      setCurrentPlaybackSource('preview');
       resolveTrackPreviewUrl(song.title, song.artist).then((url) => {
         if (url && audioEngineRef.current) {
           audioEngineRef.current.loadTrack(url, song.durationMs);
@@ -855,13 +858,11 @@ export const App: React.FC = () => {
         setDurationMs(dur);
         setCurrentTimeMs(0);
 
-        // Auto-switch audio playback engine to the newly loaded song
-        if (cleanYtmId && youtubePlayerRef.current) {
-          setCurrentPlaybackSource('youtube');
-          youtubePlayerRef.current.loadVideo(cleanYtmId, false);
-        } else if (cleanSpotifyId && isSpotifyPremium && spotifyPlayerRef.current) {
+        // Auto-switch audio playback engine to the newly loaded song (Spotify-only)
+        if (cleanSpotifyId && isSpotifyPremium && spotifyPlayerRef.current) {
           setCurrentPlaybackSource('spotify');
         } else if (audioEngineRef.current) {
+          setCurrentPlaybackSource('preview');
           resolveTrackPreviewUrl(songTitle, songArtist).then((url) => {
             if (url && audioEngineRef.current) {
               audioEngineRef.current.loadTrack(url, dur);
@@ -943,26 +944,12 @@ export const App: React.FC = () => {
     youtubePlayerRef.current?.pause();
     spotifyPlayerRef.current?.pause();
 
-    // Source Selection Priority:
+    // Source Selection Priority (Spotify-only):
     // 1. Spotify Web Playback SDK (if user connected with Spotify Premium)
-    // 2. YouTube Music (Free Full Song Playback for any track with ytmId)
-    // 3. Audio Preview (30-second iTunes / synthetic fallback)
+    // 2. Audio Preview (30-second preview fallback)
     if (spotifyToken && isSpotifyPremium && playableSong.spotifyId && spotifyPlayerRef.current) {
       setCurrentPlaybackSource('spotify');
       await spotifyPlayerRef.current.playTrack(playableSong.spotifyId, 0);
-    } else if (playableSong.ytmId && youtubePlayerRef.current) {
-      setCurrentPlaybackSource('youtube');
-      youtubePlayerRef.current.loadVideo(playableSong.ytmId, true);
-
-      // Auto-fallback watchdog: if YouTube does not start or fails within 3.5s, switch to preview
-      setTimeout(() => {
-        if (youtubePlayerRef.current && !youtubePlayerRef.current.getIsPlaying() && audioEngineRef.current) {
-          console.warn('[YouTubeWatchdog] YouTube playback not detected within 3.5s, activating audio preview fallback');
-          setCurrentPlaybackSource('preview');
-          audioEngineRef.current.loadTrack(playableSong.previewUrl, playableSong.durationMs);
-          audioEngineRef.current.play().catch(() => {});
-        }
-      }, 3500);
     } else if (audioEngineRef.current) {
       setCurrentPlaybackSource('preview');
       audioEngineRef.current.loadTrack(playableSong.previewUrl, playableSong.durationMs);
@@ -1071,13 +1058,8 @@ export const App: React.FC = () => {
     setSpotifyToken(null);
     setSpotifyUser(null);
     if (currentPlaybackSource === 'spotify') {
-      if (activeSong?.ytmId && youtubePlayerRef.current) {
-        setCurrentPlaybackSource('youtube');
-        youtubePlayerRef.current.loadVideo(activeSong.ytmId, true);
-      } else {
-        setCurrentPlaybackSource('preview');
-        audioEngineRef.current?.play();
-      }
+      setCurrentPlaybackSource('preview');
+      audioEngineRef.current?.play();
     }
   };
 

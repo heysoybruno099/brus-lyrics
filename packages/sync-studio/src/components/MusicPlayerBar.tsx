@@ -197,12 +197,12 @@ export const MusicPlayerBar: React.FC<MusicPlayerBarProps> = ({
                 width: 6,
                 height: 6,
                 borderRadius: '50%',
-                backgroundColor: currentPlaybackSource === 'spotify' ? '#22c55e' : '#38bdf8',
+                backgroundColor: '#22c55e',
               }}
             />
             {currentPlaybackSource === 'spotify'
               ? (spotifyUser?.displayName ? `Spotify: ${spotifyUser.displayName}` : 'Spotify Connected')
-              : 'YouTube Music Connected'}
+              : (spotifyUser?.displayName ? `Spotify: ${spotifyUser.displayName} (Preview)` : 'Spotify Preview')}
           </span>
 
           {/* Volume Control */}
