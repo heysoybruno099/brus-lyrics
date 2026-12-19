@@ -1,0 +1,12 @@
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" xmlns:composer="https://composer.betterlyrics.org/ttml" ttp:timeBase="media" xml:lang="en" composer:timing="Word">
+<head><metadata><ttm:title>The Champs - Tequila</ttm:title>
+    <ttm:agent xml:id="v1" type="person"><ttm:name>The Champs</ttm:name></ttm:agent><composer:groups><composer:group id="g1" label="Group 1" color="#f472b6" templateVersion="1"/><composer:group id="g2" label="Group 2" color="#60a5fa" templateVersion="1"/><composer:group id="g3" label="Group 3" color="#4ade80" templateVersion="1"/></composer:groups></metadata>
+</head>
+<body dur="2:15.240">
+  <div>
+    <p begin="0:53.389" end="0:54.419" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="0"><span begin="0:53.389" end="0:53.672">Te</span> <span begin="0:53.672" end="0:53.938">qui</span> <span begin="0:53.938" end="0:54.419">la</span></p>
+    <p begin="1:36.655" end="1:37.668" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="1"><span begin="1:36.655" end="1:36.898">Te</span> <span begin="1:36.898" end="1:37.210">qui</span> <span begin="1:37.210" end="1:37.668">la</span></p>
+    <p begin="2:08.779" end="2:10.307" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="2"><span begin="2:08.779" end="2:09.222">Te</span> <span begin="2:09.222" end="2:09.488">qui</span> <span begin="2:09.488" end="2:10.307">la!</span></p>
+  </div>
+</body>
+</tt>
