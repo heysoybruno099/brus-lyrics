@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "updated_at": "2026-12-19T23:38:43.339Z",
+  "updated_at": "2026-12-19T23:42:55.673Z",
   "songs": [
     {
       "id": "song_0VjIjW4GlUZAMYd2vXMi3b",
@@ -1668,6 +1668,21 @@
       "contributor": "community",
       "is_verified": 1,
       "updated_at": "2026-12-19T23:38:43.334Z"
+    },
+    {
+      "id": "song_los_angeles_azules_la_picosa",
+      "spotify_id": null,
+      "ytm_id": null,
+      "isrc": null,
+      "title": "La Picosa",
+      "artist": "Los Angeles Azules",
+      "title_norm": "la picosa",
+      "artist_norm": "los angeles azules",
+      "duration_ms": 163880,
+      "file_path": "database/ttml/los_angeles_azules_la_picosa.ttml",
+      "contributor": "community",
+      "is_verified": 1,
+      "updated_at": "2026-12-19T23:42:55.670Z"
     }
   ]
 }

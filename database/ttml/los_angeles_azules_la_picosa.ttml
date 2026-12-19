@@ -1,0 +1,12 @@
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:itunes="http://music.apple.com/lyric-ttml-internal" ttp:timeBase="media" xml:lang="en" itunes:timing="Word">
+<head><metadata>
+    <ttm:title>Los Angeles Azules - La Picosa</ttm:title>
+    <itunes:duration>163880</itunes:duration>
+    <ttm:agent xml:id="v1" type="person"><ttm:name>Los Angeles Azules</ttm:name></ttm:agent>
+</metadata></head>
+<body dur="2:43.880">
+  <div>
+    <p begin="0:00.000" end="0:06.000" ttm:agent="v1">♪ ♪</p>
+  </div>
+</body>
+</tt>
