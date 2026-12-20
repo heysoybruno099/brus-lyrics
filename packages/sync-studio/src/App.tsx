@@ -1000,11 +1000,6 @@ export const App: React.FC = () => {
     }
   };
 
-  const handleAuthSuccess = (authenticatedUser: DiscordUser) => {
-    setUser(authenticatedUser);
-    setCurrentView('studio');
-  };
-
   const handleConnectSpotify = async () => {
     try {
       if (typeof window !== 'undefined') {
@@ -1568,7 +1563,6 @@ export const App: React.FC = () => {
         {currentView === 'admin' && (
           <AdminPanel
             user={user}
-            onUpdateUser={setUser}
             onSelectAndPlaySong={handlePlaySongCard}
             onOpenStudioWithTrack={(track) => {
               handleOpenStudioWithTrack({
@@ -1697,7 +1691,6 @@ export const App: React.FC = () => {
       <DiscordAuthModal
         isOpen={isAuthModalOpen}
         onClose={() => setIsAuthModalOpen(false)}
-        onSuccess={handleAuthSuccess}
         onViewTerms={() => setCurrentView('legal')}
       />
     </div>

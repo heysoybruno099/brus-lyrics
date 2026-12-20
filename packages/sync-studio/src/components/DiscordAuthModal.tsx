@@ -1,18 +1,15 @@
 import React, { useState } from 'react';
-import { buildDiscordOAuthUrl, createMockVerifiedUser } from '../lib/discord-auth.js';
-import type { DiscordUser } from '../lib/types.js';
+import { buildDiscordOAuthUrl } from '../lib/discord-auth.js';
 
 interface DiscordAuthModalProps {
   isOpen: boolean;
   onClose: () => void;
-  onSuccess: (user: DiscordUser) => void;
   onViewTerms?: () => void;
 }
 
 export const DiscordAuthModal: React.FC<DiscordAuthModalProps> = ({
   isOpen,
   onClose,
-  onSuccess,
   onViewTerms,
 }) => {
   const [showConfig, setShowConfig] = useState<boolean>(false);
@@ -52,12 +49,6 @@ export const DiscordAuthModal: React.FC<DiscordAuthModalProps> = ({
     }
   };
 
-  const handleInstantAdmin = () => {
-    const adminUser = createMockVerifiedUser('heysoybruno09');
-    onSuccess(adminUser);
-    onClose();
-  };
-
   return (
     <div className="auth-modal-overlay" role="dialog" aria-modal="true">
       <div className="auth-modal-card" style={{ maxWidth: 520 }}>
@@ -82,47 +73,6 @@ export const DiscordAuthModal: React.FC<DiscordAuthModalProps> = ({
               <path d="M2.146 2.854a.5.5 0 1 1 .708-.708L8 7.293l5.146-5.147a.5.5 0 0 1 .708.708L8.707 8l5.147 5.146a.5.5 0 0 1-.708.708L8 8.707l-5.146 5.147a.5.5 0 0 1-.708-.708L7.293 8 2.146 2.854z" />
             </svg>
           </button>
-        </div>
-
-        {/* Instant Administrator Access Button for heysoybruno09 */}
-        <div style={{ marginBottom: 16 }}>
-          <button
-            type="button"
-            onClick={handleInstantAdmin}
-            style={{
-              width: '100%',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: 8,
-              padding: '12px 16px',
-              backgroundColor: '#16a34a',
-              color: '#ffffff',
-              border: '1px solid #22c55e',
-              borderRadius: 8,
-              fontWeight: 700,
-              fontSize: 14,
-              cursor: 'pointer',
-              boxShadow: '0 2px 10px rgba(22, 163, 74, 0.25)',
-            }}
-          >
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
-            </svg>
-            <span>Instant Admin Sign-In (@heysoybruno09)</span>
-          </button>
-          <div style={{ fontSize: 11, color: '#71717a', textAlign: 'center', marginTop: 4 }}>
-            Bypasses external OAuth redirects and immediately activates administrator permissions.
-          </div>
-        </div>
-
-        {/* Divider */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: 12, margin: '14px 0' }}>
-          <div style={{ flex: 1, height: 1, backgroundColor: '#27272a' }} />
-          <span style={{ fontSize: 11, color: '#71717a', textTransform: 'uppercase', letterSpacing: '0.05em' }}>
-            or continue with discord
-          </span>
-          <div style={{ flex: 1, height: 1, backgroundColor: '#27272a' }} />
         </div>
 
         {/* Terms of Service Acceptance Pop-up Box */}

@@ -122,22 +122,3 @@ export async function fetchDiscordUserProfile(accessToken: string): Promise<Disc
   }
 }
 
-// Seamless developer / contributor sign-in for testing & verified creation
-export function createMockVerifiedUser(username: string = 'heysoybruno09'): DiscordUser {
-  const isHey =
-    username.toLowerCase().includes('heysoybruno09') ||
-    username.toLowerCase() === 'bru';
-  const user: DiscordUser = {
-    id: isHey ? '708497847753900042' : DISCORD_CLIENT_ID,
-    username,
-    discriminator: '0001',
-    avatar: isHey
-      ? 'https://cdn.discordapp.com/avatars/708497847753900042/cb459d924a3706f8ce8695793c2124f6.png?size=128'
-      : null,
-    email: `${username.toLowerCase()}@bruslyrics.com`,
-    isVerified: true,
-    role: isHey ? 'admin' : 'verified_creator',
-  };
-  saveUser(user);
-  return user;
-}
