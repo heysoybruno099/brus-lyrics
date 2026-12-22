@@ -1,0 +1,49 @@
+<tt xmlns="http://www.w3.org/ns/ttml" xmlns:ttm="http://www.w3.org/ns/ttml#metadata" xmlns:ttp="http://www.w3.org/ns/ttml#parameter" xmlns:composer="https://composer.betterlyrics.org/ttml" ttp:timeBase="media" xml:lang="en" composer:timing="Line">
+<head><metadata><ttm:title>Aitana - SUPERESTRELLA</ttm:title>
+    <ttm:agent xml:id="v1" type="person"><ttm:name>Aitana</ttm:name></ttm:agent><composer:groups><composer:group id="g1" label="Group 1" color="#f472b6" templateVersion="1"/><composer:group id="g2" label="Group 2" color="#60a5fa" templateVersion="1"/><composer:group id="g3" label="Group 3" color="#4ade80" templateVersion="1"/></composer:groups></metadata>
+</head>
+<body dur="3:03.529">
+  <div>
+    <p begin="0:04.340" end="0:06.730" ttm:agent="v1" composer:groupId="g2" composer:instanceIdx="0" composer:templateLineIdx="0">(Superestrella)</p>
+    <p begin="0:11.200" end="0:15.030" ttm:agent="v1" composer:groupId="g2" composer:instanceIdx="0" composer:templateLineIdx="1">(Superestrella)</p>
+    <p begin="0:15.380" end="0:18.880" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="0">Me ve entrando en la disco y se me queda mirando</p>
+    <p begin="0:18.840" end="0:22.340" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="1">Creo que me ha conocido, será uno más de tantos</p>
+    <p begin="0:22.690" end="0:26.190" ttm:agent="v1" composer:groupId="g2" composer:instanceIdx="0" composer:templateLineIdx="2">Mierda, quizá eres mi próximo error (mi próximo error)</p>
+    <p begin="0:29.530" end="0:33.030" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="2">Estoy con mis amigas de reojo mirando</p>
+    <p begin="0:33.180" end="0:36.680" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="3">Te queda tan bien esa camisa de Versace</p>
+    <p begin="0:38.610" end="0:42.110" ttm:agent="v1" composer:groupId="g2" composer:instanceIdx="0" composer:templateLineIdx="3">Hoy vas a ser mi próximo error (mi próximo error)</p>
+    <p begin="0:43.460" end="0:46.960" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="4">Y no sé dónde diablos se habrá metido</p>
+    <p begin="0:48.450" end="0:51.950" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="5">No está en el baño ni en los pasillos</p>
+    <p begin="0:52.560" end="0:56.060" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="6">Fuck, está en la barra y viene directo a mí</p>
+    <p begin="0:56.820" end="1:00.320" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="7">Él me dice que quiere divertirse</p>
+    <p begin="1:00.350" end="1:03.850" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="8">Yo le digo que los rumores vuelan</p>
+    <p begin="1:03.930" end="1:07.430" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="9">Él me dice que no le importa estar</p>
+    <p begin="1:07.030" end="1:10.530" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="10">Con una superestrella</p>
+    <p begin="1:10.940" end="1:14.440" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="11">Yo le digo: &quot;¿De dónde tú has salido?&quot;</p>
+    <p begin="1:14.400" end="1:17.900" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="12">Él me dice que quiere estar conmigo</p>
+    <p begin="1:18.010" end="1:21.510" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="13">Yo le digo que no es fácil enamorarse</p>
+    <p begin="1:21.510" end="1:25.010" ttm:agent="v1" composer:groupId="g2" composer:instanceIdx="0" composer:templateLineIdx="4">De una superestrella (superestrella)</p>
+    <p begin="1:25.820" end="1:29.320" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="14">Aquí está todo el mundo mirando</p>
+    <p begin="1:28.630" end="1:32.130" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="0" composer:templateLineIdx="15">Vamos solos al baño</p>
+    <p begin="1:30.490" end="1:33.990" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="0">Y retomamos lo que estamos empezando</p>
+    <p begin="1:32.980" end="1:36.480" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="1">Solo quiero conocerte un poco más</p>
+    <p begin="1:40.270" end="1:43.770" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="2">Supongo que no lo he pensado bien</p>
+    <p begin="1:42.950" end="1:46.450" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="3">Pero mañana seremos noticia en la TV</p>
+    <p begin="1:46.800" end="1:50.300" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="4">Que seas tú a quien le cuente mis mentiras</p>
+    <p begin="1:49.930" end="1:53.430" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="5">Tatuarme tu apellido, querernos para toda la vida</p>
+    <p begin="1:54.040" end="1:57.540" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="6">Y no sé qué diablos estamos haciendo</p>
+    <p begin="1:59.260" end="2:02.760" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="7">No te conozco, pero me estoy muriendo</p>
+    <p begin="2:03.290" end="2:06.790" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="8">Fuck, vámonos ya de aquí, hoy soy toda para ti</p>
+    <p begin="2:07.480" end="2:10.980" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="9">Él me dice que quiere divertirse</p>
+    <p begin="2:10.900" end="2:14.400" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="10">Yo le digo que los rumores vuelan</p>
+    <p begin="2:14.490" end="2:17.990" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="11">Él me dice que no le importa estar</p>
+    <p begin="2:17.670" end="2:21.170" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="12">Con una superestrella</p>
+    <p begin="2:21.540" end="2:25.040" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="13">Yo le digo: &quot;¿De dónde tú has salido?&quot;</p>
+    <p begin="2:25.190" end="2:28.690" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="14">Él me dice que quiere estar conmigo</p>
+    <p begin="2:28.590" end="2:32.090" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="1" composer:templateLineIdx="15">Yo le digo que no es fácil enamorarse</p>
+    <p begin="2:32.130" end="2:35.630" ttm:agent="v1" composer:groupId="g2" composer:instanceIdx="0" composer:templateLineIdx="5">De una superestrella (superestrella)</p>
+    <p begin="2:39.500" end="2:46.310" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="2" composer:templateLineIdx="0">Superestrella</p>
+    <p begin="2:46.660" end="2:47.860" ttm:agent="v1" composer:groupId="g1" composer:instanceIdx="2" composer:templateLineIdx="1">Superestrella</p>
+  </div>
+</body>
+</tt>
